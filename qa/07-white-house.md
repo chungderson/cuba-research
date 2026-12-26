@@ -1,4 +1,4 @@
-### 🎙️ What the White House is saying
+### What the White House is saying
 
 | Date | Who | Quote | Link |
 |---|---|---|---|
@@ -22,7 +22,7 @@
 
 - Trump: "Marco Rubio is dealing on it and at a very high level" (27 Feb) ([Al Jazeera](https://aljazeera.com/news/2026/2/27/trump-suggests-a-friendly-takeover-of-cuba-amid-us-fuel-blockade)). At the UN: "He's deep into negotiations with Cuba" (22 Sep) ([WLRN](https://www.wlrn.org/americas/2026-09-22/president-trump-lambastes-cuba-as-failed-state-in-un-assembly-speech-cuban-delegation-walked-out)).
 - Trump on why: "He speaks the language … both language and attitude" (24 Dec) ([JPost](https://www.jpost.com/international/article-919336)).
-- Vance won't touch it: "You have to ask Marco about Cuba" (18 Jun) ⚠️ ([CiberCuba](https://en.cibercuba.com/noticias/2026-06-18-u1-e199894-s27061-nid332708-vance-cuba-toman-decisiones-inteligentes-tendremos)). Ratcliffe deflects "a year from now" to "Secretary Rubio and President Trump" ([Fox](https://www.foxnews.com/politics/cia-director-reveals-warning-cuban-regime-trump-administration-turns-attention-havana)).
+- Vance won't touch it: "You have to ask Marco about Cuba" (18 Jun) (unverified) ([CiberCuba](https://en.cibercuba.com/noticias/2026-06-18-u1-e199894-s27061-nid332708-vance-cuba-toman-decisiones-inteligentes-tendremos)). Ratcliffe deflects "a year from now" to "Secretary Rubio and President Trump" ([Fox](https://www.foxnews.com/politics/cia-director-reveals-warning-cuban-regime-trump-administration-turns-attention-havana)).
 - Foreign Policy reports that the military plans await approval from both men ([FP](https://foreignpolicy.com/2026/12/17/trump-cuba-rubio-military-action-lutnick-nvidia/)).
 
 **So what:** Watch Rubio for the terms and Trump for the trigger.
@@ -37,7 +37,7 @@
 
 - Trump: "failed nation" (16 Dec, 24 Dec), and "absolutely failed state" at the UN ([CBS Miami](https://www.cbsnews.com/miami/news/sen-rick-scott-backs-increased-pressure-on-cuba-as-pentagon-plans-troop-deployment-to-guantanamo-bay/), [WLRN](https://www.wlrn.org/americas/2026-09-22/president-trump-lambastes-cuba-as-failed-state-in-un-assembly-speech-cuban-delegation-walked-out)).
 - Rubio: "It's a failed state, and it has to change" (19 Dec) ([Antiwar.com](https://news.antiwar.com/2026/12/20/rubio-says-us-will-do-everything-it-can-to-accelerate-regime-change-in-cuba/)).
-- Landau at the OAS: "a failed state, allied with our adversaries, just 90 miles from the United States" ⚠️ ([CiberCuba](https://en.cibercuba.com/noticias/2026-06-24-u1-e208933-s27061-nid333247-eeuu-exige-reformas-politicas-inmediatas-al-regimen)).
+- Landau at the OAS: "a failed state, allied with our adversaries, just 90 miles from the United States" (unverified) ([CiberCuba](https://en.cibercuba.com/noticias/2026-06-24-u1-e208933-s27061-nid333247-eeuu-exige-reformas-politicas-inmediatas-al-regimen)).
 - Collapse or regime-change language appears in 35% of the 43 coded quotes, rising to 47% in Jul–Dec ([workstream 07](../workstreams/07-white-house-quotes.md)).
 
 **So what:** "Failed" sets up an intervention while leaving the end state open.
@@ -114,10 +114,10 @@
 **Short answer:** The Florida delegation are the loudest hawks. Rubio is a hawk on ends but patient on means. Trump will take either a deal or force. Vance stays away.
 
 - Giménez: "Let whatever needs to happen happen and long live a free Cuba!" ([Al Jazeera](https://www.aljazeera.com/news/2026/12/26/us-warship-seen-near-cuba-after-trumps-latest-threat-what-we-know-so-far))
-- Salazar: "Nuremberg trials for everyone who was in Villa Marista" ⚠️ ([CiberCuba](https://en.cibercuba.com/noticias/2026-05-20-u1-e43231-s27061-nid329797-maria-elvira-salazar-lanza-advertencia-al-regimen))
+- Salazar: "Nuremberg trials for everyone who was in Villa Marista" (unverified) ([CiberCuba](https://en.cibercuba.com/noticias/2026-05-20-u1-e43231-s27061-nid329797-maria-elvira-salazar-lanza-advertencia-al-regimen))
 - Scott went from "I don't think we're going to have to do it" (May) to "They should get out of the country" (Dec) ([Breitbart](https://www.breitbart.com/clips/2026/05/20/rick-scott-we-wont-need-military-action-in-cuba-because-people-will-rise-up-will-need-it-in-iran/), [CBS Miami](https://www.cbsnews.com/miami/news/sen-rick-scott-backs-increased-pressure-on-cuba-as-pentagon-plans-troop-deployment-to-guantanamo-bay/)).
 - Trump: "either a deal or we'll do it just as easy, anyway" ([Al Jazeera](https://www.aljazeera.com/news/2026/3/10/trump-threatens-cuba-again-says-island-nation-may-face-friendly-takeover)).
-- Vance: "If they make smart decisions, we're going to have a much better relationship" ⚠️. Republicans warn a war could hurt him in 2028 ([Newsmax/Politico](https://www.newsmax.com/politics/jd-vance-cuba-donald-trump/2026/12/24/id/1280673/)).
+- Vance: "If they make smart decisions, we're going to have a much better relationship" (unverified). Republicans warn a war could hurt him in 2028 ([Newsmax/Politico](https://www.newsmax.com/politics/jd-vance-cuba-donald-trump/2026/12/24/id/1280673/)).
 
 **So what:** The risky mix is Rubio's maximal goal combined with Trump's impatience.
 **Confidence:** 60%
@@ -129,7 +129,7 @@
 
 **Short answer:** The words say democracy. The back-channel actions look like the Venezuela play: get the top people out, open the assets, and hold elections later, if ever.
 
-- The CIA's message was to "engage on economic and security issues" if Cuba makes "fundamental changes" (paraphrase) ⚠️ ([Washington Examiner](https://www.washingtonexaminer.com/policy/foreign-policy/4569649/cia-director-john-ratcliffe-cuba-visit/)).
+- The CIA's message was to "engage on economic and security issues" if Cuba makes "fundamental changes" (paraphrase) (unverified) ([Washington Examiner](https://www.washingtonexaminer.com/policy/foreign-policy/4569649/cia-director-john-ratcliffe-cuba-visit/)).
 - The reported plan: US custodianship and auction of state assets. A source says "Privatization was the goal, not some sort of U.S. takeover." ([Spokesman/WaPo](https://www.spokesman.com/stories/2026/dec/14/extortion-inside-trumps-plan-to-sell-off-cubas-oil/))
 - Giménez on 8 Jan: "there won't be a company that won't want to invest..." Eric Trump on 9 Jul: "The potential of Cuba for America is unbelievable." (same source)
 - Hegseth: "Soon, we could be a friend of the leadership of the government of Cuba" ([Al Jazeera](https://www.aljazeera.com/news/2026/6/10/us-military-chief-hegseth-warns-cuba-against-acquiring-military-arms)). That is the "Delcy option" said out loud.

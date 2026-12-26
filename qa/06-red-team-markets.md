@@ -1,4 +1,4 @@
-### 🔴 Red team & markets
+### Red team & markets
 
 <details>
 <summary><b>Q: What is the strongest case that the US should NOT want Cuba?</b></summary>
@@ -7,7 +7,7 @@
 
 - Cuba's economy is shrinking 6.5–15% in 2026 on top of a ~23% fall since 2019 ([Rio Times](https://www.riotimesonline.com/cuba-says-economy-will-shrink-12-percent-2026/), [CiberCuba/Monreal](https://en.cibercuba.com/noticias/2026-05-10-u1-e43231-s27061-nid328752-pedro-monreal-advierte-posible-caida-pib-cubano-al)).
 - In March the grid had 1,145 MW of power available against 3,000 MW of demand, so it covered about 38% of need ([CiberCuba](https://en.cibercuba.com/noticias/2026-03-14-u1-e208487-s27061-nid323072-cuba-podria-contraer-economia-72-2026-segun)).
-- Rebuilding just the power plants costs $6.6–10B ([Cuba Study Group](https://cubastudygroup.org/wp-content/uploads/2026/03/CSG-Report_Without-Power-There-is-No-Country_2026_EN.pdf)). Adding the power lines and batteries probably takes the total to $15–25B ⚠️ (my rough multiplier).
+- Rebuilding just the power plants costs $6.6–10B ([Cuba Study Group](https://cubastudygroup.org/wp-content/uploads/2026/03/CSG-Report_Without-Power-There-is-No-Country_2026_EN.pdf)). Adding the power lines and batteries probably takes the total to $15–25B (unverified) (my rough multiplier).
 - Up to 1.7M people left between 2020 and 2024, mostly working-age. The ones who stayed skew old ([CiberCuba](https://en.cibercuba.com/noticias/2026-03-14-u1-e208487-s27061-nid323072-cuba-podria-contraer-economia-72-2026-segun)).
 - Congress is already resisting. Senator Cassidy (R) and Representative Himes (D) both oppose military action that Congress has not authorized ([Al Jazeera](https://www.aljazeera.com/news/2026/12/26/us-warship-seen-near-cuba-after-trumps-latest-threat-what-we-know-so-far)).
 
@@ -21,11 +21,11 @@
 
 **Short answer:** Anywhere from ~$12B to ~$1.25T, depending on how much of Cuba the US decides to take responsibility for.
 
-- **German reunification:** ~€2T over 25 years ÷ 16.4M East Germans ≈ €122k per person. × 9M Cubans ≈ **$1.25T**, or ~$50B a year ⚠️ (the transfer total is a widely cited estimate).
-- **Puerto Rico-style ongoing federal money:** ~$28B a year ÷ 3.2M people ≈ $8.75k per person. × 9M ≈ **$79B a year** ⚠️.
+- **German reunification:** ~€2T over 25 years ÷ 16.4M East Germans ≈ €122k per person. × 9M Cubans ≈ **$1.25T**, or ~$50B a year (unverified) (the transfer total is a widely cited estimate).
+- **Puerto Rico-style ongoing federal money:** ~$28B a year ÷ 3.2M people ≈ $8.75k per person. × 9M ≈ **$79B a year** (unverified).
 - **Hurricane Maria rebuild:** $34.7B FEMA rebuilding grants + $9.4B for the grid + $20B in housing aid ≈ $64B ÷ 3.2M ≈ $20k per person. × 9M ≈ **$180B one-off** ([FEMA](https://fema.gov/fact-sheet/hurricane-maria-numbers)).
-- **Iraq reconstruction (not counting the war):** ~$60B ÷ 27M ≈ $2.2k per person. × 9M ≈ **$20B** ⚠️.
-- **Haiti after the 2010 earthquake:** ~$13.5B pledged ÷ 10M ≈ $1.35k per person. × 9M ≈ **$12B** ⚠️.
+- **Iraq reconstruction (not counting the war):** ~$60B ÷ 27M ≈ $2.2k per person. × 9M ≈ **$20B** (unverified).
+- **Haiti after the 2010 earthquake:** ~$13.5B pledged ÷ 10M ≈ $1.35k per person. × 9M ≈ **$12B** (unverified).
 
 **So what:** Even the worst case is about 0.3% of US GDP, so the barrier is political will, not money.
 **Confidence:** 65%
@@ -39,8 +39,8 @@
 
 - Hurricane Maria in 2017 led to $64B+ of federal rebuilding money for 3.2M people ([FEMA](https://fema.gov/fact-sheet/hurricane-maria-numbers)).
 - The grid alone needed $9.4B. Cuba's grid is in worse shape today than Puerto Rico's was after Maria.
-- Puerto Rico still went bankrupt, with about $72B in bonds and ~$50B in unfunded pensions ⚠️. Washington ended up running a federal oversight board.
-- The US has no stomach for a second territory. Kalshi prices Cuba becoming part of the US before 2029 at about 4% ([Kalshi](https://kalshi.com/markets/kxstate51/51st-state-/kxstate51-29), snapshot date unclear ⚠️).
+- Puerto Rico still went bankrupt, with about $72B in bonds and ~$50B in unfunded pensions (unverified). Washington ended up running a federal oversight board.
+- The US has no stomach for a second territory. Kalshi prices Cuba becoming part of the US before 2029 at about 4% ([Kalshi](https://kalshi.com/markets/kxstate51/51st-state-/kxstate51-29), snapshot date unclear (unverified)).
 
 **So what:** Puerto Rico is the warning label on the "annex it" option.
 **Confidence:** 70%
@@ -75,7 +75,7 @@
 - Sherritt trades at C$0.20, about C$141M in market value, and carries a going-concern warning ([stockanalysis](https://stockanalysis.com/quote/tsx/S/)).
 
 **So what:** This looks like the first well-connected US capital getting into Cuba's best mineral asset ahead of any deal, under government licence.
-**Confidence:** 60% that it is positioning ahead of a deal rather than just a distressed-asset bet ⚠️
+**Confidence:** 60% that it is positioning ahead of a deal rather than just a distressed-asset bet (unverified)
 
 </details>
 
@@ -88,7 +88,7 @@
 - First quarter of 2026: half its Cuban capacity was shut, occupancy was 34% and net profit fell 68%.
 - July 2026: it left Cuba completely after US sanctions hit Cuba's tourism ministry ([ABC/AP](https://abcnews.com/Business/wireStory/spanish-hotel-chain-meli-leaving-cuba-legal-financial-134968660)).
 - Now: €11.64, up from a 52-week low of €7.26. Market value is €2.56B, about +49% for the year ([stockanalysis](https://stockanalysis.com/quote/bme/MEL/)). Part of that is the recovery of its Spanish business.
-- ⚠️ I don't know whether Meliá kept brand or management rights that would let it go back cheaply.
+- (unverified) I don't know whether Meliá kept brand or management rights that would let it go back cheaply.
 
 **So what:** If even the biggest foreign hotel operator is worth more without Cuba, the "tourism prize" is further away than it looks.
 **Confidence:** 70%
@@ -117,7 +117,7 @@
 **Short answer:** Polymarket (a betting market on real-world events) prices a US–Cuba economic deal by end-2027 at ~55%, above the regime falling (42%).
 
 - Regime falls: 2.9% by Dec 31 2026; 34% by June 30 2027; 42% by end-2027 ([Polymarket](https://polymarket.com/event/cuban-regime-falls-in-2026)). The June 2027 figure was 26% on Dec 11, after the New York Times reported exile offers ([Unusual Whales](https://unusualwhales.com/news/polymarket-cuban-regime-falls-odds-2026-12-11)).
-- Economic deal: 32% by March 2027, ~50% by June 2027, 55–59% by end-2027 ([Polymarket](https://polymarket.com/event/us-x-cuba-economic-deal-by)). ⚠️ That market is thin, with under $10k traded per date.
+- Economic deal: 32% by March 2027, ~50% by June 2027, 55–59% by end-2027 ([Polymarket](https://polymarket.com/event/us-x-cuba-economic-deal-by)). (unverified) That market is thin, with under $10k traded per date.
 - US eases oil sanctions: 5%. Díaz-Canel out as leader: ~10% ([Polymarket](https://polymarket.com/predictions/cuba)).
 - This is the Venezuela template: remove the leader, then deal with what is left of the state.
 
@@ -149,7 +149,7 @@
 
 - Official debt owed to the Paris Club (a group of creditor governments) was $4.795B at end-2025, with payments repeatedly postponed ([Directorio Cubano](https://www.directoriocubano.info/acontecer/deuda-cuba-club-de-paris-4795-millones/), [French Treasury](https://www.tresor.economie.gouv.fr/Articles/2025/01/23/the-group-of-creditors-of-cuba-and-the-government-of-the-republic-of-cuba-agree-to-amend-the-terms-of-the-previous-consolidation-agreements)).
 - That is down from $11B, after $8.5B was forgiven in 2015.
-- CRF, an investment fund holding ~€72M of 1980s loans, won in the English courts in 2023, 2024 and 2025. It was awarded £18.1M (~$24M) against Cuba's central bank ([elTOQUE](https://eltoque.com/en/cuba-loses-appeal-in-the-uk-supreme-court), [7KBW](https://7kbw.co.uk/crf-1-ltd-v-banco-nacional-de-cuba-anor-2024-ewca-civ-1409/)). ⚠️ A further appeal was reportedly dismissed in November 2026.
+- CRF, an investment fund holding ~€72M of 1980s loans, won in the English courts in 2023, 2024 and 2025. It was awarded £18.1M (~$24M) against Cuba's central bank ([elTOQUE](https://eltoque.com/en/cuba-loses-appeal-in-the-uk-supreme-court), [7KBW](https://7kbw.co.uk/crf-1-ltd-v-banco-nacional-de-cuba-anor-2024-ewca-civ-1409/)). (unverified) A further appeal was reportedly dismissed in November 2026.
 - Precedent: Iraq's 2004 Paris Club deal forgave 80%. Any new Cuban government would face the same haircut talks before it could join the International Monetary Fund.
 
 **So what:** Creditors are a cost of opening, not a signal that one is coming.
@@ -162,7 +162,7 @@
 
 **Short answer:** A collapse is the scenario most likely to start one. A managed deal is the scenario most likely to prevent one.
 
-- Past waves: the 1980 Mariel boatlift brought ~125k people in 6 months, and the 1994 rafter crisis ~35k. In 2020–24, ~1.0–1.7M left over land and by air ⚠️.
+- Past waves: the 1980 Mariel boatlift brought ~125k people in 6 months, and the 1994 rafter crisis ~35k. In 2020–24, ~1.0–1.7M left over land and by air (unverified).
 - Today sea crossings are close to zero, with small groups of 6–14 people sent back ([US Coast Guard](https://www.news.uscg.mil/Press-Releases/Article/4595643/coast-guard-repatriates-14-aliens-to-cuba/), [WLRN](https://www.wlrn.org/immigration/2026-10-13/six-cuban-migrants-repatriated-by-us-coast-guard-following-rescue-in-florida-straits)).
 - Scenario math: 1–5% of 9M people leaving = 90k–450k people, or 1–4 Mariels.
 - The trigger mix is a strike, then a total blackout, then a state too weak to stop boats leaving.
@@ -180,7 +180,7 @@
 - No large, easily traded stock is a pure Cuba bet. Cruise lines show no Cuba premium: CCL $30.51, RCL $309.44, NCLH $18.45 ([stockanalysis](https://stockanalysis.com/stocks/rcl/)).
 - Sherritt (C$0.20) is a high-risk, thinly traded bet on the US licensing the mine. Polymarket's "deal by June 2027" (~50%) is the clean "deal" bet.
 - **Sherritt up, "regime falls" flat:** the US is cutting a licensed deal with the people already in charge, and US money goes in first.
-- **Sherritt down, "regime falls" up:** markets expect a messy transition in which Castro-era joint ventures get cancelled. That is the liability scenario.
+- **Sherritt down, "regime falls" up:** markets expect a disorderly transition in which Castro-era joint ventures get cancelled. That is the liability scenario.
 - A new Cuba fund trading at a premium would be the 2014-style "euphoria" tell. Right now there is none.
 
 **So what:** Watching who gets licences tells you whether Washington is aiming for "compliant" or "owned".

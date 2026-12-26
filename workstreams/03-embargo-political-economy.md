@@ -15,7 +15,7 @@
 ```
             Concentrated benefits                        Diffuse costs
   Cuban-American political class  ---+         +--- US exporters (ag already exempt)
-  (3 House seats, 2 senators hist.,  |         |    travel/cruise, telecoms, banks
+  (3 House seats, 2 senators hist.,  | | travel/cruise, telecoms, banks
    now SecState) + claimants         v         v    (~$1B/yr, ~$3/US resident)
                               [ Congress veto point ]
                       Helms-Burton 1996 = statute; Sec. 204/205
@@ -27,7 +27,7 @@
         +----------------------------+-----------------------------+
    Dem admin: loosen edges                              GOP admin: tighten edges
    (2014-16, 2022-25)                                   (2017-20, 2025-26)
-        |                                                          |
+        | |
    Cuba response: little political                 Cuba response: blame "bloqueo";
    opening -> "engagement failed"                  emigration valve (850k+ left 2021-24
    narrative feeds hawks                           [UNVERIFIED]); regime survives

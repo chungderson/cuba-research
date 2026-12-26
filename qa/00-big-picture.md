@@ -1,4 +1,4 @@
-### 🧭 Big picture
+### Big picture
 
 <details>
 <summary><b>Q: Why is this happening in 2026 and not 2016?</b></summary>
@@ -36,13 +36,13 @@
 
 | Player | Wants most | Fears most |
 |---|---|---|
-| 🇺🇸 Washington | No rivals on the island, a compliant government | A refugee wave to Florida; owning the mess |
-| 🏛️ Castro family + GAESA | To keep their money and avoid prison | Ending up like Maduro, in a New York courtroom |
-| 🇨🇺 Ordinary Cubans | Power, food, a way out | Another decade of this |
-| 🇷🇺🇨🇳 Russia & China | A cheap thorn in America's side | Paying for it |
-| 🌴 Cuban-Americans | Justice, property, a free Cuba | A deal that launders the regime |
+| Washington | No rivals on the island, a compliant government | A refugee wave to Florida; responsibility for a failed state |
+| Castro family + GAESA | To keep their money and avoid prison | Ending up like Maduro, in a New York courtroom |
+| Ordinary Cubans | Power, food, a way out | Another decade of this |
+| Russia & China | A cheap thorn in America's side | Paying for it |
+| Cuban-Americans | Justice, property, a free Cuba | A deal that launders the regime |
 
-**So what:** an insider deal satisfies the first two rows and disappoints the last one. That is why it is likely, and why it would be politically messy.
+**So what:** an insider deal satisfies the first two rows and disappoints the last one. That is why it is likely, and why it would be politically contentious.
 **Confidence:** 70%
 
 </details>
@@ -55,7 +55,7 @@
 - **1898:** it had Cuba militarily and passed the Teller Amendment promising *not* to annex it.
 - **1901–1934:** it chose a veto (the Platt Amendment) over ownership.
 - **2026:** even with Cuba at its weakest, US officials talk about exile deals and licensing, not annexation.
-- **Cost:** absorbing about 10M people at German-reunification rates is about $1.25T. Puerto Rico already costs about $79B a year in federal flows ⚠️.
+- **Cost:** absorbing about 10M people at German-reunification rates is about $1.25T. Puerto Rico already costs about $79B a year in federal flows (unverified).
 
 **So what:** treat any "51st state" talk as noise. Watch licensing and asset deals instead.
 **Confidence:** 90%

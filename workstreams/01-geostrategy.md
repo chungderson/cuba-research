@@ -22,11 +22,11 @@
              must exit via Florida Straits OR Yucatán Channel (both border Cuba)
                                    |
    Hostile Cuba's capability  x  Patron backing (Russia/China/Iran)  x  US tolerance
-         |                              |                                |
+         | | |
   SIGINT (cheap, persistent)      resupply lines (long,           domestic politics (FL),
   drones / ASCMs (cheap,           interdictable)                  migration shocks,
   short-range)                                                     great-power war risk
-         |                                                         
+         | 
   -> peacetime: intel leakage on Gulf sealift, Canaveral launches, SOUTHCOM/CENTCOM (Tampa) comms
   -> wartime: horizontal escalation (harass LNG and sealift, force US to divert assets)
          |

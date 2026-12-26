@@ -1,4 +1,4 @@
-### 🌊 Geography & military value
+### Geography & military value
 
 <details>
 <summary><b>Q: How many ships actually pass Cuba a day?</b></summary>
@@ -8,7 +8,7 @@
 - Yucatán Channel (Cuba to Mexico, about 217 km wide): **49 ships a day, 27 of them tankers**. That is the 7-day average to Dec 20, 2026, from IMF PortWatch satellite ship-tracking data ([PortWatch via davemanuel.com](https://www.davemanuel.com/shipping-chokepoints.php)).
 - Windward Passage (Cuba to Haiti, about 80 km wide): **16 a day, up 15% on a year ago** ([same](https://www.davemanuel.com/shipping-chokepoints.php)).
 - For scale, the Panama Canal now handles 28 a day, down 15% and capped at 32 bookings a day since Sept 15, 2026 ([same](https://www.davemanuel.com/shipping-chokepoints.php)).
-- Florida Straits (Key West to Havana, about 150 km): ⚠️ **not tracked by PortWatch.** My guess is 60–120 a day, counting Gulf-to-Europe traffic, Gulf-to-East-Coast traffic and cruise ships.
+- Florida Straits (Key West to Havana, about 150 km): (unverified) **not tracked by PortWatch.** My guess is 60–120 a day, counting Gulf-to-Europe traffic, Gulf-to-East-Coast traffic and cruise ships.
 - Small next to Asia: the Malacca Strait handles about 213 a day and the Taiwan Strait about 205 ([same](https://www.davemanuel.com/shipping-chokepoints.php)).
 
 **So what:** Cuba's value is not raw ship count. It is that nearly everything leaving the US Gulf has to sail past it.
@@ -24,7 +24,7 @@
 - Crude oil: US exports were **4.0 million barrels a day in 2025**, and about **97% loaded on the Gulf Coast** ([EIA](https://www.eia.gov/todayinenergy/detail.php?id=67324), share computed from [EIA's regional table](https://eia.gov/dnav/peT/PET_MOVE_EXP_A_EPC0_EEX_MBBL_A.htm)).
 - Liquefied natural gas (LNG): a record **~111 million tonnes in 2025, 26% of world LNG trade** ([LSEG via PGJ](https://pgjonline.com/news/2026/january/us-lng-exports-top-111-mmt-in-record-year-driven-by-new-capacity), [EIA](https://www.eia.gov/todayinenergy/detail.php?id=67864)). About 95% leaves from the Gulf.
 - Texas seaports alone moved **$429B of trade in 2024**, of which Houston was $224B ([Texas Comptroller](https://comptroller.texas.gov/economy/economic-data/ports/2024/houston.php)).
-- ⚠️ My rough split of the $250B: crude ~$90B, fuels like diesel and propane ~$110B, LNG ~$45–50B, at 2025 prices.
+- (unverified) My rough split of the $250B: crude ~$90B, fuels like diesel and propane ~$110B, LNG ~$45–50B, at 2025 prices.
 - Unlike the Red Sea, the Gulf has no detour. Red Sea shippers could go around Africa. A Gulf ship's only choices are the Florida Straits or the Yucatán Channel.
 
 **So what:** About 0.8% of US GDP and a quarter of world LNG trade pass within range of whoever runs Cuba.
@@ -38,7 +38,7 @@
 **Short answer:** Not close them, but probably make them expensive and scary for a while, the way Yemen's Houthis did to the Red Sea.
 
 - The Houthi benchmark: with Iranian drones and missiles, a poor militia cut Suez Canal traffic by **66%** ([Maersk via FDD](https://www.fdd.org/analysis/maersk-reports-houthi-attacks-cause-66-percent-drop-in-suez-canal-traffic/)) and cost Egypt **about $7B of canal revenue in 2024** ([Euronews](https://www.euronews.com/2025/04/17/egypts-suez-canal-revenue-fell-sharply-in-2024-on-regional-tensions)).
-- What Cuba might have: ⚠️ US officials told Axios that Cuba has stockpiled **300+ attack drones from Russia and Iran since 2023** ([Axios](https://axios.com/2026/05/17/us-military-drones-cuba)). Foreign Policy [could not verify it](https://foreignpolicy.com/2026/07/17/cuba-iran-drones-trump-venezuela-us-military/), and Havana calls it fabricated.
+- What Cuba might have: (unverified) US officials told Axios that Cuba has stockpiled **300+ attack drones from Russia and Iran since 2023** ([Axios](https://axios.com/2026/05/17/us-military-drones-cuba)). Foreign Policy [could not verify it](https://foreignpolicy.com/2026/07/17/cuba-iran-drones-trump-venezuela-us-military/), and Havana calls it fabricated.
 - Against Cuba: it sits 150 km from US airbases, it has no protected resupply line from Iran, and in 2026 its own power grid runs a few hours a day ([PBS](https://www.pbs.org/newshour/politics/as-trump-administration-rhetoric-against-cuba-rises-how-likely-is-the-u-s-to-invade)).
 - Track record: in 67 years a hostile Cuba has interfered with sea traffic about once. Cuban jets sank the Bahamian patrol boat *Flamingo* in 1980.
 
@@ -50,9 +50,9 @@
 <details>
 <summary><b>Q: Why did the Iran war make Cuba's location worth more?</b></summary>
 
-**Short answer:** With the Strait of Hormuz mostly shut, the US Gulf became the world's backup energy tap, and that tap drains past Cuba.
+**Short answer:** With the Strait of Hormuz mostly shut, the US Gulf became the world's backup energy supplier, and those supplies pass Cuba.
 
-- Hormuz traffic is **about 80% below pre-war levels** (UKMTO, Dec 2026; [Tehran Times](https://www.tehrantimes.com/news/533048)). PortWatch data via a third party shows ~92% below a year earlier in the week to Dec 20 ⚠️ (PortWatch data via a third party; ships with transponders off are missed) ([davemanuel.com](https://www.davemanuel.com/shipping-chokepoints.php)).
+- Hormuz traffic is **about 80% below pre-war levels** (UKMTO, Dec 2026; [Tehran Times](https://www.tehrantimes.com/news/533048)). PortWatch data via a third party shows ~92% below a year earlier in the week to Dec 20 (unverified) (PortWatch data via a third party; ships with transponders off are missed) ([davemanuel.com](https://www.davemanuel.com/shipping-chokepoints.php)).
 - Normally about **20% of world LNG** goes through Hormuz, and Qatar has no other exit ([Kpler](https://www.kpler.com/es/blog/middle-east-conflict---gas-market-implications-a-continuing-assessment)).
 - US LNG plants were already running near full capacity while prices abroad hit up to **6x US prices** ([Gulf News](https://gulfnews.com/amp/story/business%2Fus-at-full-capacity-as-hormuz-crisis-squeezes-global-lng-prices-surge-1.500521857)).
 - The Panama Canal is also restricted (32 bookings a day), so three of the world's big chokepoints are under stress at once.
@@ -68,7 +68,7 @@
 **Short answer:** It is mostly a legal gray zone, plus a staging base inside the country the US is threatening. The rent is $4,085 a year, and Cuba refuses to cash the checks.
 
 - Size and rent: **45 square miles**, leased since 1903. The rent was set at **$4,085 a year in 1974**. Cuba has cashed one check since 1959, and Fidel Castro said that one was a mistake ([CRS](https://www.everycrsreport.com/reports/R44137.html), [Gizmodo](https://gizmodo.com/the-u-s-tries-to-pay-cuba-about-4-000-a-year-to-lease-1672292682)).
-- Prisoners: **15 terrorism-era detainees remain** ([Washington Examiner](https://washingtonexaminer.com/policy/defense/4706575/guantanamo-bay-detainees-25-years-after-911)). ⚠️ The prison cost about $540M a year in 2019 (NYT), which would be about $36M per detainee today if costs stayed flat.
+- Prisoners: **15 terrorism-era detainees remain** ([Washington Examiner](https://washingtonexaminer.com/policy/defense/4706575/guantanamo-bay-detainees-25-years-after-911)). (unverified) The prison cost about $540M a year in 2019 (NYT), which would be about $36M per detainee today if costs stayed flat.
 - Migrant camp: planned for 30,000 people ([NPR](https://www.npr.org/2025/06/23/nx-s1-5436898/trump-guantanamo-gitmo-migrants)). It averaged **16 people a day in fiscal 2026**, cost **$81–111M**, and held 8 people in September with about 350 troops supporting it ([CNN via Live5](https://www.live5news.com/2026/11/28/report-us-spent-81-million-holding-migrants-guantanamo-bay/), [Latin Times](https://www.latintimes.com/federal-watchdogs-expose-111m-guantanamo-detention-bill-fewer-30-migrants-daily-601630)).
 - Dec 2026: more troops and Marines arrived to rehearse sea interdiction, personnel recovery and casualty evacuation ([Foreign Policy](https://foreignpolicy.com/2026/12/23/trump-cuba-drones-military-action-guantanamo-bay-congress/)).
 - About **6,000 people** live on the base ([Military OneSource](https://installations.militaryonesource.mil/in-depth-overview/naval-station-guantanamo-bay)).
@@ -84,7 +84,7 @@
 **Short answer:** Less than you would think. Puerto Rico and Key West cover most of its military jobs. What only Guantánamo offers is legal status off US soil and a foothold inside Cuba.
 
 - Key West Naval Air Station overlooks the Florida Straits and hosts JIATF-South, the joint counter-drug task force.
-- Puerto Rico is US soil with big airfields. ⚠️ Reports say the old Roosevelt Roads base was reactivated for the 2025 Venezuela campaign.
+- Puerto Rico is US soil with big airfields. (unverified) Reports say the old Roosevelt Roads base was reactivated for the 2025 Venezuela campaign.
 - Guantánamo's harbor guards the Windward Passage, the shortest route from the US East Coast to Panama.
 - Downside: it sits about 70 km from El Salao, a site with a suspected Chinese-linked antenna field, and inside the range of any Cuban drone. In a war it is also a hostage.
 
@@ -101,7 +101,7 @@
 - Think tank CSIS found **four likely signals-intelligence sites** in satellite photos: Bejucal, Wajay and Calabazar near Havana, and El Salao near Santiago. CSIS says the evidence is "not conclusive" ([CSIS 2024](https://features.csis.org/hiddenreach/china-cuba-spy-sigint/)).
 - Bejucal finished a large new ring-shaped direction-finding antenna array, about 32 elements, that was likely working by June 2026 ([Defence Blog](https://defence-blog.com/china-linked-spy-site-in-cuba-is-now-fully-operational/), [CSIS](https://www.csis.org/analysis/new-activity-possible-chinese-intelligence-facilities-cuba)). El Salao's array is 130–200 m across and has been under construction since 2021.
 - Likely targets: launches from Cape Canaveral, plus the US Southern Command (Miami) and Central Command (Tampa) headquarters.
-- ⚠️ The Wall Street Journal reported in 2023, citing unnamed officials, that China would pay **"several billion dollars"** for a spy station ([Bloomberg on WSJ](https://www.bloomberg.com/news/articles/2023-06-20/china-cuba-in-talks-on-opening-military-training-site-wsj-says)). Cuba and China deny it, and critics call the story thin ([NSA archive](https://nsarchive.gwu.edu/sites/default/files/2024-09/2024-08-12_counterpunch.org-china_spy_bases_rumors_speculation_and_bad_analysis.pdf)).
+- (unverified) The Wall Street Journal reported in 2023, citing unnamed officials, that China would pay **"several billion dollars"** for a spy station ([Bloomberg on WSJ](https://www.bloomberg.com/news/articles/2023-06-20/china-cuba-in-talks-on-opening-military-training-site-wsj-says)). Cuba and China deny it, and critics call the story thin ([NSA archive](https://nsarchive.gwu.edu/sites/default/files/2024-09/2024-08-12_counterpunch.org-china_spy_bases_rumors_speculation_and_bad_analysis.pdf)).
 - Price benchmark: the Soviets paid Cuba about **$200M a year** for their Lourdes listening station until 2002 ([Wikipedia](https://en.wikipedia.org/wiki/Lourdes_SIGINT_station)).
 
 **So what:** Great powers pay real money to be close to the US, so this is the most concrete thing the US wants to deny.

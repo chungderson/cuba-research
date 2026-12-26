@@ -1,12 +1,12 @@
-# 🇨🇺 Why does the US care about Cuba?
+# United States Objectives in Cuba: Strategic and Economic Assessment
 
-> **The one-sentence answer:** Washington wants Cuba **blocked to rivals and doing what it's told**. It does **not** want to own it, because owning it would cost about 30 times as much as controlling it from outside.
+**Summary.** Washington seeks a Cuba that is closed to rival powers and compliant with US preferences. It does not seek to own or absorb the island, because absorption would cost roughly 30 times as much as steering it from outside.
 
-*Research as of December 26, 2026. Six research agents, one synthesis. Numbers are estimates. Confidence levels are in brackets.*
+*As of 26 December 2026. Figures are estimates unless sourced. Confidence levels are stated as probabilities.*
 
-> 👆 **How to read this:** skim the charts, then tap any **▶ Q:** line to open the full answer. There are 118 questions in all.
+Each section opens with the principal findings and supporting exhibits. Detailed questions and answers follow in collapsible panels. There are 118 questions in all.
 
-## 🧭 Big picture questions
+## 1. Overview
 
 <details>
 <summary><b>Q: Why is this happening in 2026 and not 2016?</b></summary>
@@ -44,13 +44,13 @@
 
 | Player | Wants most | Fears most |
 |---|---|---|
-| 🇺🇸 Washington | No rivals on the island, a compliant government | A refugee wave to Florida; owning the mess |
-| 🏛️ Castro family + GAESA | To keep their money and avoid prison | Ending up like Maduro, in a New York courtroom |
-| 🇨🇺 Ordinary Cubans | Power, food, a way out | Another decade of this |
-| 🇷🇺🇨🇳 Russia & China | A cheap thorn in America's side | Paying for it |
-| 🌴 Cuban-Americans | Justice, property, a free Cuba | A deal that launders the regime |
+| Washington | No rivals on the island, a compliant government | A refugee wave to Florida; responsibility for a failed state |
+| Castro family + GAESA | To keep their money and avoid prison | Ending up like Maduro, in a New York courtroom |
+| Ordinary Cubans | Power, food, a way out | Another decade of this |
+| Russia & China | A cheap thorn in America's side | Paying for it |
+| Cuban-Americans | Justice, property, a free Cuba | A deal that launders the regime |
 
-**So what:** an insider deal satisfies the first two rows and disappoints the last one. That is why it is likely, and why it would be politically messy.
+**So what:** an insider deal satisfies the first two rows and disappoints the last one. That is why it is likely, and why it would be politically contentious.
 **Confidence:** 70%
 
 </details>
@@ -63,7 +63,7 @@
 - **1898:** it had Cuba militarily and passed the Teller Amendment promising *not* to annex it.
 - **1901–1934:** it chose a veto (the Platt Amendment) over ownership.
 - **2026:** even with Cuba at its weakest, US officials talk about exile deals and licensing, not annexation.
-- **Cost:** absorbing about 10M people at German-reunification rates is about $1.25T. Puerto Rico already costs about $79B a year in federal flows ⚠️.
+- **Cost:** absorbing about 10M people at German-reunification rates is about $1.25T. Puerto Rico already costs about $79B a year in federal flows (unverified).
 
 **So what:** treat any "51st state" talk as noise. Watch licensing and asset deals instead.
 **Confidence:** 90%
@@ -115,22 +115,22 @@
 
 ---
 
-## 🗺️ Start with the map
+## 2. Geography and Strategic Position
 
 <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/Caribbean_general_map.png/960px-Caribbean_general_map.png" width="800" alt="Map of the Caribbean showing Cuba between Florida and Mexico">
 
 <sub>Map: Kmusser, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Caribbean_general_map.png), CC BY-SA 3.0</sub>
 
-**Look at where Cuba sits.** Every ship leaving the US Gulf coast (Houston, New Orleans, Corpus Christi) has only two ways out:
+**Cuba borders both maritime exits from the US Gulf of Mexico.** Every vessel leaving Houston, New Orleans or Corpus Christi must pass through one of two channels:
 
-1. 🚢 **The Florida Straits**, between Cuba and Florida
-2. 🚢 **The Yucatán Channel**, between Cuba and Mexico
+1. **The Florida Straits**, between Cuba and Florida
+2. **The Yucatán Channel**, between Cuba and Mexico
 
-Cuba borders **both**. About **97% of US crude oil exports** and **95% of US LNG exports** load on the Gulf. That is roughly **$250 billion a year** of energy sailing past Cuba [90%].
+About 97% of US crude oil exports and 95% of US LNG exports load on the Gulf, roughly $250 billion a year of energy passing Cuba (confidence 90%).
 
-> 💡 **Why it matters more in 2026:** with Hormuz traffic still about 80% below pre-war levels and the Panama Canal rationed, the US Gulf is now the world's swing energy supplier. That makes Cuba's two straits arguably the most important energy chokepoints on Earth right now.
+**The position matters more in 2026 than at any time since 1962.** With Hormuz traffic about 80% below pre-war levels and Panama Canal transits rationed, the US Gulf has become the world's swing energy supplier, and the two channels Cuba borders are among the most consequential energy chokepoints in the world.
 
-#### 🔍 Dig deeper. Tap a question to open it.
+#### Questions and answers
 
 <details>
 <summary><b>Q: How many ships actually pass Cuba a day?</b></summary>
@@ -140,7 +140,7 @@ Cuba borders **both**. About **97% of US crude oil exports** and **95% of US LNG
 - Yucatán Channel (Cuba to Mexico, about 217 km wide): **49 ships a day, 27 of them tankers**. That is the 7-day average to Dec 20, 2026, from IMF PortWatch satellite ship-tracking data ([PortWatch via davemanuel.com](https://www.davemanuel.com/shipping-chokepoints.php)).
 - Windward Passage (Cuba to Haiti, about 80 km wide): **16 a day, up 15% on a year ago** ([same](https://www.davemanuel.com/shipping-chokepoints.php)).
 - For scale, the Panama Canal now handles 28 a day, down 15% and capped at 32 bookings a day since Sept 15, 2026 ([same](https://www.davemanuel.com/shipping-chokepoints.php)).
-- Florida Straits (Key West to Havana, about 150 km): ⚠️ **not tracked by PortWatch.** My guess is 60–120 a day, counting Gulf-to-Europe traffic, Gulf-to-East-Coast traffic and cruise ships.
+- Florida Straits (Key West to Havana, about 150 km): (unverified) **not tracked by PortWatch.** My guess is 60–120 a day, counting Gulf-to-Europe traffic, Gulf-to-East-Coast traffic and cruise ships.
 - Small next to Asia: the Malacca Strait handles about 213 a day and the Taiwan Strait about 205 ([same](https://www.davemanuel.com/shipping-chokepoints.php)).
 
 **So what:** Cuba's value is not raw ship count. It is that nearly everything leaving the US Gulf has to sail past it.
@@ -156,7 +156,7 @@ Cuba borders **both**. About **97% of US crude oil exports** and **95% of US LNG
 - Crude oil: US exports were **4.0 million barrels a day in 2025**, and about **97% loaded on the Gulf Coast** ([EIA](https://www.eia.gov/todayinenergy/detail.php?id=67324), share computed from [EIA's regional table](https://eia.gov/dnav/peT/PET_MOVE_EXP_A_EPC0_EEX_MBBL_A.htm)).
 - Liquefied natural gas (LNG): a record **~111 million tonnes in 2025, 26% of world LNG trade** ([LSEG via PGJ](https://pgjonline.com/news/2026/january/us-lng-exports-top-111-mmt-in-record-year-driven-by-new-capacity), [EIA](https://www.eia.gov/todayinenergy/detail.php?id=67864)). About 95% leaves from the Gulf.
 - Texas seaports alone moved **$429B of trade in 2024**, of which Houston was $224B ([Texas Comptroller](https://comptroller.texas.gov/economy/economic-data/ports/2024/houston.php)).
-- ⚠️ My rough split of the $250B: crude ~$90B, fuels like diesel and propane ~$110B, LNG ~$45–50B, at 2025 prices.
+- (unverified) My rough split of the $250B: crude ~$90B, fuels like diesel and propane ~$110B, LNG ~$45–50B, at 2025 prices.
 - Unlike the Red Sea, the Gulf has no detour. Red Sea shippers could go around Africa. A Gulf ship's only choices are the Florida Straits or the Yucatán Channel.
 
 **So what:** About 0.8% of US GDP and a quarter of world LNG trade pass within range of whoever runs Cuba.
@@ -170,7 +170,7 @@ Cuba borders **both**. About **97% of US crude oil exports** and **95% of US LNG
 **Short answer:** Not close them, but probably make them expensive and scary for a while, the way Yemen's Houthis did to the Red Sea.
 
 - The Houthi benchmark: with Iranian drones and missiles, a poor militia cut Suez Canal traffic by **66%** ([Maersk via FDD](https://www.fdd.org/analysis/maersk-reports-houthi-attacks-cause-66-percent-drop-in-suez-canal-traffic/)) and cost Egypt **about $7B of canal revenue in 2024** ([Euronews](https://www.euronews.com/2025/04/17/egypts-suez-canal-revenue-fell-sharply-in-2024-on-regional-tensions)).
-- What Cuba might have: ⚠️ US officials told Axios that Cuba has stockpiled **300+ attack drones from Russia and Iran since 2023** ([Axios](https://axios.com/2026/05/17/us-military-drones-cuba)). Foreign Policy [could not verify it](https://foreignpolicy.com/2026/07/17/cuba-iran-drones-trump-venezuela-us-military/), and Havana calls it fabricated.
+- What Cuba might have: (unverified) US officials told Axios that Cuba has stockpiled **300+ attack drones from Russia and Iran since 2023** ([Axios](https://axios.com/2026/05/17/us-military-drones-cuba)). Foreign Policy [could not verify it](https://foreignpolicy.com/2026/07/17/cuba-iran-drones-trump-venezuela-us-military/), and Havana calls it fabricated.
 - Against Cuba: it sits 150 km from US airbases, it has no protected resupply line from Iran, and in 2026 its own power grid runs a few hours a day ([PBS](https://www.pbs.org/newshour/politics/as-trump-administration-rhetoric-against-cuba-rises-how-likely-is-the-u-s-to-invade)).
 - Track record: in 67 years a hostile Cuba has interfered with sea traffic about once. Cuban jets sank the Bahamian patrol boat *Flamingo* in 1980.
 
@@ -182,9 +182,9 @@ Cuba borders **both**. About **97% of US crude oil exports** and **95% of US LNG
 <details>
 <summary><b>Q: Why did the Iran war make Cuba's location worth more?</b></summary>
 
-**Short answer:** With the Strait of Hormuz mostly shut, the US Gulf became the world's backup energy tap, and that tap drains past Cuba.
+**Short answer:** With the Strait of Hormuz mostly shut, the US Gulf became the world's backup energy supplier, and those supplies pass Cuba.
 
-- Hormuz traffic is **about 80% below pre-war levels** (UKMTO, Dec 2026; [Tehran Times](https://www.tehrantimes.com/news/533048)). PortWatch data via a third party shows ~92% below a year earlier in the week to Dec 20 ⚠️ (PortWatch data via a third party; ships with transponders off are missed) ([davemanuel.com](https://www.davemanuel.com/shipping-chokepoints.php)).
+- Hormuz traffic is **about 80% below pre-war levels** (UKMTO, Dec 2026; [Tehran Times](https://www.tehrantimes.com/news/533048)). PortWatch data via a third party shows ~92% below a year earlier in the week to Dec 20 (unverified) (PortWatch data via a third party; ships with transponders off are missed) ([davemanuel.com](https://www.davemanuel.com/shipping-chokepoints.php)).
 - Normally about **20% of world LNG** goes through Hormuz, and Qatar has no other exit ([Kpler](https://www.kpler.com/es/blog/middle-east-conflict---gas-market-implications-a-continuing-assessment)).
 - US LNG plants were already running near full capacity while prices abroad hit up to **6x US prices** ([Gulf News](https://gulfnews.com/amp/story/business%2Fus-at-full-capacity-as-hormuz-crisis-squeezes-global-lng-prices-surge-1.500521857)).
 - The Panama Canal is also restricted (32 bookings a day), so three of the world's big chokepoints are under stress at once.
@@ -200,7 +200,7 @@ Cuba borders **both**. About **97% of US crude oil exports** and **95% of US LNG
 **Short answer:** It is mostly a legal gray zone, plus a staging base inside the country the US is threatening. The rent is $4,085 a year, and Cuba refuses to cash the checks.
 
 - Size and rent: **45 square miles**, leased since 1903. The rent was set at **$4,085 a year in 1974**. Cuba has cashed one check since 1959, and Fidel Castro said that one was a mistake ([CRS](https://www.everycrsreport.com/reports/R44137.html), [Gizmodo](https://gizmodo.com/the-u-s-tries-to-pay-cuba-about-4-000-a-year-to-lease-1672292682)).
-- Prisoners: **15 terrorism-era detainees remain** ([Washington Examiner](https://washingtonexaminer.com/policy/defense/4706575/guantanamo-bay-detainees-25-years-after-911)). ⚠️ The prison cost about $540M a year in 2019 (NYT), which would be about $36M per detainee today if costs stayed flat.
+- Prisoners: **15 terrorism-era detainees remain** ([Washington Examiner](https://washingtonexaminer.com/policy/defense/4706575/guantanamo-bay-detainees-25-years-after-911)). (unverified) The prison cost about $540M a year in 2019 (NYT), which would be about $36M per detainee today if costs stayed flat.
 - Migrant camp: planned for 30,000 people ([NPR](https://www.npr.org/2025/06/23/nx-s1-5436898/trump-guantanamo-gitmo-migrants)). It averaged **16 people a day in fiscal 2026**, cost **$81–111M**, and held 8 people in September with about 350 troops supporting it ([CNN via Live5](https://www.live5news.com/2026/11/28/report-us-spent-81-million-holding-migrants-guantanamo-bay/), [Latin Times](https://www.latintimes.com/federal-watchdogs-expose-111m-guantanamo-detention-bill-fewer-30-migrants-daily-601630)).
 - Dec 2026: more troops and Marines arrived to rehearse sea interdiction, personnel recovery and casualty evacuation ([Foreign Policy](https://foreignpolicy.com/2026/12/23/trump-cuba-drones-military-action-guantanamo-bay-congress/)).
 - About **6,000 people** live on the base ([Military OneSource](https://installations.militaryonesource.mil/in-depth-overview/naval-station-guantanamo-bay)).
@@ -216,7 +216,7 @@ Cuba borders **both**. About **97% of US crude oil exports** and **95% of US LNG
 **Short answer:** Less than you would think. Puerto Rico and Key West cover most of its military jobs. What only Guantánamo offers is legal status off US soil and a foothold inside Cuba.
 
 - Key West Naval Air Station overlooks the Florida Straits and hosts JIATF-South, the joint counter-drug task force.
-- Puerto Rico is US soil with big airfields. ⚠️ Reports say the old Roosevelt Roads base was reactivated for the 2025 Venezuela campaign.
+- Puerto Rico is US soil with big airfields. (unverified) Reports say the old Roosevelt Roads base was reactivated for the 2025 Venezuela campaign.
 - Guantánamo's harbor guards the Windward Passage, the shortest route from the US East Coast to Panama.
 - Downside: it sits about 70 km from El Salao, a site with a suspected Chinese-linked antenna field, and inside the range of any Cuban drone. In a war it is also a hostage.
 
@@ -233,7 +233,7 @@ Cuba borders **both**. About **97% of US crude oil exports** and **95% of US LNG
 - Think tank CSIS found **four likely signals-intelligence sites** in satellite photos: Bejucal, Wajay and Calabazar near Havana, and El Salao near Santiago. CSIS says the evidence is "not conclusive" ([CSIS 2024](https://features.csis.org/hiddenreach/china-cuba-spy-sigint/)).
 - Bejucal finished a large new ring-shaped direction-finding antenna array, about 32 elements, that was likely working by June 2026 ([Defence Blog](https://defence-blog.com/china-linked-spy-site-in-cuba-is-now-fully-operational/), [CSIS](https://www.csis.org/analysis/new-activity-possible-chinese-intelligence-facilities-cuba)). El Salao's array is 130–200 m across and has been under construction since 2021.
 - Likely targets: launches from Cape Canaveral, plus the US Southern Command (Miami) and Central Command (Tampa) headquarters.
-- ⚠️ The Wall Street Journal reported in 2023, citing unnamed officials, that China would pay **"several billion dollars"** for a spy station ([Bloomberg on WSJ](https://www.bloomberg.com/news/articles/2023-06-20/china-cuba-in-talks-on-opening-military-training-site-wsj-says)). Cuba and China deny it, and critics call the story thin ([NSA archive](https://nsarchive.gwu.edu/sites/default/files/2024-09/2024-08-12_counterpunch.org-china_spy_bases_rumors_speculation_and_bad_analysis.pdf)).
+- (unverified) The Wall Street Journal reported in 2023, citing unnamed officials, that China would pay **"several billion dollars"** for a spy station ([Bloomberg on WSJ](https://www.bloomberg.com/news/articles/2023-06-20/china-cuba-in-talks-on-opening-military-training-site-wsj-says)). Cuba and China deny it, and critics call the story thin ([NSA archive](https://nsarchive.gwu.edu/sites/default/files/2024-09/2024-08-12_counterpunch.org-china_spy_bases_rumors_speculation_and_bad_analysis.pdf)).
 - Price benchmark: the Soviets paid Cuba about **$200M a year** for their Lourdes listening station until 2002 ([Wikipedia](https://en.wikipedia.org/wiki/Lourdes_SIGINT_station)).
 
 **So what:** Great powers pay real money to be close to the US, so this is the most concrete thing the US wants to deny.
@@ -303,23 +303,23 @@ Cuba borders **both**. About **97% of US crude oil exports** and **95% of US LNG
 
 ---
 
-## 💰 Is Cuba a prize? Not really. It's small.
+## 3. Economic Value
 
 **Cuba's economy is about one-sixth the size of the Dominican Republic's, and even a full opening leaves it smaller than the DR by 2036.**
 
 ![Gross domestic product](assets/economy-size.png)
 
-- Cuba's economy is about **$20B**, smaller than Vermont's [75%].
-- Even if it fully opened up, it would reach only about **$56B by 2036** [60%].
-- If it had kept pace with the Dominican Republic or Costa Rica since 1959, it would be a **$130–200B** economy. Sixty years of a failed model cost that much.
+- Cuba's economy is about $20 billion in dollar terms, smaller than Vermont's (confidence 75%).
+- A full normalization would lift it to about $56 billion by 2036 (confidence 60%).
+- Had Cuba kept pace with the Dominican Republic or Costa Rica since 1959, it would be a $130–200 billion economy. The difference is the cumulative cost of the economic model.
 
 **Doctors earn Cuba more than twice what everything it mines and grows does.**
 
 ![Export earnings](assets/exports.png)
 
-**Surprise:** Cuba earns more from **renting out its doctors** abroad than from everything it mines and grows combined. Its main asset is people, and they are leaving. About 2.5% of the population emigrated in 2025 alone.
+Cuba's principal asset is its labor force, and it is shrinking. About 2.5% of the population emigrated in 2025 alone.
 
-#### 🔍 Dig deeper. Tap a question to open it.
+#### Questions and answers
 
 <details>
 <summary><b>Q: How big is Cuba's economy in dollars right now?</b></summary>
@@ -359,8 +359,8 @@ Cuba borders **both**. About **97% of US crude oil exports** and **95% of US LNG
 **Short answer:** Probably $130–200 billion a year, 6–10 times what it is now.
 
 - In 1957, Cuba's income per person was about **76% of Costa Rica's** on the Maddison historical data ([Nintil summary](https://nintil.com/1-the-paradox-of-cuban-gdp/)).
-- Holding that ratio today: 0.76 × Costa Rica's ~$18.5k ≈ $14k per person. × 9.4–11M people = **$132–155B**. ⚠️ Costa Rica's figure is from memory (IMF).
-- Cuba was roughly 1.5–2 times as rich as the Dominican Republic in the 1950s ⚠️ (from memory). Holding that against the DR's ~$11k gives $16–22k per person, or **$155–207B**.
+- Holding that ratio today: 0.76 × Costa Rica's ~$18.5k ≈ $14k per person. × 9.4–11M people = **$132–155B**. (unverified) Costa Rica's figure is from memory (IMF).
+- Cuba was roughly 1.5–2 times as rich as the Dominican Republic in the 1950s (unverified) (from memory). Holding that against the DR's ~$11k gives $16–22k per person, or **$155–207B**.
 - Puerto Rico (~$40k per person) doesn't make a fair comparison, because US federal transfers inflate its income.
 - Implied lost output: about **$110–180B every year**. This is a ceiling, not a forecast, because 60 years of missing investment can't be rebuilt in ten.
 
@@ -378,7 +378,7 @@ Cuba borders **both**. About **97% of US crude oil exports** and **95% of US LNG
 - **Bear** (the party stays in charge, partial opening): 18 × 1.0 × (1.04 × 1.02)^10 ≈ **$32B**.
 - **Base** (embargo lifted around 2028, International Monetary Fund loans, debts restructured, Cuban-American money flows in): 18 × 1.3 × (1.07 × 1.02)^10 ≈ **$56B**.
 - **Bull** (clean break like the Baltic states after 1991): 18 × 1.5 × (1.09 × 1.03)^10 ≈ **$86B**.
-- Reality check ⚠️ (World Bank figures from memory): dollar income per person grew about 2.4× in Vietnam over 1994–2004, about 2.6× in Poland over 1990–2000 and about 5–6× in Estonia over 1993–2003. The base case's 3.1× sits in the middle.
+- Reality check (unverified) (World Bank figures from memory): dollar income per person grew about 2.4× in Vietnam over 1994–2004, about 2.6× in Poland over 1990–2000 and about 5–6× in Estonia over 1993–2003. The base case's 3.1× sits in the middle.
 
 **So what:** Even the bull case makes Cuba a Wyoming-sized market. Its value to the US is strategic and political more than commercial.
 **Confidence:** 60% (assuming real normalization actually happens)
@@ -406,10 +406,10 @@ Cuba borders **both**. About **97% of US crude oil exports** and **95% of US LNG
 
 **Short answer:** Mostly no. It's a useful niche source, not a game-changer: about 1% of world supply now, and maybe 3–4% with billions of dollars of new investment.
 
-- Cuba holds about **500,000 tonnes** of cobalt reserves, about **4.2% of the world's**, ranked 5th ([USGS via Periódico Cubano](https://www.periodicocubano.com/cuba-posee-la-quinta-mayor-reserva-mundial-de-cobalto-segun-informe-de-eeuu/?amp=1)). ⚠️ I have not checked this against the USGS table itself.
+- Cuba holds about **500,000 tonnes** of cobalt reserves, about **4.2% of the world's**, ranked 5th ([USGS via Periódico Cubano](https://www.periodicocubano.com/cuba-posee-la-quinta-mayor-reserva-mundial-de-cobalto-segun-informe-de-eeuu/?amp=1)). (unverified) I have not checked this against the USGS table itself.
 - In 2025 the mine at Moa (a 50/50 joint venture of Canada's Sherritt and Cuba's state nickel company) produced **2,729 t of cobalt and 25,240 t of nickel**, down from 3,206 t and 30,331 t ([Energynews](https://energynews.pro/cuba-sherritt-fait-etat-de-defis-operationnels-sur-sa-mine-de-nickel)). In 2026 it stopped entirely for lack of fuel ([Al Jazeera](https://www.aljazeera.com/news-analysis/2026/12/18/cubas-gdp-collapses-us-imposes-new-sanctions-what-we-know)).
-- Revenue today ≈ 35kt nickel × $15.5k + 3kt cobalt × $45k ≈ **$0.7B**. Scaled up to 100kt + 10kt ≈ **$2B a year**. ⚠️ The nickel price is my assumption.
-- Odd angle: Congo halted cobalt exports again on 30 November 2026, and the price jumped to about **$49,600 per tonne** ([Kalkine](https://kalkine.co.uk/news/general-news/how-congos-second-cobalt-export-halt-lifted-prices-48-to-49585)). Moa's cobalt is refined in Canada, not China. ⚠️ Cuba doesn't appear to be on the US clean-energy law's (IRA's) list of "countries of concern," but I have not confirmed this.
+- Revenue today ≈ 35kt nickel × $15.5k + 3kt cobalt × $45k ≈ **$0.7B**. Scaled up to 100kt + 10kt ≈ **$2B a year**. (unverified) The nickel price is my assumption.
+- Odd angle: Congo halted cobalt exports again on 30 November 2026, and the price jumped to about **$49,600 per tonne** ([Kalkine](https://kalkine.co.uk/news/general-news/how-congos-second-cobalt-export-halt-lifted-prices-48-to-49585)). Moa's cobalt is refined in Canada, not China. (unverified) Cuba doesn't appear to be on the US clean-energy law's (IRA's) list of "countries of concern," but I have not confirmed this.
 - Cuban cobalt is a by-product of nickel, so its economics depend on nickel prices, which Indonesian oversupply has pushed down.
 
 **So what:** Cobalt makes a nice talking point for a deal and doesn't really explain US motives.
@@ -424,8 +424,8 @@ Cuba borders **both**. About **97% of US crude oil exports** and **95% of US LNG
 
 - The US Geological Survey's 2025 estimate: a mean of **4.1 billion barrels of oil and 13.3 trillion cubic feet of gas** undiscovered in the North Cuba area, down from 4.6 billion barrels (range 1–9) in 2010 ([USGS 2025](https://pubs.usgs.gov/publication/fs20253029); [USGS 2010](https://pubs.usgs.gov/of/2010/1029/)).
 - In 2012, the Scarabeo 9 rig drilled three deepwater wells, for Spain's Repsol in May, Malaysia's Petronas in August and Venezuela's PDVSA in the autumn. All three were dry or uncommercial. One found oil in rock too dense to flow ([OGJ](https://www.ogj.com/articles/2012/05/repsol-declares-cuba-deepwater-wildcat-dry.html); [Capital FM/AP](https://www.capitalfm.co.ke/business/2012/08/cuba-offshore-oil-exploration-suffers-another-setback/)).
-- Repsol noted that about 4 in 5 offshore exploratory wells fail anyway. The embargo made it worse: rigs with more than 10% US parts couldn't be used, so there was only one rig. ⚠️ The 10% rule is from memory.
-- On land, Australia's Melbana (30%) and Angola's Sonangol (70%) had produced **more than 36,000 barrels** from the Alameda-2 well by September 2025 ([Melbana/OGJ](https://www.ogj.com/drilling-production/production-operations/article/55263393/melbana-energy-to-increase-production-onshore-cuba)). At Cuba's consumption ⚠️ (about 100k+ barrels a day), that covers a few hours of the country's demand.
+- Repsol noted that about 4 in 5 offshore exploratory wells fail anyway. The embargo made it worse: rigs with more than 10% US parts couldn't be used, so there was only one rig. (unverified) The 10% rule is from memory.
+- On land, Australia's Melbana (30%) and Angola's Sonangol (70%) had produced **more than 36,000 barrels** from the Alameda-2 well by September 2025 ([Melbana/OGJ](https://www.ogj.com/drilling-production/production-operations/article/55263393/melbana-energy-to-increase-production-onshore-cuba)). At Cuba's consumption (unverified) (about 100k+ barrels a day), that covers a few hours of the country's demand.
 - Expected value: 4.1B barrels × 25% chance it's commercial × 40% recoverable × $4–8 per barrel in the ground ≈ **$1.6–3.3B**, once. For scale, Guyana has about 11B barrels already *discovered*.
 
 **So what:** Oil is a lottery ticket. The real energy gain from normalization is cheap imported fuel, not exports.
@@ -454,11 +454,11 @@ Cuba borders **both**. About **97% of US crude oil exports** and **95% of US LNG
 
 **Short answer:** Ordinary homes went for roughly $25–40k in 2022. Mansions in Miramar and Vedado are now advertised at $600k to $1.2M, and prices are rising on bets that the regime falls.
 
-- A 2022 analysis of listings on Revolico (Cuba's Craigslist) put the average Havana house at **$40,560** ([elTOQUE](https://eltoque.com/en/houseapartment-prices-in-cuba-where-is-it-cheaper-to-buy)). ⚠️ That figure is old.
+- A 2022 analysis of listings on Revolico (Cuba's Craigslist) put the average Havana house at **$40,560** ([elTOQUE](https://eltoque.com/en/houseapartment-prices-in-cuba-where-is-it-cheaper-to-buy)). (unverified) That figure is old.
 - Revolico in 2026 has many listings at **$600–900k** in Siboney, Miramar and Vedado, and pre-1959 mansions at about **$1–1.2M**. These are asking prices, not sales ([CiberCuba](https://en.cibercuba.com/noticias/2026-04-24-u1-e199894-s27061-nid327048-suben-precios-casas-habana-mercado-mueve-posible)).
 - Agents say prices in Miramar and Vedado rose in April 2026 "in light of a possible political change," but are still **40–50% below** their peak during the 2015–16 thaw (same source).
 - Top-end rents are **$1,800–3,000 a month** in a country where state wages are a few dollars a month at the street rate ([CiberCuba](https://en.cibercuba.com/noticias/2026-06-14-u1-e135253-s27061-nid332268-nubes-apartamentos-casas-ofertan-habana-1800-dolares)).
-- Island-wide guess: about 4M homes ⚠️ × $10–15k ≈ $40–60B today. If prices rose 3–4×, the way Prague's and Tallinn's did in the 1990s, that becomes **$160–240B**. That single revaluation is bigger than ten years of foreign investment.
+- Island-wide guess: about 4M homes (unverified) × $10–15k ≈ $40–60B today. If prices rose 3–4×, the way Prague's and Tallinn's did in the 1990s, that becomes **$160–240B**. That single revaluation is bigger than ten years of foreign investment.
 
 **So what:** The biggest pot of money in an opening is Cubans' own houses, and the diaspora is the buyer best placed to get there first.
 **Confidence:** 50%
@@ -473,7 +473,7 @@ Cuba borders **both**. About **97% of US crude oil exports** and **95% of US LNG
 - Mariel's container terminal, built with Brazilian money, has capacity for **800,000 TEU a year** (a TEU is one standard 20-foot container). It handled **322,000** in 2019 and about 300,000 in 2023 ([OnCuba](https://oncubanews.com/en/cuba/economy/cuban-economy/the-most-modern-container-terminal-in-latin-america-is-in-cuba/)).
 - Kingston handled **2.66M TEU** in 2025 ([Lloyd's List](https://www.lloydslist.com/LL1158175/83-Kingston-Jamaica)). More than 84% of the traffic at both Kingston and Freeport is transshipment, meaning containers moved between ships ([PortEconomics](https://www.porteconomics.eu/2023-ranking-top-caribbean-ports-container-terminals-gateway-and-transhipment-insights/)).
 - The surrounding special economic zone had **64 approved projects and $3.2B** of committed investment by 2023 ([Horizonte Cubano](https://horizontecubano.law.columbia.edu/news/mariel-special-development-zone-its-eleventh-anniversary-results-and-lessons)). Committed money is not money actually spent.
-- Even at 1.5M TEU, the port earns only 1.5M × ~$125 ≈ **$0.2B a year**. ⚠️ The per-container fee is my estimate.
+- Even at 1.5M TEU, the port earns only 1.5M × ~$125 ≈ **$0.2B a year**. (unverified) The per-container fee is my estimate.
 - Its real value would be as Cuba's own gateway and as a site for factories serving the US market, 90 miles from Florida.
 
 **So what:** Mariel is a modest commercial asset. As a deepwater port next to the Florida Straits, its strategic value (workstream 01) probably outweighs its commercial value.
@@ -487,8 +487,8 @@ Cuba borders **both**. About **97% of US crude oil exports** and **95% of US LNG
 **Short answer:** In order: Cuban-American families buying houses and businesses, cruise lines and Miami airlines, buyers of defaulted Cuban debt, and Spanish hotel chains that are already there. US-linked capital might capture about $30–60B in total over a decade.
 
 - **Diaspora:** 2.9M people of Cuban origin in the US, 61% of them in Florida ([Pew](https://www.pewresearch.org/short-reads/2026/05/07/10-facts-about-cubans-in-the-u-s/)). They have relatives on the island and already move money through informal channels, which now carry more than 95% of remittances ([CubaNet](https://www.cubanet.org/gaesa-has-lost-control-over-95-of-remittances-according-to-cuba-siglo-xxi/)).
-- **Cruise lines:** Cuba was about 1% of Carnival's capacity when the US banned cruises there on 5 June 2019, and nearly 800,000 bookings were affected ([Fortune](https://fortune.com/2019/06/06/cuba-cruise-ban)). With 2–3M passengers a year, that is roughly $0.4–0.8B a year in new revenue across Carnival, Royal Caribbean and Norwegian. ⚠️ My estimate.
-- **Debt buyers:** old defaulted Cuban bank loans trade for cents on the dollar. Restructuring them, as happened in Eastern Europe, could multiply their value 2–3×. ⚠️ Prices and the roughly $7–10B face value are unverified.
+- **Cruise lines:** Cuba was about 1% of Carnival's capacity when the US banned cruises there on 5 June 2019, and nearly 800,000 bookings were affected ([Fortune](https://fortune.com/2019/06/06/cuba-cruise-ban)). With 2–3M passengers a year, that is roughly $0.4–0.8B a year in new revenue across Carnival, Royal Caribbean and Norwegian. (unverified) My estimate.
+- **Debt buyers:** old defaulted Cuban bank loans trade for cents on the dollar. Restructuring them, as happened in Eastern Europe, could multiply their value 2–3×. (unverified) Prices and the roughly $7–10B face value are unverified.
 - **Hotels:** Spain's Meliá and Iberostar already run Cuban hotels. US chains would come later and face lawsuits over confiscated property.
 - **Rough option value:** $30–60B payoff × 25–35% chance of an opening within 5 years ≈ **$10–20B** today. That is about 0.1% of US GDP.
 
@@ -504,7 +504,7 @@ Cuba borders **both**. About **97% of US crude oil exports** and **95% of US LNG
 
 - The US Foreign Claims Settlement Commission certified **nearly 6,000 claims worth $1.9B** in principal. With 6% simple interest, the total now exceeds **$9B** ([The Real Deal](https://therealdeal.com/international/2026/03/19/decades-old-cuba-property-claims-loom)). Estimates run from $7B to $10B ([Bloomberg Law](https://news.bloomberglaw.com/international-trade/us-not-updating-asset-claims-against-cuba-even-as-trade-beckons); [CBS Miami](https://www.cbsnews.com/miami/news/trumps-cuba-threats-revive-exile-hopes-fears-over-property-claims/)).
 - The 1996 Helms-Burton law makes settling these claims a condition for Congress lifting the embargo.
-- In 2026 the Supreme Court decided *Havana Docks*, which lets claimants sue private companies that profit from confiscated property, and *Exxon*, which lets them sue Cuban state companies, though ⚠️ collecting on a judgment may still be limited ([Cleary Gottlieb](https://www.clearygottlieb.com/news-and-insights/publication-listing/libertad-act-eliminates-sovereign-immunity-of-cuban-agencies-and-instrumentalities)).
+- In 2026 the Supreme Court decided *Havana Docks*, which lets claimants sue private companies that profit from confiscated property, and *Exxon*, which lets them sue Cuban state companies, though (unverified) collecting on a judgment may still be limited ([Cleary Gottlieb](https://www.clearygottlieb.com/news-and-insights/publication-listing/libertad-act-eliminates-sovereign-immunity-of-cuban-agencies-and-instrumentalities)).
 - Scale check: $9B is about **45% of Cuba's entire annual output** (9 ÷ 20). Full cash payment is impossible, so any deal would pay in land, equity or bonds.
 - Cuban-Americans who were Cuban citizens when their property was taken hold much larger claims that were never certified.
 
@@ -515,7 +515,7 @@ Cuba borders **both**. About **97% of US crude oil exports** and **95% of US LNG
 
 ---
 
-## 🏭 How Cuba's economy actually works
+## 4. Structure of the Cuban Economy
 
 **Cuba's dollar income fell from about $16.4B in 2019 to about $4.4B in 2026, a 73% drop.** That covers food imports and some fuel, and nothing else.
 
@@ -530,18 +530,18 @@ Cuba borders **both**. About **97% of US crude oil exports** and **95% of US LNG
 
 <table><tr><td width="50%"><img src="assets/fuel.png" width="100%"></td><td width="50%"><img src="assets/sugar.png" width="100%"></td></tr></table>
 
-#### 🔍 Dig deeper. Tap a question to open it.
+#### Questions and answers
 
 | Hard-currency source (USD B/yr) | 2019 | 2024 | 2026 est. |
 |---|---|---|---|
-| Medical and professional services | 6.3 ⚠️ | 5.3 | ~2.0 ⚠️ |
+| Medical and professional services | 6.3 (unverified) | 5.3 | ~2.0 (unverified) |
 | Remittances | 3.7 | 1.1 | 0.75 |
-| Tourism (gross) | ~2.6 ⚠️ | ~1.1 ⚠️ | ~0.35 |
-| Venezuelan oil (in kind) | ~1.4 ⚠️ | ~0.8 | ~0.05 |
-| Tobacco (Habanos sales) | 0.53 ⚠️ | 0.83 | ~0.5 ⚠️ |
-| Nickel and cobalt | ~0.7 ⚠️ | ~0.6 | ~0.1 |
-| Rum, sugar and other goods | ~0.8 ⚠️ | ~0.6 ⚠️ | ~0.3 ⚠️ |
-| FDI/Mariel and Russia/China aid | ~0.4 ⚠️ | ~0.2 ⚠️ | ~0.4 ⚠️ |
+| Tourism (gross) | ~2.6 (unverified) | ~1.1 (unverified) | ~0.35 |
+| Venezuelan oil (in kind) | ~1.4 (unverified) | ~0.8 | ~0.05 |
+| Tobacco (Habanos sales) | 0.53 (unverified) | 0.83 | ~0.5 (unverified) |
+| Nickel and cobalt | ~0.7 (unverified) | ~0.6 | ~0.1 |
+| Rum, sugar and other goods | ~0.8 (unverified) | ~0.6 (unverified) | ~0.3 (unverified) |
+| FDI/Mariel and Russia/China aid | ~0.4 (unverified) | ~0.2 (unverified) | ~0.4 (unverified) |
 | **Total** | **~16.4** | **~10.6** | **~4.4 (−73%)** |
 
 <details>
@@ -564,7 +564,7 @@ Cuba borders **both**. About **97% of US crude oil exports** and **95% of US LNG
 
 **Short answer:** Mostly doctors, remittances, tourists and Venezuelan oil. In order of size: doctors about −$4B, remittances −$3B, tourism −$2.2B, Venezuelan oil −$1.4B.
 
-- Medical services earned $6.4B in 2018 ([CEPR](https://cepr.net/publications/us-sanctions-and-the-sharp-rise-in-infant-mortality-in-cuba/)) and $5.3B in 2024 ([WSJ/To Vima](https://www.tovima.com/wsj/u-s-targets-one-of-cubas-last-lifelines-its-army-of-overseas-doctors/)). For 2026 I estimate about $2B ⚠️: Venezuela is gone and 8+ countries have cancelled.
+- Medical services earned $6.4B in 2018 ([CEPR](https://cepr.net/publications/us-sanctions-and-the-sharp-rise-in-infant-mortality-in-cuba/)) and $5.3B in 2024 ([WSJ/To Vima](https://www.tovima.com/wsj/u-s-targets-one-of-cubas-last-lifelines-its-army-of-overseas-doctors/)). For 2026 I estimate about $2B (unverified): Venezuela is gone and 8+ countries have cancelled.
 - Remittances: $3.72B (2019) → $1.11B (2024) → $0.75B (2026 projection) ([Havana Consulting Group](https://www.periodicocubano.com/cuba-cerraria-2026-con-la-peor-cifra-de-remesas-en-mas-de-dos-decadas/)).
 - Tourism earned $917M in 2025 ([Prensa Latina](https://www.prensa-latina.cu/2025/12/18/cuba-impulsa-exportaciones-para-reactivar-su-economia/)). Arrivals fell 66% in Jan–Oct 2026 ([CEPAL via Rio Times](https://www.riotimesonline.com/cuba-economy-shrinks-over-11-percent-2026/)).
 - Food alone costs about $2.4B a year ([WFP USA](https://wfpusa.org/?p=71531)), which is more than half of 2026 income.
@@ -598,7 +598,7 @@ Cuba borders **both**. About **97% of US crude oil exports** and **95% of US LNG
 - elTOQUE's street rate: 304 at end-2024, 435 at end-2025, 730 in Sep 2026, 985 on 1 Dec 2026 and 970 on 16–23 Dec ([CiberCuba](https://en.cibercuba.com/noticias/2025-12-31-u1-e199370-s27061-nid317601-desploma-divisa-mercado-negro-cubano-este-fin-ano), [Directorio Cubano](https://www.directoriocubano.info/cuba/dolar-cuba-hoy-tasas-usd-euro-monedas-17-diciembre-2026/)).
 - There are three official rates, 24, 120 and a "floating" one (410 at launch on 18 Dec 2025, ~678 by Sep 2026), and all of them sit below the street rate ([Prensa Latina](https://www.prensa-latina.cu/2025/12/17/cuba-anuncia-transformacion-gradual-de-su-mercado-cambiario/)).
 - The 2026 budget deficit is 132.9B CUP, 96% above 2025 and ~11–12% of GDP. State banks buy government bonds to fund it, which amounts to printing money ([Latin Times](https://www.latintimes.com/cuba-raises-2026-fiscal-deficit-ceiling-601900)).
-- Inflation was 32.7% in October and is heading toward ~40% (CEPAL). Vidal and Monreal put it near 70% ⚠️.
+- Inflation was 32.7% in October and is heading toward ~40% (CEPAL). Vidal and Monreal put it near 70% (unverified).
 
 **So what:** The dollar went up about three times faster than prices, so anyone paid in pesos got poorer fastest.
 **Confidence:** 80%
@@ -641,7 +641,7 @@ Cuba borders **both**. About **97% of US crude oil exports** and **95% of US LNG
 **Short answer:** Output fell from about 8 million tons in 1990 to under 150k in 2025. The island needs about 700k tons, so it buys the rest abroad, including from the US.
 
 - Mills went from 156 to 56, and only 16 planned to grind in 2025–26 ([Wikipedia](https://en.wikipedia.org/wiki/Cuban_sugar_economy), [DLA](https://www.diariolasamericas.com/america-latina/cuba-azucar-no-hay-pais-n5396486)).
-- Output by season: 480k t (2021–22), about 350k (2022–23), under 150k (2024–25, worst in more than a century) ([Infobae/EFE](https://www.infobae.com/america/agencias/2025/08/08/la-zafra-azucarera-cubana-no-alcanza-las-150000-toneladas-la-peor-en-mas-de-un-siglo/)). The 2026 forecast is under 40k ⚠️.
+- Output by season: 480k t (2021–22), about 350k (2022–23), under 150k (2024–25, worst in more than a century) ([Infobae/EFE](https://www.infobae.com/america/agencias/2025/08/08/la-zafra-azucarera-cubana-no-alcanza-las-150000-toneladas-la-peor-en-mas-de-un-siglo/)). The 2026 forecast is under 40k (unverified).
 - Herbicide was used on 1.5M ha six years earlier and on only 100k ha in 2022–23 ([Al Jazeera](https://www.aljazeera.com/news/2023/5/12/how-cubas-sugar-industry-has-been-ground-into-dust)).
 - The reasons are no fuel for harvesters, no spare parts, and state buyers paying below cost.
 
@@ -673,7 +673,7 @@ Cuba borders **both**. About **97% of US crude oil exports** and **95% of US LNG
 - There are 15,600–17,500 mipymes producing ~15% of GDP and ~55% of retail sales. The non-state sector employs about a third of the workforce ([UNDP/Torres via Directorio Cubano](https://www.directoriocubano.info/cuba/mipymes-cuba-ventas-minoristas-pnud/)).
 - Private firms imported $1.195B in H1 2025, about 70% of it through mipymes ([OnCuba](https://oncubanews.com/en/?p=328987)). The US share of Cuba's imports rose from 3.9% to ~13.1% between 2021 and 2025 ([Columbia](https://horizontecubano.law.columbia.edu/sites/horizontecubano.law.columbia.edu/files/content/docs/Beyond%20polarization%20the%20invisible%20economic%20bridge%20between%20Cuba%20and%20the%20United%20States.pdf)).
 - The US opened a fuel channel for them in February, removed their bank accounts in September, and sanctioned the first mipyme on 18 Dec ([Norton Rose](https://www.nortonrosefulbright.com/en/insights/publications/2026/06/the-us-is-changing-cuba-sanctions-architecture), [H&K](https://www.hklaw.com/en/insights/publications/2026/10/ofac-issues-new-cuba-sanctions-program-and-amends-the-cacr), [Voz](https://voz.us/en/politics/261219/1001475/washington-imposed-new-sanctions-against-the-cuban-regime-and-its-financial-networks-in-lo.html)).
-- Some of these firms are fronts for officials' families ⚠️ (widely alleged, unmeasured).
+- Some of these firms are fronts for officials' families (unverified) (widely alleged, unmeasured).
 
 **So what:** Washington has not decided whether mipymes are its allies or its targets, and its policy has swung both ways within one year.
 **Confidence:** 65%
@@ -683,12 +683,12 @@ Cuba borders **both**. About **97% of US crude oil exports** and **95% of US LNG
 <details>
 <summary><b>Q: How much does Cuba owe, and does anyone expect to be paid?</b></summary>
 
-**Short answer:** Probably $25–35B ⚠️, which is more than its whole dollar GDP. It has been in partial default since 2019, and creditors mostly just wait.
+**Short answer:** Probably $25–35B (unverified), which is more than its whole dollar GDP. It has been in partial default since 2019, and creditors mostly just wait.
 
 - Paris Club claims totaled $4.795B at end-2025 and are rising because of arrears, despite the 2015 deal and the January 2025 amendment ([Paris Club](https://clubdeparis.org/files/live/sites/clubdeparis/files/contributed/Encours%20du%20Club%20de%20Paris/ParisClub%20claims%2031%2012%2025%20EN.pdf), [Trésor](https://www.tresor.economie.gouv.fr/Articles/2025/01/23/the-group-of-creditors-of-cuba-and-the-government-of-the-republic-of-cuba-agree-to-amend-the-terms-of-the-previous-consolidation-agreements)).
-- China: about $4.6B (2021) ⚠️, with the government debt "restructured" in September 2025 ([CiberCuba](https://en.cibercuba.com/node/310540)). Russia: about $2.3B of loans postponed to 2027 ([Cubanet](https://www.cubanet.org/regimen-reconoce-deudas-con-rusia-y-promete-pagarlas-cuando-se-creen-las-condiciones/)).
+- China: about $4.6B (2021) (unverified), with the government debt "restructured" in September 2025 ([CiberCuba](https://en.cibercuba.com/node/310540)). Russia: about $2.3B of loans postponed to 2027 ([Cubanet](https://www.cubanet.org/regimen-reconoce-deudas-con-rusia-y-promete-pagarlas-cuando-se-creen-las-condiciones/)).
 - The hedge fund CRF beat Cuba's central bank in London over $72M. The appeal was dismissed in 2024 and the UK Supreme Court refused to hear it in 2025 ([EWCA](https://caselaw.nationalarchives.gov.uk/ewca/civ/2024/1409), [elTOQUE](https://eltoque.com/en/cuba-loses-appeal-in-the-uk-supreme-court)).
-- The last official total was $19.6B, for 2019 ⚠️. Cuba is not an IMF member.
+- The last official total was $19.6B, for 2019 (unverified). Cuba is not an IMF member.
 
 **So what:** Any restructuring needs IMF entry, and the US can veto that, so debt relief is a US bargaining chip.
 **Confidence:** 55%
@@ -701,7 +701,7 @@ Cuba borders **both**. About **97% of US crude oil exports** and **95% of US LNG
 **Short answer:** Cutting off fuel hurts most. The private-sector carve-out costs least and buys the most goodwill, and the US is currently reversing it.
 
 - Fuel cutoff and supplier tariffs: about $0.8B of lost oil subsidy, plus a 12% GDP fall worth about $2.5–3B ([Al Jazeera](https://www.aljazeera.com/news-analysis/2026/12/18/cubas-gdp-collapses-us-imposes-new-sanctions-what-we-know)).
-- Medical-mission pressure: about −$3B a year ⚠️, the biggest single dollar hit, aimed at the civilian state.
+- Medical-mission pressure: about −$3B a year (unverified), the biggest single dollar hit, aimed at the civilian state.
 - EO 14404 sanctions on GAESA (May), CUPET (June), nickel (August) and Havin Bank (December) push foreign banks to de-risk. Nickel alone is about −$0.5B.
 - Licensing US food and fuel sales to private firms costs about $0 and earns US exporters $1B+ a year ([Cubanet](https://www.cubanet.org/for-the-first-time-u-s-exports-to-cuba-exceed-1-billion-in-a-single-year/)).
 
@@ -717,7 +717,7 @@ Cuba borders **both**. About **97% of US crude oil exports** and **95% of US LNG
 
 - 1989–93: GDP fell 35% and Soviet oil fell from 13Mt to 1.8Mt, a drop of 86% ([Wikipedia: Special Period](https://en.wikipedia.org/wiki/Special_Period)). 2026: GDP −12% in one year and oil imports down 70–90%.
 - In 1993–94 Havana legalized the dollar and opened an exodus. In 2026 the US has shut the exit.
-- Venezuela-style: money printing, a street dollar and dollarization by default. Inflation is about 40–70%, not the hyperinflation Venezuela had ⚠️.
+- Venezuela-style: money printing, a street dollar and dollarization by default. Inflation is about 40–70%, not the hyperinflation Venezuela had (unverified).
 - Vietnam in 1986 freed farming first. Cuba's 176-measure June package looks like Đổi Mới on paper but leaves state buyers and state firms in place ([ABC/AP](https://abcnews.com/Business/wireStory/cubas-economic-measures-aimed-opening-islands-economy-134012193)).
 - North Korea had famine and a sealed border. Cuba has hunger but no famine, and it has no patron paying for food.
 
@@ -728,44 +728,44 @@ Cuba borders **both**. About **97% of US crude oil exports** and **95% of US LNG
 
 ---
 
-## 🏗️ Own it or steer it? The math decides.
+## 5. The Cost of Control
 
 **Absorbing Cuba would cost about 30 times as much as steering it.**
 
 ![Cost by approach](assets/own-vs-steer.png)
 
-This chart explains the whole strategy:
+The cost comparison explains the strategy.
 
-| Option | Cost to the US | What you get |
+| Option | Cost to the US | Outcome |
 |---|---|---|
-| 🔴 **Absorb it** (like West Germany taking East Germany) | ~$1.25 trillion | The whole mess, forever |
-| 🟡 **Rebuild after a collapse** | ~$180B | A migration crisis plus a reconstruction bill |
-| 🟢 **Steer it** (squeeze, deal, license) | $20–60B | Rivals locked out, a cooperative government, US firms first in line |
+| Absorption (German reunification model) | ~$1.25 trillion over 25 years | Permanent fiscal and political responsibility |
+| Reconstruction after collapse | ~$180 billion | A migration crisis and a reconstruction bill |
+| Steering (pressure, negotiation, licensing) | $20–60 billion over 10 years | Rivals excluded, a cooperative government, US firms advantaged |
 
-The cheap option wins. That is exactly what the US did in **Venezuela in January 2026**: capture the leader (Maduro), keep the rest of the government if it cooperates, and control the oil money.
+The United States followed the low-cost option in Venezuela in January 2026. It removed the head of government, retained the state apparatus on condition of cooperation, and took control of oil revenue.
 
 ---
 
-## ⚙️ How the pressure campaign works
+## 6. Mechanics of the Pressure Campaign
 
 ```mermaid
 flowchart TD
-    A["🛢️ US cuts off Cuba's fuel<br/>(since Jan 2026)"] --> B["⚡ Power grid collapses<br/>6+ nationwide blackouts"]
-    B --> C["🏖️ Tourism down 60-67%<br/>⛏️ Nickel mines halted"]
-    C --> D["💵 Dollars dry up<br/>~$10B/yr → ~$4-5B/yr"]
-    D --> E["🚪 Exit doors are SHUT<br/>no US parole, no Nicaragua route"]
-    E --> F["😤 Anger stays on the island<br/>biggest protests since 2021"]
-    F --> G{"🤝 Elites weigh their options"}
-    G -->|most likely| H["Deal: top leaders leave,<br/>system stays under US control"]
-    G -->|next| I["Muddle through<br/>under siege"]
-    G -->|US's nightmare| J["Collapse +<br/>refugee wave to Florida"]
+    A["US cuts off Cuba's fuel<br/>(since Jan 2026)"] --> B["Power grid fails<br/>6+ nationwide blackouts"]
+    B --> C["Tourism down 60-67%<br/>Nickel output halted"]
+    C --> D["Hard-currency income falls<br/>~$10B/yr to ~$4-5B/yr"]
+    D --> E["Emigration routes closed<br/>no US parole, no Nicaragua route"]
+    E --> F["Discontent stays on the island<br/>largest protests since 2021"]
+    F --> G{"Elite calculation"}
+    G -->|most likely| H["Negotiated exit: leadership departs,<br/>apparatus retained under US leverage"]
+    G -->|next| I["Continuation<br/>under pressure"]
+    G -->|principal US risk| J["Collapse and<br/>migration surge"]
 ```
 
-> 🔑 **The key change:** for 60 years Cuba's trump card was **opening the doors and flooding Florida with migrants** (1965, 1980 Mariel, 1994). Washington always blinked. **In 2026 that card is gone.** Both governments want the doors shut, so the pressure builds inside Cuba instead.
+**Havana has lost its traditional counter-lever.** In 1965, 1980 and 1994 the Cuban government relieved pressure by permitting mass emigration to Florida, and Washington moderated its policy each time. In 2026 both governments want emigration closed, so pressure accumulates inside Cuba.
 
 ---
 
-## 📉 How bad is it in Cuba right now?
+## 7. Current Conditions in Cuba
 
 **The peso lost more than half its value in 2026.**
 
@@ -777,7 +777,7 @@ flowchart TD
 
 This is the worst economic crisis since the early 1990s, when the Soviet Union stopped paying the bills [85%].
 
-#### 🔍 Dig deeper. Tap a question to open it.
+#### Questions and answers
 
 <details>
 <summary><b>Q: Who actually runs Cuba? Is it the president?</b></summary>
@@ -799,9 +799,9 @@ This is the worst economic crisis since the early 1990s, when the Soviet Union s
 
 **Short answer:** GAESA is the army's holding company. It owns most of the parts of the economy that earn dollars, and leaked records show it sitting on billions while the island goes dark.
 
-- It runs Gaviota (hotels), Cimex (dollar retail and remittances), the Mariel port and more. It is commonly said to control 40–70% of the economy ⚠️ (widely cited range, never audited) ([Wikipedia](https://en.wikipedia.org/wiki/GAESA)).
+- It runs Gaviota (hotels), Cimex (dollar retail and remittances), the Mariel port and more. It is commonly said to control 40–70% of the economy (unverified) (widely cited range, never audited) ([Wikipedia](https://en.wikipedia.org/wiki/GAESA)).
 - Leaked accounts put its liquid dollars at **$18bn in Mar 2024, down to $14bn by Aug 2024**. Bank deposits fell from $14.5bn to $9.3bn, and Cimex is not counted ([Miami Herald via Yahoo](https://www.yahoo.com/news/articles/five-takeaways-herald-investigation-cuban-170000946.html), [CiberCuba](https://en.cibercuba.com/node/308933)).
-- Gaviota alone held about $4.3bn ⚠️ (leaked). Economist Emily Morris (University College London) disputes how the Herald read the documents.
+- Gaviota alone held about $4.3bn (unverified) (leaked). Economist Emily Morris (University College London) disputes how the Herald read the documents.
 - For scale, $14bn is roughly **3–4 years of Cuba's entire 2026 dollar income**.
 - The US sanctioned three more GAESA-linked firms on 23 Jun 2026 ([Wikipedia](https://en.wikipedia.org/wiki/2026_in_Cuba)).
 
@@ -815,10 +815,10 @@ This is the worst economic crisis since the early 1990s, when the Soviet Union s
 
 **Short answer:** A month's average wage buys about one carton of eggs, and much of the country has power for only a few hours a day.
 
-- The average wage is about 6,930 pesos a month, roughly **$7** at the street rate of 970 pesos per dollar ([elTOQUE via Directorio Cubano](https://www.directoriocubano.info/cuba/precio-dolar-euro-hoy-cuba-tasas-cambio-16-diciembre-2026/)). The minimum wage of 3,210 pesos is about $3.30 ⚠️ (wage figures from one outlet) ([CiberCuba](https://en.cibercuba.com/noticias/2026-06-20-u1-e208574-s27061-nid332827-podra-comprar-cuba-nuevo-salario-minimo-ni-carton)).
+- The average wage is about 6,930 pesos a month, roughly **$7** at the street rate of 970 pesos per dollar ([elTOQUE via Directorio Cubano](https://www.directoriocubano.info/cuba/precio-dolar-euro-hoy-cuba-tasas-cambio-16-diciembre-2026/)). The minimum wage of 3,210 pesos is about $3.30 (unverified) (wage figures from one outlet) ([CiberCuba](https://en.cibercuba.com/noticias/2026-06-20-u1-e208574-s27061-nid332827-podra-comprar-cuba-nuevo-salario-minimo-ni-carton)).
 - A carton of 30 eggs costs 3,500–7,500 pesos depending on the city. In Bayamo it was 4,000, and a liter of oil cost 1,500 ([CiberCuba](https://en.cibercuba.com/noticias/2026-06-16-u1-e192519-s27061-nid332470-precios-bayamo-carton-huevo-4000-pesos-libra-azucar)).
 - The power shortfall hit a record 2,113 megawatts on 13 May. There have been at least six nationwide grid collapses this year, and some neighborhoods went 30+ hours without power ([CiberCuba](https://en.cibercuba.com/noticias/2026-06-17-u1-e207888-s27061-nid332564-cacerolazos-santa-clara-nuevas-protestas-habana)).
-- Hospitals are suspending surgeries. The government says child cancer survival fell from 85% to 65% ⚠️ (government figure) ([AP via ABC](https://abcnews.com/Health/wireStory/cuba-quantifies-impact-us-oil-blockade-childrens-health-133902295), [UN News](https://news.un.org/en/story/2026/05/1167524)).
+- Hospitals are suspending surgeries. The government says child cancer survival fell from 85% to 65% (unverified) (government figure) ([AP via ABC](https://abcnews.com/Health/wireStory/cuba-quantifies-impact-us-oil-blockade-childrens-health-133902295), [UN News](https://news.un.org/en/story/2026/05/1167524)).
 - The peso lost more than half its value in a year, falling from about 400 to 970 per dollar.
 
 **So what:** Daily misery is extreme, but misery alone has never toppled this regime. The question is whether it turns into organized action.
@@ -835,7 +835,7 @@ This is the worst economic crisis since the early 1990s, when the Soviet Union s
 - **Doctors abroad:** about 24,000 staff in 56 countries earned roughly $5.3bn in 2024. At least 8 countries, including Jamaica, Honduras, Guatemala and Venezuela, are cancelling ([Al Jazeera](https://www.aljazeera.com/news/2026/2/18/why-is-the-us-targeting-cubas-global-medical-missions)).
 - **Tourism:** 538,000 visitors from January to November 2026, down 67%. Seven hotel chains that ran 46% of hotel rooms have left ([Cubanet/ONEI](https://www.cubanet.org/la-llegada-de-visitantes-internacionales-a-cuba-se-hunde-casi-un-70/)).
 - **Remittances:** about $0.75bn expected in 2026, against $3.7bn in 2019 ([Havana Consulting Group via Periódico Cubano](https://www.periodicocubano.com/cuba-cerraria-2026-con-la-peor-cifra-de-remesas-en-mas-de-dos-decadas/?amp=1)).
-- Our estimate is that dollar income fell from about $9–11bn a year in 2025 to **about $4–5.5bn** in 2026 ⚠️.
+- Our estimate is that dollar income fell from about $9–11bn a year in 2025 to **about $4–5.5bn** in 2026 (unverified).
 
 **So what:** US pressure has removed almost every source of income the regime controls. Little leverage is left that has not already been used.
 **Confidence:** 70%
@@ -847,10 +847,10 @@ This is the worst economic crisis since the early 1990s, when the Soviet Union s
 
 **Short answer:** Measured by cash, years. Measured by fuel, it is a slow bleed counted in quarters. Fuel is what binds.
 
-- Essential imports cost about $3–4bn a year: food $1.5–2bn, fuel $1.3–1.8bn and medicine. Income of $4–5.5bn roughly covers that on paper ⚠️ (our estimate).
+- Essential imports cost about $3–4bn a year: food $1.5–2bn, fuel $1.3–1.8bn and medicine. Income of $4–5.5bn roughly covers that on paper (unverified) (our estimate).
 - The problem is that money cannot buy fuel that cannot be shipped. The 29 Jan executive order puts tariffs on any country that supplies Cuba with oil, and on 10 Jun the US blocked even a small fuel deal ([Spokesman-Review/WaPo](https://www.spokesman.com/stories/2026/dec/14/extortion-inside-trumps-plan-to-sell-off-cubas-oil/)).
 - Cuba needs about 100–120k barrels a day and produces only about 25–40k ([CiberCuba](https://en.cibercuba.com/node/315212)). By 13 May the energy minister said diesel and fuel oil were exhausted.
-- Russia runs the blockade occasionally, with one 100,000-tonne tanker on 30 Mar ([Al Jazeera](https://www.aljazeera.com/news/2026/4/1/russia-to-continue-helping-cuba-after-first-oil-shipment-arrives-diplomat)). Chinese solar, about 750 megawatts and possibly ~10% of power ⚠️, is the one supply the blockade cannot stop ([Oilprice](https://oilprice.com/energy/energy-general/cubas-fragile-power-grid-finds-a-powerful-new-partner.html)).
+- Russia runs the blockade occasionally, with one 100,000-tonne tanker on 30 Mar ([Al Jazeera](https://www.aljazeera.com/news/2026/4/1/russia-to-continue-helping-cuba-after-first-oil-shipment-arrives-diplomat)). Chinese solar, about 750 megawatts and possibly ~10% of power (unverified), is the one supply the blockade cannot stop ([Oilprice](https://oilprice.com/energy/energy-general/cubas-fragile-power-grid-finds-a-powerful-new-partner.html)).
 - The economy is set to shrink 11.5% in 2026 (UN regional commission, CEPAL) and up to 15% (independent economists), after −3.8% in 2025 ([Rio Times](https://www.riotimesonline.com/cuba-economy-shrinks-over-11-percent-2026/)).
 
 **So what:** Cuba is "rich and dark," so the US gets to set the clock by deciding how many tankers to let through.
@@ -881,8 +881,8 @@ This is the worst economic crisis since the early 1990s, when the Soviet Union s
 
 - He met Rubio's team at a Caribbean summit in St. Kitts on 25 Feb ([Axios](https://www.axios.com/2026/02/18/marco-rubio-cuba-secret-talks)), and met CIA Director Ratcliffe in Havana on 14 May ([NPR](https://www.npr.org/2026/05/21/nx-s1-5829906/trumps-raul-castro-indictment-sends-a-signal-to-cuba)).
 - A letter from him to Trump bearing Cuba's official seal was intercepted by US Customs in April ([Spokesman-Review](https://www.spokesman.com/stories/2026/dec/14/extortion-inside-trumps-plan-to-sell-off-cubas-oil/)).
-- He is reported to have allies running GAESA, and US officials see him as the face of younger, business-minded insiders ⚠️ (anonymous sources) ([Latin Times](https://www.latintimes.com/who-raul-castros-grandson-meet-powerful-insider-leading-cubas-secret-talks-trump-597405)).
-- He is named in the reported offer of exile in Turkey, along with Díaz-Canel and Raúl ⚠️ (New York Times, anonymous sources) ([Al Jazeera](https://www.aljazeera.com/news/2026/12/12/why-is-trump-ramping-up-pressure-on-cuba-and-where-does-turkiye-fit)).
+- He is reported to have allies running GAESA, and US officials see him as the face of younger, business-minded insiders (unverified) (anonymous sources) ([Latin Times](https://www.latintimes.com/who-raul-castros-grandson-meet-powerful-insider-leading-cubas-secret-talks-trump-597405)).
+- He is named in the reported offer of exile in Turkey, along with Díaz-Canel and Raúl (unverified) (New York Times, anonymous sources) ([Al Jazeera](https://www.aljazeera.com/news/2026/12/12/why-is-trump-ramping-up-pressure-on-cuba-and-where-does-turkiye-fit)).
 - He is floated as a possible future leader ([San Juan Daily Star](https://www.sanjuandailystar.com/post/this-castro-is-a-key-envoy-to-trump-could-he-be-cuba-s-next-leader)).
 
 **So what:** The likeliest deal is a dynasty trading the state for the family's safety and money, not a revolution.
@@ -898,7 +898,7 @@ This is the worst economic crisis since the early 1990s, when the Soviet Union s
 - The army does not just guard the economy. Through GAESA it owns the economy, so regime change threatens officers' income directly. That is the opposite of Egypt in 2011, where the army ditched Mubarak to protect its own businesses.
 - Venezuela shows the US will leave the existing apparatus in place: after Maduro was captured, the chavista state under Delcy Rodríguez kept power ([PBS](https://www.pbs.org/newshour/politics/delcy-rodriguez-calls-for-opening-oil-industry-to-foreign-investment-and-warmer-us-ties)). That is exactly the guarantee Cuban generals need.
 - Cuba lost 32 security personnel in the US raid in Venezuela (3–4 Jan), a reminder of what a fight would cost ([Wikipedia](https://en.wikipedia.org/wiki/2026_in_Cuba)).
-- A US official told AFP that some regime members have asked for help to leave, but none has accepted the Turkey offer ⚠️ ([Le Temps](https://www.letemps.ch/en/world/in-cuba-leaders-have-asked-the-united-states-for-help-to-leave-the-island)).
+- A US official told AFP that some regime members have asked for help to leave, but none has accepted the Turkey offer (unverified) ([Le Temps](https://www.letemps.ch/en/world/in-cuba-leaders-have-asked-the-united-states-for-help-to-leave-the-island)).
 - No public split has appeared in the armed forces or the Interior Ministry so far, and repression of the 2026 protests worked (156 protests and 47 arrests by mid-March) ([CiberCuba](https://en.cibercuba.com/noticias/2026-06-17-u1-e207888-s27061-nid332564-cacerolazos-santa-clara-nuevas-protestas-habana)).
 
 **So what:** The US path to a cheap transition runs through bribing the generals, not liberating the streets.
@@ -913,7 +913,7 @@ This is the worst economic crisis since the early 1990s, when the Soviet Union s
 
 - Pot-banging protests have run in Havana, Santa Clara and Santiago since March. The June wave was the largest since the July 2021 uprising ([elTOQUE](https://eltoque.com/latest-news-on-the-protests-in-cuba)).
 - On 14 Mar protesters burned a Communist Party office in Morón ([Wikipedia](https://en.wikipedia.org/wiki/2026_in_Cuba)).
-- Chants moved from "power and food" to anti-government slogans by June ⚠️ (independent outlets only).
+- Chants moved from "power and food" to anti-government slogans by June (unverified) (independent outlets only).
 - The regime answers each wave with a partial opening: diaspora investment allowed on 16 Mar, a private-business package on 18 Jun, and 2,010 prisoners pardoned (none of them political).
 - What is missing: no national strike, no independent union, no armed group, and the church is not acting as a political force.
 
@@ -935,7 +935,7 @@ This is the worst economic crisis since the early 1990s, when the Soviet Union s
 | Disorderly collapse and migration surge | 15% | 20% |
 | Regime-led China/Vietnam-style reform | 5% | 10% |
 
-- The Atlantic reported that plans to remove Cuba's leadership await Trump's and Rubio's sign-off ⚠️. Trump said a decision could come "over the next couple of weeks" ([Time](https://time.com/article/2026/12/26/cuba-warns-against-u-s-invasion-as-trump-weighs-military-action)).
+- The Atlantic reported that plans to remove Cuba's leadership await Trump's and Rubio's sign-off (unverified). Trump said a decision could come "over the next couple of weeks" ([Time](https://time.com/article/2026/12/26/cuba-warns-against-u-s-invasion-as-trump-weighs-military-action)).
 - The brakes on the US: Democrats won the midterms, senators from both parties want Congress to approve any strike, and forces are tied up in the Iran war.
 - Base rate: one-party communist states have been unusually durable, and every one that survived 1991 still stands. Sanctions aimed at regime change work less than 20% of the time.
 
@@ -950,7 +950,7 @@ This is the worst economic crisis since the early 1990s, when the Soviet Union s
 **Short answer:** Yes. Judging by its actions, it wants Cuba compliant and stable. Democracy comes later, if at all.
 
 - In Venezuela the US kept the old regime under Delcy Rodríguez, took exclusive oil access and said elections were "not ready yet" ([Anadolu](https://www.aa.com.tr/en/americas/venezuelas-rodriguez-says-sanctions-talks-continue-ahead-of-elections/4045849)).
-- The reported Cuba blueprint follows the same script: the US would hold state assets temporarily and auction them, ports and estates included, in exchange for easing sanctions ⚠️ ([Spokesman-Review/WaPo](https://www.spokesman.com/stories/2026/dec/14/extortion-inside-trumps-plan-to-sell-off-cubas-oil/)).
+- The reported Cuba blueprint follows the same script: the US would hold state assets temporarily and auction them, ports and estates included, in exchange for easing sanctions (unverified) ([Spokesman-Review/WaPo](https://www.spokesman.com/stories/2026/dec/14/extortion-inside-trumps-plan-to-sell-off-cubas-oil/)).
 - Whenever collapse loomed, the US eased off: it allowed Venezuelan oil resale on 25 Feb and sent about $100m in aid through the Catholic Church ([Al Jazeera](https://www.aljazeera.com/news/2026/2/26/us-to-allow-venezuelan-oil-sales-to-cuba-as-alarm-grows-in-the-caribbean)).
 - Migration policy is built to prevent the chaos a sudden "free Cuba" might unleash on Florida.
 - Our reading of the US ranking: compliant-stable > free-stable > hostile-stable (today) >> chaotic.
@@ -962,25 +962,89 @@ This is the worst economic crisis since the early 1990s, when the Soviet Union s
 
 ---
 
-## 🕰️ 200 years of the same idea
+## 8. Historical Record
+
+**1. Before Castro: the US wanted control without ownership.**
 
 ```mermaid
 timeline
-    title What the US wanted from Cuba
-    1823 : Ripe fruit theory - Cuba will fall to the US naturally
-    1898 : US wins Spanish-American War and promises NOT to annex Cuba
-    1901 : Platt Amendment - US gets a veto over Cuba + Guantánamo
-    1959 : Castro takes over and seizes US property
-    1962 : Missile Crisis - Soviet nukes 90 miles away
-    1980 : Mariel boatlift - 125,000 migrants
-    1996 : Helms-Burton - embargo locked into law
-    2014 : Obama thaw
-    2026 : Maduro captured, Cuba's oil cut off, Raúl Castro indicted
+    title 1808-1958 - control, never annexation
+    section Wanting it
+        1808 : Jefferson tells his cabinet he wants Cuba
+        1823 : J.Q. Adams "ripe fruit" theory - Cuba will fall to the US by gravity
+        1848 : Polk offers Spain $100M for Cuba - refused
+        1854 : Ostend Manifesto - US diplomats urge buying Cuba for up to $130M, or seizing it
+    section Taking it, then not keeping it
+        1898 : USS Maine explodes in Havana, US wins the war against Spain
+             : Teller Amendment - Congress promises NOT to annex Cuba
+        1901 : Platt Amendment - US gets a veto over Cuban policy and the right to intervene
+        1903 : Guantánamo leased for $2,000 a year in gold, today a $4,085 check Cuba refuses to cash
+    section Running it from offshore
+        1906 : Second US occupation, to 1909
+        1917 : US troops land again, the Sugar Intervention, to 1922 - the last time on Cuban soil outside Guantánamo
+        1934 : Platt Amendment repealed, Guantánamo lease kept
+        1952 : Batista coup - Washington backs him, US firms own much of the sugar, utilities and mines
+```
+
+**2. The Cold War and after: from overthrow plots to a permanent embargo.**
+
+```mermaid
+timeline
+    title 1959-2025 - denial and the embargo
+    section Revolution and rupture
+        1959 : Castro takes power
+        1960 : Cuba nationalizes about $1.9B of US property - US cuts the sugar quota and starts the embargo
+        1961 : Bay of Pigs invasion fails
+        1962 : Operation Mongoose, CIA plots against Castro - Missile Crisis in October - full embargo
+    section Migration as Havana's weapon
+        1965 : Camarioca boatlift
+        1980 : Mariel boatlift - about 125,000 people in six months
+        1991 : Soviet Union collapses, Cuba loses about a third of GDP
+        1994 : Rafter crisis - about 35,000 leave, wet foot dry foot follows
+    section The embargo becomes law
+        1992 : Torricelli Act tightens the embargo
+        1996 : Cuba shoots down two Brothers to the Rescue planes - Helms-Burton locks the embargo into law
+        2000 : Farm-sales exception (TSRA) - Venezuela starts shipping oil to Cuba
+    section Thaw and reversal
+        2014 : Obama and Raúl Castro announce the thaw
+        2016 : Obama visits Havana
+        2017 : Trump reverses much of the thaw
+        2021 : July 11 protests, the largest since 1959 - Cuba relisted as a state sponsor of terrorism
+        2022 : Record exodus begins, about 10% of the population leaves by 2024
+        2025 : Biden delists Cuba in January, Trump relists it days later
+```
+
+**3. 2026 month by month: from "it will fall" to "we will make it fall".**
+
+```mermaid
+timeline
+    title 2026 - the pressure campaign
+    section Venezuela template
+        Jan : 3 Jan - US forces capture Maduro, 32 Cubans among the dead
+            : 4 Jan - Trump says "I don't think we need any action"
+            : US cuts off Cuba's oil and tariffs its suppliers
+        Feb : Trump floats a "friendly takeover"
+            : Nicaragua ends visa-free entry for Cubans, the exit valve shuts
+    section Pressure builds
+        May : 1 May - order lets the US sanction foreign firms dealing with Cuba
+            : CIA Director Ratcliffe visits Havana
+            : 20 May - Raúl Castro indicted over the 1996 shootdown
+            : 21 May - Supreme Court rules for Havana Docks, 8-1
+        Jun : Hegseth at Guantánamo - "we could be a friend of the leadership"
+            : 23 Jun - Supreme Court lets Exxon sue Cuban state firms, 6-3
+    section Toward a decision
+        Sep : Trump at the UN - "it will fall"
+        Oct : UN anti-embargo vote falls to 130-17-25
+            : Trump rally - "send Marco Rubio in to finish up the deal"
+        Nov : 3 Nov midterms - Democrats win both chambers, Senate 56-44
+        Dec : Troop and Marine buildup at Guantánamo, strike planning reported
+            : 18-19 Dec - Trump says leaders will "topple", Rubio vows to "accelerate"
+            : 24 Dec - Trump says he will decide on military action within weeks
 ```
 
 **The pattern:** the stated reason keeps changing (humanitarian, anti-communist, anti-drug). The real goal never does: **no rival power on the island, and a government in Havana that takes Washington's calls** [85%].
 
-#### 🔍 Dig deeper. Tap a question to open it.
+#### Questions and answers
 
 <details>
 <summary><b>Q: Did the US ever just try to buy Cuba, and for how much?</b></summary>
@@ -1005,7 +1069,7 @@ timeline
 - **The Teller Amendment (April 1898)** promised the US would not take "sovereignty, jurisdiction, or control" of Cuba. It passed before a single shot was fired.
 - **Cuba's army:** Cuban rebels had fought Spain in 1868–78 and again from 1895. The 1899 war against Filipino rebels showed what annexing a hostile population would cost.
 - **Race politics:** many senators did not want to make a large Afro-Cuban population into US citizens. For Puerto Rico, the Supreme Court's Insular Cases (1901) invented a status: owned by the US, but not fully covered by the Constitution.
-- ⚠️ **The sugar theory:** Senator Henry Teller came from Colorado, a beet-sugar state. A common claim is that sugar growers there did not want Cuban sugar coming in tax-free. It is plausible but contested.
+- (unverified) **The sugar theory:** Senator Henry Teller came from Colorado, a beet-sugar state. A common claim is that sugar growers there did not want Cuban sugar coming in tax-free. It is plausible but contested.
 - **The workaround:** three years later, the **Platt Amendment (1901)** gave the US the right to intervene in Cuba, a veto over its treaties and debts, and the base at Guantánamo.
 
 **So what:** this is the template the US has used ever since, control without ownership. Today's sanctions pressure is the same model without the Marines.
@@ -1020,8 +1084,8 @@ timeline
 
 - US companies dominated Cuban **utilities, sugar, banking and railways**. Estimates range from **$750M** ([Time](https://time.com/archive/6612062/cuba-prosperity-rebellion)) to about **$1B** ([UF/IFAS](https://edis.ifas.ufl.edu/publication/FE479)).
 - Farming's share of that US money fell from **67% (1929)** to **about 26% (1958)**. The money had moved into utilities, which tied Washington closely to Batista's dictatorship in Cuban eyes.
-- ⚠️ The often-quoted "US firms owned ~40% of Cuba's raw sugar output" is a common figure that I could not verify.
-- When Cuba nationalized property (1959–60), the US Foreign Claims Settlement Commission certified **5,913 claims worth about $1.9B** ([DOJ, FCSC](https://www.justice.gov/fcsc/claims-against-cuba)). ⚠️ With interest, that is often estimated at $8–9B.
+- (unverified) The often-quoted "US firms owned ~40% of Cuba's raw sugar output" is a common figure that I could not verify.
+- When Cuba nationalized property (1959–60), the US Foreign Claims Settlement Commission certified **5,913 claims worth about $1.9B** ([DOJ, FCSC](https://www.justice.gov/fcsc/claims-against-cuba)). (unverified) With interest, that is often estimated at $8–9B.
 
 **So what:** the claims are a bargaining chip. Any deal with a post-Castro government will likely swap them for assets such as ports, nickel mines and hotels.
 **Confidence:** 70%
@@ -1080,23 +1144,23 @@ timeline
 
 | Case | Year | US used force? | Target weak? | Patron would fight? | Migration? | Legal hook? |
 |---|---|---|---|---|---|---|
-| Cuba | 1898 | ✅ war | yes | no | no | yes (*Maine*) |
-| Haiti | 1915 | ✅ 19-yr occupation | yes | no | no | debts |
-| Guatemala | 1954 | ✅ CIA coup | partly | no | no | company property |
-| Cuba (Bay of Pigs) | 1961 | ✅ failed | **no** | partly | partly | property |
-| Cuba (missiles) | 1962 | ❌ | no | **yes** | no | yes |
-| Dominican Rep. | 1965 | ✅ 22,000 troops | yes | no | no | US citizens |
-| Cuba (Mariel) | 1980 | ❌ | no | yes | **yes** | no |
-| Grenada | 1983 | ✅ | yes | no | no | US students |
-| Panama | 1989 | ✅ | yes | no | no | Noriega indicted |
-| Haiti | 1994 | ✅ | yes | no | **yes** | no |
-| Cuba (rafters) | 1994 | ❌ | partly | no | **yes** | no |
-| Haiti | 2021 | ❌ | yes | no | yes | no |
-| Venezuela | 2026 | ✅ raid | yes | no | yes | Maduro indicted |
+| Cuba | 1898 | war | yes | no | no | yes (*Maine*) |
+| Haiti | 1915 | 19-yr occupation | yes | no | no | debts |
+| Guatemala | 1954 | CIA coup | partly | no | no | company property |
+| Cuba (Bay of Pigs) | 1961 | failed | **no** | partly | partly | property |
+| Cuba (missiles) | 1962 | | no | **yes** | no | yes |
+| Dominican Rep. | 1965 | 22,000 troops | yes | no | no | US citizens |
+| Cuba (Mariel) | 1980 | | no | yes | **yes** | no |
+| Grenada | 1983 | | yes | no | no | US students |
+| Panama | 1989 | | yes | no | no | Noriega indicted |
+| Haiti | 1994 | | yes | no | **yes** | no |
+| Cuba (rafters) | 1994 | | partly | no | **yes** | no |
+| Haiti | 2021 | | yes | no | yes | no |
+| Venezuela | 2026 | raid | yes | no | yes | Maduro indicted |
 | **Cuba** | **2026** | **?** | **mostly** | **no** | **suppressed** | **Raúl indicted** |
 
 - A rival's presence (Spain, Germany, USSR, Russia) does **not** predict force on its own. A rival that would fight deters the US (1962). A rival that won't fight invites action (Grenada, Venezuela).
-- ⚠️ The coding is my own judgment on a small sample. Treat the 74% as roughly plus or minus 20 points.
+- (unverified) The coding is my own judgment on a small sample. Treat the 74% as roughly plus or minus 20 points.
 - Full 25-case set: [workstream 04](../workstreams/04-history-base-rates.md).
 
 **So what:** Cuba in 2026 fits the profile that preceded most interventions. Three of the five times the US held back anyway were Cuba itself.
@@ -1160,7 +1224,7 @@ timeline
 - **Maduro:** indicted in **Mar 2020**, captured on **3 Jan 2026**, about **70 months** later.
 - **Raúl Castro:** indicted on **20 May 2026** on seven counts, including murder, over the 1996 shootdown of two Brothers to the Rescue planes, which killed four men ([US Justice Department](https://www.justice.gov/opa/pr/united-states-unseals-superseding-indictment-charging-raul-castro-and-five-castro-regime-co)).
 - **December 2026:** the US reportedly demanded exile to Turkey. Hundreds of Marines and special forces went to Guantánamo for a month-long raid rehearsal. Officials call a raid on Raúl "less likely, for now" ([Inquirer/NYT](https://www.inquirer.com/news/nation-world/us-military-plan-strike-cuba-raid-castro-drones-troops-guantanamo-20261222.html)).
-- ⚠️ Raúl is **95**. Old age may resolve the indictment before any US raid does.
+- (unverified) Raúl is **95**. Old age may resolve the indictment before any US raid does.
 
 **So what:** treating the operation as law enforcement is how this White House avoids asking Congress first. The indictment is the legal groundwork, and the clock is already running.
 **Confidence:** 60%
@@ -1174,7 +1238,7 @@ timeline
 
 - **The collapse:** the government forecasts GDP down **12% in 2026**. The national grid has failed repeatedly, **73% of hotels** are closed, and infant mortality has risen from 4 to **9.9 per 1,000** ([Al Jazeera](https://www.aljazeera.com/news-analysis/2026/12/18/cubas-gdp-collapses-us-imposes-new-sanctions-what-we-know); [Wikipedia](https://en.wikipedia.org/wiki/2026_Cuban_crisis)).
 - **Closed routes:** Nicaragua ended visa-free entry for Cubans in **Feb 2026**. That had been the main land route of the 2021–23 exodus. US parole programs have ended, and Coast Guard patrols return the boats they catch.
-- ⚠️ Maritime departures look close to zero. That is reporting by outlets such as [CiberCuba](https://en.cibercuba.com/tags/balseros), not an official count.
+- (unverified) Maritime departures look close to zero. That is reporting by outlets such as [CiberCuba](https://en.cibercuba.com/tags/balseros), not an official count.
 - **Historical contrast:** Mariel (1980) and 1994 both ended in deals *because* Havana could flood Florida.
 
 **So what:** if Havana tries a "Mariel 2.0" now, Washington may treat it as an act of hostility rather than something to negotiate. That would put Cuba on the path Haiti took in 1994.
@@ -1184,30 +1248,30 @@ timeline
 
 ---
 
-## 🎯 How does this probably end?
+## 9. Scenarios
 
 **Muddling through and an insider deal together account for three-quarters of the probability.**
 
 ![Scenario probabilities](assets/scenarios.png)
 
-- **Most likely:** a deal where Cuba's top leaders (the Castro family circle) step aside. The military-run business empire GAESA stays, and the US slowly eases sanctions. The back channel already exists: Raúl Castro's grandson talks to Rubio and the CIA.
-- **Real democracy within 5 years:** 10% or less.
+- **Most likely resolution:** a negotiated exit of the top leadership around the Castro family, with the military conglomerate GAESA retained and sanctions eased in stages. A channel already exists between Raúl Castro's grandson, Secretary Rubio and the CIA.
+- **Democratic transition within five years:** 10% or less.
 
 ---
 
-## 💥 Will the US actually strike Cuba?
+## 10. Probability of US Military Action
 
 **Near-term strike odds are low. The odds over the next year are meaningful.**
 
 ![Strike probability](assets/strike-odds.png)
 
-- **Before New Year's (5 days left):** unlikely. Your Metaculus forecasts (~5%) look more sensible than Polymarket's 18%.
-- **By end of 2027:** about **30%**. Things that lower it: Democrats take the House on Jan 3, 2027, and the cheaper pressure is already working. Things that raise it: troops are building up at Guantánamo and reported strike plans target Russian/Iranian drones.
-- **Full invasion:** ~5%.
+- **By 31 December 2026:** unlikely. The Metaculus-watch forecasts (about 5%) are better supported than Polymarket's 18%.
+- **By end-2027:** about 30%. Democratic control of Congress from 3 January 2027 and the effectiveness of non-military pressure lower the probability. The force buildup at Guantánamo and reported strike planning against drone sites raise it.
+- **Full invasion:** about 5%.
 
 ---
 
-## 🎙️ What the White House is saying
+## 11. Administration Statements
 
 **The message shifted in 2026 from "Cuba will fall on its own" to "we will make it fall".** Regime-change language nearly doubled in the second half of the year, security-threat language doubled, and deal talk halved.
 
@@ -1235,7 +1299,7 @@ timeline
 
 - Trump: "Marco Rubio is dealing on it and at a very high level" (27 Feb) ([Al Jazeera](https://aljazeera.com/news/2026/2/27/trump-suggests-a-friendly-takeover-of-cuba-amid-us-fuel-blockade)). At the UN: "He's deep into negotiations with Cuba" (22 Sep) ([WLRN](https://www.wlrn.org/americas/2026-09-22/president-trump-lambastes-cuba-as-failed-state-in-un-assembly-speech-cuban-delegation-walked-out)).
 - Trump on why: "He speaks the language … both language and attitude" (24 Dec) ([JPost](https://www.jpost.com/international/article-919336)).
-- Vance won't touch it: "You have to ask Marco about Cuba" (18 Jun) ⚠️ ([CiberCuba](https://en.cibercuba.com/noticias/2026-06-18-u1-e199894-s27061-nid332708-vance-cuba-toman-decisiones-inteligentes-tendremos)). Ratcliffe deflects "a year from now" to "Secretary Rubio and President Trump" ([Fox](https://www.foxnews.com/politics/cia-director-reveals-warning-cuban-regime-trump-administration-turns-attention-havana)).
+- Vance won't touch it: "You have to ask Marco about Cuba" (18 Jun) (unverified) ([CiberCuba](https://en.cibercuba.com/noticias/2026-06-18-u1-e199894-s27061-nid332708-vance-cuba-toman-decisiones-inteligentes-tendremos)). Ratcliffe deflects "a year from now" to "Secretary Rubio and President Trump" ([Fox](https://www.foxnews.com/politics/cia-director-reveals-warning-cuban-regime-trump-administration-turns-attention-havana)).
 - Foreign Policy reports that the military plans await approval from both men ([FP](https://foreignpolicy.com/2026/12/17/trump-cuba-rubio-military-action-lutnick-nvidia/)).
 
 **So what:** Watch Rubio for the terms and Trump for the trigger.
@@ -1250,7 +1314,7 @@ timeline
 
 - Trump: "failed nation" (16 Dec, 24 Dec), and "absolutely failed state" at the UN ([CBS Miami](https://www.cbsnews.com/miami/news/sen-rick-scott-backs-increased-pressure-on-cuba-as-pentagon-plans-troop-deployment-to-guantanamo-bay/), [WLRN](https://www.wlrn.org/americas/2026-09-22/president-trump-lambastes-cuba-as-failed-state-in-un-assembly-speech-cuban-delegation-walked-out)).
 - Rubio: "It's a failed state, and it has to change" (19 Dec) ([Antiwar.com](https://news.antiwar.com/2026/12/20/rubio-says-us-will-do-everything-it-can-to-accelerate-regime-change-in-cuba/)).
-- Landau at the OAS: "a failed state, allied with our adversaries, just 90 miles from the United States" ⚠️ ([CiberCuba](https://en.cibercuba.com/noticias/2026-06-24-u1-e208933-s27061-nid333247-eeuu-exige-reformas-politicas-inmediatas-al-regimen)).
+- Landau at the OAS: "a failed state, allied with our adversaries, just 90 miles from the United States" (unverified) ([CiberCuba](https://en.cibercuba.com/noticias/2026-06-24-u1-e208933-s27061-nid333247-eeuu-exige-reformas-politicas-inmediatas-al-regimen)).
 - Collapse or regime-change language appears in 35% of the 43 coded quotes, rising to 47% in Jul–Dec ([workstream 07](../workstreams/07-white-house-quotes.md)).
 
 **So what:** "Failed" sets up an intervention while leaving the end state open.
@@ -1327,10 +1391,10 @@ timeline
 **Short answer:** The Florida delegation are the loudest hawks. Rubio is a hawk on ends but patient on means. Trump will take either a deal or force. Vance stays away.
 
 - Giménez: "Let whatever needs to happen happen and long live a free Cuba!" ([Al Jazeera](https://www.aljazeera.com/news/2026/12/26/us-warship-seen-near-cuba-after-trumps-latest-threat-what-we-know-so-far))
-- Salazar: "Nuremberg trials for everyone who was in Villa Marista" ⚠️ ([CiberCuba](https://en.cibercuba.com/noticias/2026-05-20-u1-e43231-s27061-nid329797-maria-elvira-salazar-lanza-advertencia-al-regimen))
+- Salazar: "Nuremberg trials for everyone who was in Villa Marista" (unverified) ([CiberCuba](https://en.cibercuba.com/noticias/2026-05-20-u1-e43231-s27061-nid329797-maria-elvira-salazar-lanza-advertencia-al-regimen))
 - Scott went from "I don't think we're going to have to do it" (May) to "They should get out of the country" (Dec) ([Breitbart](https://www.breitbart.com/clips/2026/05/20/rick-scott-we-wont-need-military-action-in-cuba-because-people-will-rise-up-will-need-it-in-iran/), [CBS Miami](https://www.cbsnews.com/miami/news/sen-rick-scott-backs-increased-pressure-on-cuba-as-pentagon-plans-troop-deployment-to-guantanamo-bay/)).
 - Trump: "either a deal or we'll do it just as easy, anyway" ([Al Jazeera](https://www.aljazeera.com/news/2026/3/10/trump-threatens-cuba-again-says-island-nation-may-face-friendly-takeover)).
-- Vance: "If they make smart decisions, we're going to have a much better relationship" ⚠️. Republicans warn a war could hurt him in 2028 ([Newsmax/Politico](https://www.newsmax.com/politics/jd-vance-cuba-donald-trump/2026/12/24/id/1280673/)).
+- Vance: "If they make smart decisions, we're going to have a much better relationship" (unverified). Republicans warn a war could hurt him in 2028 ([Newsmax/Politico](https://www.newsmax.com/politics/jd-vance-cuba-donald-trump/2026/12/24/id/1280673/)).
 
 **So what:** The risky mix is Rubio's maximal goal combined with Trump's impatience.
 **Confidence:** 60%
@@ -1342,7 +1406,7 @@ timeline
 
 **Short answer:** The words say democracy. The back-channel actions look like the Venezuela play: get the top people out, open the assets, and hold elections later, if ever.
 
-- The CIA's message was to "engage on economic and security issues" if Cuba makes "fundamental changes" (paraphrase) ⚠️ ([Washington Examiner](https://www.washingtonexaminer.com/policy/foreign-policy/4569649/cia-director-john-ratcliffe-cuba-visit/)).
+- The CIA's message was to "engage on economic and security issues" if Cuba makes "fundamental changes" (paraphrase) (unverified) ([Washington Examiner](https://www.washingtonexaminer.com/policy/foreign-policy/4569649/cia-director-john-ratcliffe-cuba-visit/)).
 - The reported plan: US custodianship and auction of state assets. A source says "Privatization was the goal, not some sort of U.S. takeover." ([Spokesman/WaPo](https://www.spokesman.com/stories/2026/dec/14/extortion-inside-trumps-plan-to-sell-off-cubas-oil/))
 - Giménez on 8 Jan: "there won't be a company that won't want to invest..." Eric Trump on 9 Jul: "The potential of Cuba for America is unbelievable." (same source)
 - Hegseth: "Soon, we could be a friend of the leadership of the government of Cuba" ([Al Jazeera](https://www.aljazeera.com/news/2026/6/10/us-military-chief-hegseth-warns-cuba-against-acquiring-military-arms)). That is the "Delcy option" said out loud.
@@ -1369,7 +1433,7 @@ timeline
 
 ---
 
-## 📰 What the media is saying
+## 12. Media Coverage and Public Opinion
 
 **Most Americans oppose military action against Cuba in every poll this year.** Support ran 13–37% depending on wording. Cuban Americans in Miami-Dade are the exception, at about 73% in favor (FIU, September).
 
@@ -1394,7 +1458,7 @@ timeline
 - The WSJ newsroom leads with skeptics: ["Trump Is Weighing Military Strikes in Cuba as Top Advisers Urge Caution"](https://www.tovima.com/wsj/trump-is-weighing-military-strikes-in-cuba-as-top-advisers-urge-caution/).
 - Even right-leaning outlets hedge: ["While Washington plans, Havana yawns"](https://www.washingtonexaminer.com/restoring-america/4839517/while-washington-plans-havana-yawns-revolutionary-system-military-bears-the-cohesion/) (Examiner). Bloomberg's editorial board says ["compromise, not conquest"](https://news.bloomberglaw.com/international-trade/us-should-seek-a-compromise-with-cuba-not-conquest-editorial).
 - Unlike Iraq, there is no public sales pitch, no AUMF push, and no UN speech. Trump himself says there is ["no immediate situation"](https://tass.com/world/2239695).
-- ⚠️ The catch: Venezuela was also unpopular and lightly argued, and the raid happened anyway ([YouGov, Dec 2025](https://yougov.com/en-us/articles/53787-scant-american-support-for-military-action-against-venezuela-december-20-22-2025-economist-yougov-poll)).
+- (unverified) The catch: Venezuela was also unpopular and lightly argued, and the raid happened anyway ([YouGov, Dec 2025](https://yougov.com/en-us/articles/53787-scant-american-support-for-military-action-against-venezuela-december-20-22-2025-economist-yougov-poll)).
 
 **So what:** media skepticism is real but is a weak brake. This president doesn't need a public case.
 **Confidence:** 65%
@@ -1408,7 +1472,7 @@ timeline
 
 - **Scare-Havana leaks:** the exile-in-Turkey offer ([NYT via MercoPress](https://en.mercopress.com/2026/12/12/us-offers-cuba-s-leaders-exile-in-turkey-or-risk-of-invasion-nyt-reports)), Marines and a "raid rehearsal" at Guantánamo, and the May "300 drones" intel ([Axios via WLRN](https://www.wlrn.org/americas/2026-05-18/axios-reports-cuba-acquiring-hundreds-of-drones-weighing-attacks-on-u-s-cuba-says-it-has)).
 - The WSJ says outright that the drills are meant to keep the threat "alive" to force concessions ([wire roundup](https://www.yahoo.com/news/politics/articles/us-military-buildup-raises-prospect-220200431.html)).
-- **Caution leaks:** six sources told the Atlantic that plans sit with a small Rubio-led group and nobody has planned the aftermath ([summary](https://www.jfeed.com/latest-news/u-s-plans-operation-to-change-cuba-s-leadership-awaiting-trump-approval-62130)) ⚠️ original not read.
+- **Caution leaks:** six sources told the Atlantic that plans sit with a small Rubio-led group and nobody has planned the aftermath ([summary](https://www.jfeed.com/latest-news/u-s-plans-operation-to-change-cuba-s-leadership-awaiting-trump-approval-62130)) (unverified) original not read.
 - **Action-leaning nodes**, as the Intercept names them: Stephen Miller, Joint Chiefs Chairman Caine, and Hegseth's chief of staff, in Mar-a-Lago and Pentagon meetings ([Intercept](https://theintercept.com/2026/12/22/mar-a-lago-cuba-trump-regime-change/)).
 - Rubio shows up as both "architect" and brake ("clearly defined objective and exit strategy"), which suggests his camp is protecting his record ([WSJ](https://www.tovima.com/wsj/trump-is-weighing-military-strikes-in-cuba-as-top-advisers-urge-caution/)).
 
@@ -1426,7 +1490,7 @@ timeline
 - Feb, YouGov: "attack Cuba" **13/61**. The oil blockade is also unpopular, **28% approve / 46% disapprove** ([YouGov](https://yougov.com/en-us/articles/54332-more-americans-disapprove-than-approve-of-the-us-blocking-oil-shipments-to-cuba-and-the-us-embargo)).
 - Aug, Economist/YouGov: "take control of Cuba" by force **17/58**. Republicans **33/30**, Democrats **6/79** ([YouGov](https://yougov.com/en-us/articles/55392-republicans-divided-whether-use-military-to-take-over-cuba-and-panama-canal-august-14-17-2026-economist-yougov-poll)).
 - Oct, TIPP: force to change the government **35/46**. Republicans **57/28** ([TIPP](https://tippinsights.com/wary-of-cuba-wary-of-war/)).
-- Dec 18–21, Economist/YouGov: **53% oppose** ⚠️ seen only via [Granma](https://www.granma.cu/mundo/2026-12-26/cuba-no-representa-una-amenaza-para-ee-uu-afirma-congresista-26-12-2026-09-12-14). Verify.
+- Dec 18–21, Economist/YouGov: **53% oppose** (unverified) seen only via [Granma](https://www.granma.cu/mundo/2026-12-26/cuba-no-representa-una-amenaza-para-ee-uu-afirma-congresista-26-12-2026-09-12-14). Verify.
 
 **So what:** the wording swings support by about 20 points, but no wording has ever produced a pro-war majority.
 **Confidence:** 80%
@@ -1438,7 +1502,7 @@ timeline
 
 **Short answer:** They are the one big group that wants force, roughly three in four. They also want food and medicine to flow, and they dislike Trump's deportations.
 
-- FIU Cuba Poll (Sept): **~73%** back military action to oust the regime and **77%** back maximum pressure ([WLRN](https://www.wlrn.org/government-politics/2026-10-29/cuban-elections-immigration-vote-south-florida-miami); [Rio Times](https://www.riotimesonline.com/miami-cuban-poll-backs-force-and-medicine/)) ⚠️ party splits are secondary.
+- FIU Cuba Poll (Sept): **~73%** back military action to oust the regime and **77%** back maximum pressure ([WLRN](https://www.wlrn.org/government-politics/2026-10-29/cuban-elections-immigration-vote-south-florida-miami); [Rio Times](https://www.riotimesonline.com/miami-cuban-poll-backs-force-and-medicine/)) (unverified) party splits are secondary.
 - The same poll: about 75% want *unrestricted* food and medicine sales to Cuba, and over 75% disapprove of Trump's immigration policy.
 - Miami Herald poll (Apr, n=800): **79%** back some military intervention, and 78% reject a deal that keeps the regime in place for reforms ([CBS Miami](https://www.cbsnews.com/miami/news/miami-herald-cuba-south-florida-poll-military-intervention/)).
 - Critics call the Herald poll "manufacturing consent" ([Belly of the Beast](https://www.bellyofthebeastcuba.com/miami-herald-funds-dogdy-war-wongering-poll), a partisan source).
@@ -1488,7 +1552,7 @@ timeline
 - Xinhua: ["Cuban president rejects U.S. threat of aggression, reiterates willingness for dialogue"](https://english.news.cn/20261220/ef43722be62544648082ada4479c4d7f/c.html).
 - Beijing's line: "take all necessary measures", "collective punishment", "sunlight cannot be blocked!" ([Al Jazeera](https://www.aljazeera.com/news/2026/12/22/china-warns-the-us-over-threats-to-cuba-what-can-it-do)).
 - The gap: Russia sent one or two tankers all year, and China approved about $80M for the grid ([Al Jazeera](https://www.aljazeera.com/news/2026/12/22/china-warns-the-us-over-threats-to-cuba-what-can-it-do)).
-- ⚠️ RT and Global Times December originals were not reached this session.
+- (unverified) RT and Global Times December originals were not reached this session.
 
 **So what:** loud words and thin help. Their media is a solidarity signal, not a deterrent.
 **Confidence:** 70%
@@ -1503,7 +1567,7 @@ timeline
 - **No day-after plan:** only one NYT quote and one WSJ line (Rubio fears "running basic services") touch it ([NYT](https://www.inquirer.com/news/nation-world/us-military-plan-strike-cuba-raid-castro-drones-troops-guantanamo-20261222.html); [WSJ](https://www.tovima.com/wsj/trump-is-weighing-military-strikes-in-cuba-as-top-advisers-urge-caution/)).
 - **No excess-death estimate** for a year of blackouts and canceled surgeries ([Al Jazeera](https://www.aljazeera.com/news/2026/7/7/cuba-sees-nationwide-power-blackout-for-third-time-in-six-months)).
 - **The drone claim was never checked:** no outlet has verified it independently since May ([Axios via WLRN](https://www.wlrn.org/americas/2026-05-18/axios-reports-cuba-acquiring-hundreds-of-drones-weighing-attacks-on-u-s-cuba-says-it-has)).
-- **The business ask:** reports that the US wants Cuba's ports, state land and industries ([Rio Times](https://www.riotimesonline.com/us-pressed-cuba-give-up-state-assets-talks/)) ⚠️ barely reach US mainstream coverage.
+- **The business ask:** reports that the US wants Cuba's ports, state land and industries ([Rio Times](https://www.riotimesonline.com/us-pressed-cuba-give-up-state-assets-talks/)) (unverified) barely reach US mainstream coverage.
 - **A boatlift:** Miami is preparing for "mass migration" ([CBS Miami](https://www.cbsnews.com/miami/tag/cuba/)), while a judge has just ruled Guantánamo migrant detention illegal ([CiberCuba](https://en.cibercuba.com/noticias/2026-12-18-u1-e43231-s27061-nid348602-jueza-federal-declara-ilegal-plan-trump-recluir)).
 
 **So what:** the coverage tracks *whether* the US strikes. Almost none of it asks *what happens next*.
@@ -1516,7 +1580,7 @@ timeline
 
 **Short answer:** Yes. Democrats won both chambers, not just the House, so "act before the new Congress" has become a deadline that several outlets now write about.
 
-- Democrats captured the House and about 54 Senate seats on election night ([OPB/NPR](https://www.opb.org/article/2026/11/04/2026-midterms-democrats-win-the-senate/)) ⚠️ final Senate count not confirmed.
+- Democrats captured the House and about 54 Senate seats on election night ([OPB/NPR](https://www.opb.org/article/2026/11/04/2026-midterms-democrats-win-the-senate/)) (unverified) final Senate count not confirmed.
 - The Atlantic's sources said approval could come "this month", before the new Congress sits ([summary](https://www.jfeed.com/latest-news/u-s-plans-operation-to-change-cuba-s-leadership-awaiting-trump-approval-62130)).
 - Republicans blocked a Cuba war powers resolution 51–47 in April ([CBS](https://www.cbsnews.com/news/senate-cuba-war-powers-vote-kaine-4-28/)). A Democratic Senate can force that vote and win it.
 - GOP Sen. Moran says Cuba poses "no imminent threat" and that Congress should authorize any strike ([WSJ](https://www.tovima.com/wsj/trump-is-weighing-military-strikes-in-cuba-as-top-advisers-urge-caution/)).
@@ -1528,7 +1592,7 @@ timeline
 
 ---
 
-## 🧩 How else they could get there, and what stands in the way
+## 13. Policy Pathways and Constraints
 
 | Path | Cost | Odds (alone, by end-2028) | Main barrier |
 |---|---|---|---|
@@ -1552,7 +1616,7 @@ timeline
 - The oil gate has held since January: Venezuela was cut off, Mexico halted shipments on 27 Jan, and the Coast Guard turns back tankers ([NPR](https://www.npr.org/2026/01/28/nx-s1-5691086/mexico-oil-shipments-cuba), [Maritime Executive](https://maritime-executive.com/article/us-coast-guard-has-stopped-vessels-carrying-oil-to-cuba)).
 - The 1 May order lets the US sanction *foreign* banks and firms that deal with Cuba, the Iran toolkit ([Squire Patton Boggs](https://www.squirepattonboggs.com/insights/publications/the-1-may-2026-executive-order-on-cuba-a-new-era-for-us-sanctions-on-cuba/)).
 - The exit offer is on the table: Turkey for 3–6 leaders, per the NYT on 11 Dec. Cuba's embassy briefly acknowledged "proposals that involve third countries" ([CiberCuba](https://en.cibercuba.com/noticias/2026-12-15-u1-e207888-s27061-nid348233-regimen-cubano-admite-propuestas-exilio-sus)).
-- Bundled with GAESA licences and aid, I put it at ~45–55% for an insider deal by end-2028, against 15–30% for any single lever ⚠️ (judgment).
+- Bundled with GAESA licences and aid, I put it at ~45–55% for an insider deal by end-2028, against 15–30% for any single lever (unverified) (judgment).
 
 **So what:** Watch for the first foreign-bank designations under the 1 May order. They show whether the squeeze is tightening.
 **Confidence:** 60%
@@ -1564,7 +1628,7 @@ timeline
 
 **Short answer:** Not a quick one. They can pass a War Powers resolution, but Trump vetoes it and they are far short of the two-thirds needed to override.
 
-- From 3 Jan the Senate is about 56 D–44 R and the House about 260–175 D ⚠️ (running counts) ([Wikipedia](https://en.wikipedia.org/wiki/2026_United_States_Senate_elections), [Congress Countdown](https://www.congresscountdown.com/info/party-breakdown)).
+- From 3 Jan the Senate is about 56 D–44 R and the House about 260–175 D (unverified) (running counts) ([Wikipedia](https://en.wikipedia.org/wiki/2026_United_States_Senate_elections), [Congress Countdown](https://www.congresscountdown.com/info/party-breakdown)).
 - Overriding a veto takes 67 senators and 290 House members. Democrats would need ~11 Republicans. On Cuba in April only Collins and Paul crossed over, and Fetterman voted with the GOP ([PBS](https://www.pbs.org/newshour/politics/senate-republicans-reject-attempt-to-end-trumps-blockade-of-cuba), [Truthout](https://truthout.org/articles/fetterman-joins-gop-in-defeating-senate-democrats-attempt-to-block-war-on-cuba/)).
 - The 60-day clock doesn't matter for a raid. The Maduro snatch was over in hours.
 - The real lever is money: a no-funds rider, the Meeks/Jayapal model, in FY2028 spending, due 1 Oct 2027 ([House Foreign Affairs Democrats](https://democrats-foreignaffairs.house.gov/2026/3/meeks-jayapal-introduce-legislation-to-block-trump-from-attacking-cuba)).
@@ -1577,11 +1641,11 @@ timeline
 <details>
 <summary><b>Q: Why would Republicans care about the 2028 Senate map when deciding on Cuba?</b></summary>
 
-**Short answer:** Because they just lost 9 seats, and a Cuba mess in 2028 could hand Democrats 60. The safe play is to act in 2027 or not at all.
+**Short answer:** Because they just lost 9 seats, and a failed Cuba operation in 2028 could hand Democrats 60. The safe play is to act in 2027 or not at all.
 
 - Democrats flipped AK, IA, KS, ME, MS, NC, OH, SC and TX in 2026 ([Wikipedia](https://en.wikipedia.org/wiki/2026_United_States_Senate_elections)).
 - 2028 is called Democrats' friendliest map since 1966. Republicans defend about 19–20 of 35 seats ([Wikipedia 2028](https://en.wikipedia.org/wiki/2028_United_States_Senate_elections)).
-- To reach 60, Democrats need a net +4, for example 4 of NC, WI, IA, AK, KS and FL. I put the odds at 20–25% ⚠️ (judgment).
+- To reach 60, Democrats need a net +4, for example 4 of NC, WI, IA, AK, KS and FL. I put the odds at 20–25% (unverified) (judgment).
 - A 2029 Democratic trifecta with 60 could even repeal Helms-Burton, the law that locks in the embargo. That is a reason to have Cuba "settled" first.
 
 **So what:** Expect any kinetic move in Jan–Sep 2027 and quiet in 2028.
@@ -1610,7 +1674,7 @@ timeline
 **Short answer:** Partly. The offer is in effect licensed business for GAESA in exchange for US control of the flows, but talks reportedly broke down when the US demanded the big state assets.
 
 - Discussions reportedly covered ports, energy, tourism and an exit for Díaz-Canel, with the Castro family staying on the island ([Yahoo exclusive](https://www.yahoo.com/news/articles/exclusive-trump-eyes-surprise-economic-190506612.html)).
-- Earlier talks reportedly collapsed over demands to give up control of state assets ⚠️ (USA Today via [Fox 13](https://www.fox13news.com/news/what-could-happen-trump-orders-u-s-military-intervention-cuba)).
+- Earlier talks reportedly collapsed over demands to give up control of state assets (unverified) (USA Today via [Fox 13](https://www.fox13news.com/news/what-could-happen-trump-orders-u-s-military-intervention-cuba)).
 - The template already exists: the Venezuela oil sell-off and the sale of Sherritt's Cuban assets to Gillon Capital (see [workstream 06](../workstreams/06-red-team-markets.md)).
 - The catch: Helms-Burton lawsuit wins belong to private claimants, so a deal needs a claims fund.
 
@@ -1641,7 +1705,7 @@ timeline
 
 - Nationally, 57–23 oppose intervention (Emerson, May) and 58% oppose taking Cuba by force (YouGov, Aug) ([Emerson](https://emersoncollegepolling.com/may-2026-national-poll/), [YouGov](https://yougov.com/en-us/articles/55392-republicans-divided-whether-use-military-to-take-over-cuba-and-panama-canal-august-14-17-2026-economist-yougov-poll)).
 - Republicans are 71% in favor (Marist, Jan) ([Marist](https://maristpoll.marist.edu/polls/u-s-foreign-policy-january-2026/)).
-- In Miami-Dade, 73% of Cuban Americans back military action (87% R, 38% D) ⚠️ (FIU poll via [Rio Times](https://www.riotimesonline.com/miami-cuban-poll-backs-force-and-medicine/)), and they reject an economic deal ([Military.com](https://365.military.com/daily-news/2026/04/16/cuban-americans-support-us-military-attack-cuba-reject-economic-deal-poll-shows.html)).
+- In Miami-Dade, 73% of Cuban Americans back military action (87% R, 38% D) (unverified) (FIU poll via [Rio Times](https://www.riotimesonline.com/miami-cuban-poll-backs-force-and-medicine/)), and they reject an economic deal ([Military.com](https://365.military.com/daily-news/2026/04/16/cuban-americans-support-us-military-attack-cuba-reject-economic-deal-poll-shows.html)).
 - Latino voters overall swung about 20 points to Democrats in 2026 on cost of living and immigration, not Cuba ([AS/COA](https://www.as-coa.org/articles/how-latinos-voted-2026-us-midterm-elections)).
 
 **So what:** Cuba policy is a Florida instrument, not a national Latino one.
@@ -1684,7 +1748,7 @@ timeline
 
 **Short answer:** Run out the clock to 2029, or make a controlled sacrifice (ease out Díaz-Canel, keep GAESA) before Washington imposes worse terms.
 
-- A Democratic White House in 2029 would ease pressure, so surviving two more years is the regime's dominant play. I put its odds at about 50% ⚠️ (judgment).
+- A Democratic White House in 2029 would ease pressure, so surviving two more years is the regime's dominant play. I put its odds at about 50% (unverified) (judgment).
 - Its institutions are already decapitation-proofing. The defense ministry said on 20 Dec that the system outlasts its leaders ([Voz](https://voz.us/en/world/261212/1001316/the-u-s-reportedly-has-a-military-plan-ready-to-remove-the-castro-leadership-from-power-al.html)).
 - Prisoner releases via the Vatican (51 in March, 2,000+ in April) buy goodwill cheaply ([Aleteia](https://aleteia.org/2026/03/14/vatican-mediation-leads-to-cuba-prisoner-release/)).
 - The last card is a boatlift timed for 2028. It is weaker now (Coast Guard plus Mexico) but aimed at Florida's Senate seat.
@@ -1711,20 +1775,20 @@ timeline
 
 ---
 
-## 🏛️ Why the embargo never dies
+## 14. Political Economy of the Embargo
 
 ```mermaid
 flowchart LR
-    A["😠 Small group that cares a LOT<br/>Cuban-American exiles, property claimants"] -->|wins| C["Embargo survives 64 years"]
-    B["😐 Big group that barely cares<br/>US exporters, taxpayers"] -.->|loses| C
-    D["🌽 Farm lobby"] -->|bought off in 2000<br/>with a food-sales exception| C
-    E["⚖️ Helms-Burton 1996"] -->|only Congress can lift it| C
+    A["Concentrated interests<br/>Cuban-American exiles, property claimants"] -->|wins| C["Embargo survives 64 years"]
+    B["Diffuse interests<br/>US exporters, taxpayers"] -.->|loses| C
+    D["Farm lobby"] -->|bought off in 2000<br/>with a food-sales exception| C
+    E["Helms-Burton Act, 1996"] -->|only Congress can lift it| C
 ```
 
 - The embargo costs Cuba far more than the US (**~$8B/yr vs ~$1B/yr**).
 - **5,913 US property claims** from 1960 are worth about $8–9B with interest. In 2026 the Supreme Court let claimants sue cruise lines and Cuban state companies, so the claims now work as **bargaining chips**.
 
-#### 🔍 Dig deeper. Tap a question to open it.
+#### Questions and answers
 
 <details>
 <summary><b>Q: Why does the US sell Cuba chicken but not iPhones?</b></summary>
@@ -1735,7 +1799,7 @@ flowchart LR
 - In 2025 US farm exports to Cuba were **$476.7M**, which made Cuba the #43 US farm market ([USDA FAS](https://www.fas.usda.gov/regions/cuba)).
 - Of that, **$298.6M (about 63%) was poultry**, mostly frozen leg quarters ([USDA FAS](https://www.fas.usda.gov/regions/cuba); [trade council monthly](https://static1.squarespace.com/static/563a4585e4b00d0211e8dd7e/t/68793454c8ba1f603495857b/1752773717139/EconomicEyeOnCubaMonthlyJuly2025.pdf)).
 - The same law also wrote a ban on tourist travel into statute.
-- ⚠️ Some phones and telecom gear can be exported under licenses dating from 2015. The real barrier for an iPhone is selling to Cuban state retailers, not the device itself.
+- (unverified) Some phones and telecom gear can be exported under licenses dating from 2015. The real barrier for an iPhone is selling to Cuban state retailers, not the device itself.
 
 **So what:** The food exception satisfied the farm lobby, which was the only US coalition big enough to fight for repeal. So the exception probably made the embargo *last longer*.
 **Confidence:** 85%
@@ -1766,7 +1830,7 @@ flowchart LR
 - In 2001 the US International Trade Commission estimated **$0.7–1.2B a year** in lost export sales ([US Chamber testimony](https://www.uschamber.com/sites/default/files/legacy/testimony/100429testimonyus_cubapolicy.pdf); [Cato](https://www.cato.org/speeches/four-decades-failure-us-embargo-against-cuba.md)).
 - Its 2016 update said exports could grow by about **$1.4B, to about $1.8B**, if the restrictions were lifted. It also warned that Cuba's own trade barriers would remain ([USITC](https://www.usitc.gov/press_room/news_release/2016/er0418ll582.htm)).
 - Advocacy groups cite figures of **$3.6–5.9B** a year, but those are not peer-reviewed ([summary](https://keglerbrown.com/publications/the-next-emerging-market)).
-- ⚠️ Lost *sales* are not lost *profit*. Actual producer gains might be only $100–200M a year (my estimate).
+- (unverified) Lost *sales* are not lost *profit*. Actual producer gains might be only $100–200M a year (my estimate).
 
 **So what:** Relative to each economy, Cuba bears 10 to 50 times the cost the US does. A policy that is cheap to keep has no urgent reason to end.
 **Confidence:** 80%
@@ -1781,7 +1845,7 @@ flowchart LR
 - A US agency, the Foreign Claims Settlement Commission, certified **5,913 claims**. **899** belong to companies, and the **top 100 account for $1.65B (87%)** ([Bloomberg Law](https://news.bloomberglaw.com/international-trade/us-not-updating-asset-claims-against-cuba-even-as-trade-beckons)).
 - The largest is **Cuban Electric Co. at $267.6M** ([commission list](https://www.justice.gov/fcsc/readingroom/ccp-listofclaims.pdf)).
 - Next come **ITT at $130.7M**, **Moa Bay Mining (now Freeport-McMoRan) at about $88–98M**, and **Standard Oil (now Exxon) at $71.6M** ([claims list](https://static1.squarespace.com/static/563a4585e4b00d0211e8dd7e/t/57964e93e3df283b116047c9/1469468308537/CLAIMS.pdf)).
-- ⚠️ The $8–9B figure is my rough estimate at 6% simple interest over about 62 years. The commission's authority has lapsed, so it never updates the numbers.
+- (unverified) The $8–9B figure is my rough estimate at 6% simple interest over about 62 years. The commission's authority has lapsed, so it never updates the numbers.
 - Cuba's counterclaim for embargo damage, $178.7B, is about **20 times larger**.
 
 **So what:** Under the 1996 Helms-Burton Act, settling these claims is a condition for lifting the embargo. That makes the claims a bargaining chip worth billions.
@@ -1798,7 +1862,7 @@ flowchart LR
 - In 2022 a Miami judge ordered **Carnival, Royal Caribbean, Norwegian and MSC to pay about $110M each, roughly $440M in total**, for docking at the seized Havana port. An appeals court reversed that in 2024 ([Maritime Executive](https://maritime-executive.com/article/cruise-lines-ordered-to-pay-440m-in-damages-for-use-of-havana-pier)).
 - On **May 21, 2026**, the Supreme Court ruled **8–1** in *Havana Docks v. Royal Caribbean* that using the property is enough to count as trafficking. It sent the case back down for the cruise lines' remaining defenses ([Faegre Drinker](https://www.faegredrinker.com/en/insights/publications/2026/5/supreme-court-decides-havana-docks-corporation-v-royal-caribbean-cruises-ltd-et-al)).
 - On **June 23, 2026**, it ruled **6–3** in *Exxon v. CIMEX* that Cuban state companies cannot claim the legal immunity foreign governments normally get. Exxon's suit is worth about $1B with tripled damages ([Jones Day](https://www.jonesday.com/en/insights/2026/07/supreme-court-holds-that-the-helmsburton-act-abrogates-foreign-sovereign-immunity-for-claims-against-cuban-government-en); [Bloomberg Gov](https://news.bgov.com/ip-law/supreme-court-revives-1b-exxon-mobil-suit-over-cuban-seizures)).
-- ⚠️ The cruise lines can still argue their trips were lawful, licensed travel. The Supreme Court did not decide that question.
+- (unverified) The cruise lines can still argue their trips were lawful, licensed travel. The Supreme Court did not decide that question.
 
 **So what:** Every foreign investor in Cuba now faces real US lawsuit risk. That makes the embargo bite outside US borders without any new law.
 **Confidence:** 80%
@@ -1813,7 +1877,7 @@ flowchart LR
 - Per the Congressional Research Service, US oil sales to Cuba went from **$294k in 2025 to about $281M in Jan–Sep 2026**, roughly 1,000 times more ([CRS R49526](https://www.everycrsreport.com/files/2026-12-02_R49526_d84007d1202046932737f3bd98838a1fd99b1887.html)).
 - In **Feb 2026** the Treasury's sanctions office said it would approve licenses to resell Venezuelan oil to Cuba's private sector (same source).
 - Over the same period: a **Dec 2025** seizure of a Venezuelan tanker headed for Cuba, **Jan 2026** tariffs on countries supplying oil to Cuba (struck down in Feb when the Supreme Court ruled emergency powers don't cover tariffs), and Mexico pausing its shipments (same source).
-- ⚠️ The CRS report gives the totals but not who bought the oil. "Private-sector resale" is the likely explanation, not a confirmed one.
+- (unverified) The CRS report gives the totals but not who bought the oil. "Private-sector resale" is the likely explanation, not a confirmed one.
 
 **So what:** This looks like a new kind of embargo. Instead of a wall, it works as a valve that only Washington controls, aimed at building up a non-state economy inside Cuba.
 **Confidence:** 60%
@@ -1844,7 +1908,7 @@ flowchart LR
 - The 2026 FIU poll shows a rebound: **more than 60% favor keeping it** and **77% back "maximum pressure"** ([WLRN](https://www.wlrn.org/government-politics/2026-10-29/cuban-elections-immigration-vote-south-florida-miami)).
 - In the same poll, **about 75% want unrestricted food and medicine sales** and **69% say policy should help ordinary Cubans** (same source).
 - **More than 75% disapprove** of detaining and deporting Cuban migrants (same source).
-- ⚠️ WLRN gives only rounded thresholds. The full 2026 report, with sample size and age groups, was not checked.
+- (unverified) WLRN gives only rounded thresholds. The full 2026 report, with sample size and age groups, was not checked.
 
 **So what:** If this coalition cracks, the likely cause is deportations, not the embargo.
 **Confidence:** 65%
@@ -1872,7 +1936,7 @@ flowchart LR
 **Short answer:** Sometimes, for modest goals. Sanctions aimed at regime change rarely work, and the ones that end usually end because the target made a deal or fell.
 
 - The standard study, Hufbauer, Schott and Elliott, counts about **34% "successes" (40 of 115 cases, 1914–1990)** ([National Academies](https://www.nationalacademies.org/read/9897/chapter/5)).
-- ⚠️ For regime-change goals the success rate is about **29%** (Elliott's slides, hard to read) ([Elliott](https://www.vietnam.ttu.edu/events/presentations/2-Elliott.pdf)). For high-ambition goals from 1970 to 2014 it is **22%** ([VoxEU](https://www.cepr.org/voxeu/columns/failure-and-success-economic-sanctions)).
+- (unverified) For regime-change goals the success rate is about **29%** (Elliott's slides, hard to read) ([Elliott](https://www.vietnam.ttu.edu/events/presentations/2-Elliott.pdf)). For high-ambition goals from 1970 to 2014 it is **22%** ([VoxEU](https://www.cepr.org/voxeu/columns/failure-and-success-economic-sanctions)).
 - Political scientist Robert Pape argues that only **5 of the 40** "successes" hold up, which puts the real rate under 5% (same sources).
 - Vietnam's embargo was lifted in **1994** after Vietnam helped account for missing US servicemen. It was an executive order, not a law, and US–Vietnam trade later boomed while Vietnam stayed communist.
 - Libya (2003–04) and Myanmar (2012–16) got relief after concessions or a political transition.
@@ -1916,16 +1980,16 @@ flowchart LR
 
 ---
 
-## 📊 What are the markets saying?
+## 15. Market Signals
 
 | Signal | What it says |
 |---|---|
-| 🏨 Meliá (Spanish hotels) up 49% after **leaving** Cuba | Investors see Cuba as a liability |
-| 🚢 Cruise lines show no Cuba premium | No one is betting on an opening |
-| 📉 The "CUBA" fund **stopped investing in Cuba** in 2025 | Even the Cuba fund gave up, just before the most eventful year in decades |
-| 🎲 Polymarket: US–Cuba deal by end-2027 at 55–59% | Bettors expect a deal before a collapse (thin market) |
+| Meliá (Spanish hotel group) up 49% after exiting Cuba | Investors treat Cuban exposure as a liability |
+| Cruise lines carry no Cuba premium | Markets price no near-term opening |
+| The Herzfeld "CUBA" fund abandoned its Cuba mandate in 2025 | The dedicated vehicle exited shortly before the most eventful year in decades |
+| Polymarket: US–Cuba deal by end-2027 at 55–59% | Bettors expect a deal before a collapse (thin market) |
 
-#### 🔍 Dig deeper. Tap a question to open it.
+#### Questions and answers
 
 <details>
 <summary><b>Q: What is the strongest case that the US should NOT want Cuba?</b></summary>
@@ -1934,7 +1998,7 @@ flowchart LR
 
 - Cuba's economy is shrinking 6.5–15% in 2026 on top of a ~23% fall since 2019 ([Rio Times](https://www.riotimesonline.com/cuba-says-economy-will-shrink-12-percent-2026/), [CiberCuba/Monreal](https://en.cibercuba.com/noticias/2026-05-10-u1-e43231-s27061-nid328752-pedro-monreal-advierte-posible-caida-pib-cubano-al)).
 - In March the grid had 1,145 MW of power available against 3,000 MW of demand, so it covered about 38% of need ([CiberCuba](https://en.cibercuba.com/noticias/2026-03-14-u1-e208487-s27061-nid323072-cuba-podria-contraer-economia-72-2026-segun)).
-- Rebuilding just the power plants costs $6.6–10B ([Cuba Study Group](https://cubastudygroup.org/wp-content/uploads/2026/03/CSG-Report_Without-Power-There-is-No-Country_2026_EN.pdf)). Adding the power lines and batteries probably takes the total to $15–25B ⚠️ (my rough multiplier).
+- Rebuilding just the power plants costs $6.6–10B ([Cuba Study Group](https://cubastudygroup.org/wp-content/uploads/2026/03/CSG-Report_Without-Power-There-is-No-Country_2026_EN.pdf)). Adding the power lines and batteries probably takes the total to $15–25B (unverified) (my rough multiplier).
 - Up to 1.7M people left between 2020 and 2024, mostly working-age. The ones who stayed skew old ([CiberCuba](https://en.cibercuba.com/noticias/2026-03-14-u1-e208487-s27061-nid323072-cuba-podria-contraer-economia-72-2026-segun)).
 - Congress is already resisting. Senator Cassidy (R) and Representative Himes (D) both oppose military action that Congress has not authorized ([Al Jazeera](https://www.aljazeera.com/news/2026/12/26/us-warship-seen-near-cuba-after-trumps-latest-threat-what-we-know-so-far)).
 
@@ -1948,11 +2012,11 @@ flowchart LR
 
 **Short answer:** Anywhere from ~$12B to ~$1.25T, depending on how much of Cuba the US decides to take responsibility for.
 
-- **German reunification:** ~€2T over 25 years ÷ 16.4M East Germans ≈ €122k per person. × 9M Cubans ≈ **$1.25T**, or ~$50B a year ⚠️ (the transfer total is a widely cited estimate).
-- **Puerto Rico-style ongoing federal money:** ~$28B a year ÷ 3.2M people ≈ $8.75k per person. × 9M ≈ **$79B a year** ⚠️.
+- **German reunification:** ~€2T over 25 years ÷ 16.4M East Germans ≈ €122k per person. × 9M Cubans ≈ **$1.25T**, or ~$50B a year (unverified) (the transfer total is a widely cited estimate).
+- **Puerto Rico-style ongoing federal money:** ~$28B a year ÷ 3.2M people ≈ $8.75k per person. × 9M ≈ **$79B a year** (unverified).
 - **Hurricane Maria rebuild:** $34.7B FEMA rebuilding grants + $9.4B for the grid + $20B in housing aid ≈ $64B ÷ 3.2M ≈ $20k per person. × 9M ≈ **$180B one-off** ([FEMA](https://fema.gov/fact-sheet/hurricane-maria-numbers)).
-- **Iraq reconstruction (not counting the war):** ~$60B ÷ 27M ≈ $2.2k per person. × 9M ≈ **$20B** ⚠️.
-- **Haiti after the 2010 earthquake:** ~$13.5B pledged ÷ 10M ≈ $1.35k per person. × 9M ≈ **$12B** ⚠️.
+- **Iraq reconstruction (not counting the war):** ~$60B ÷ 27M ≈ $2.2k per person. × 9M ≈ **$20B** (unverified).
+- **Haiti after the 2010 earthquake:** ~$13.5B pledged ÷ 10M ≈ $1.35k per person. × 9M ≈ **$12B** (unverified).
 
 **So what:** Even the worst case is about 0.3% of US GDP, so the barrier is political will, not money.
 **Confidence:** 65%
@@ -1966,8 +2030,8 @@ flowchart LR
 
 - Hurricane Maria in 2017 led to $64B+ of federal rebuilding money for 3.2M people ([FEMA](https://fema.gov/fact-sheet/hurricane-maria-numbers)).
 - The grid alone needed $9.4B. Cuba's grid is in worse shape today than Puerto Rico's was after Maria.
-- Puerto Rico still went bankrupt, with about $72B in bonds and ~$50B in unfunded pensions ⚠️. Washington ended up running a federal oversight board.
-- The US has no stomach for a second territory. Kalshi prices Cuba becoming part of the US before 2029 at about 4% ([Kalshi](https://kalshi.com/markets/kxstate51/51st-state-/kxstate51-29), snapshot date unclear ⚠️).
+- Puerto Rico still went bankrupt, with about $72B in bonds and ~$50B in unfunded pensions (unverified). Washington ended up running a federal oversight board.
+- The US has no stomach for a second territory. Kalshi prices Cuba becoming part of the US before 2029 at about 4% ([Kalshi](https://kalshi.com/markets/kxstate51/51st-state-/kxstate51-29), snapshot date unclear (unverified)).
 
 **So what:** Puerto Rico is the warning label on the "annex it" option.
 **Confidence:** 70%
@@ -2002,7 +2066,7 @@ flowchart LR
 - Sherritt trades at C$0.20, about C$141M in market value, and carries a going-concern warning ([stockanalysis](https://stockanalysis.com/quote/tsx/S/)).
 
 **So what:** This looks like the first well-connected US capital getting into Cuba's best mineral asset ahead of any deal, under government licence.
-**Confidence:** 60% that it is positioning ahead of a deal rather than just a distressed-asset bet ⚠️
+**Confidence:** 60% that it is positioning ahead of a deal rather than just a distressed-asset bet (unverified)
 
 </details>
 
@@ -2015,7 +2079,7 @@ flowchart LR
 - First quarter of 2026: half its Cuban capacity was shut, occupancy was 34% and net profit fell 68%.
 - July 2026: it left Cuba completely after US sanctions hit Cuba's tourism ministry ([ABC/AP](https://abcnews.com/Business/wireStory/spanish-hotel-chain-meli-leaving-cuba-legal-financial-134968660)).
 - Now: €11.64, up from a 52-week low of €7.26. Market value is €2.56B, about +49% for the year ([stockanalysis](https://stockanalysis.com/quote/bme/MEL/)). Part of that is the recovery of its Spanish business.
-- ⚠️ I don't know whether Meliá kept brand or management rights that would let it go back cheaply.
+- (unverified) I don't know whether Meliá kept brand or management rights that would let it go back cheaply.
 
 **So what:** If even the biggest foreign hotel operator is worth more without Cuba, the "tourism prize" is further away than it looks.
 **Confidence:** 70%
@@ -2044,7 +2108,7 @@ flowchart LR
 **Short answer:** Polymarket (a betting market on real-world events) prices a US–Cuba economic deal by end-2027 at ~55%, above the regime falling (42%).
 
 - Regime falls: 2.9% by Dec 31 2026; 34% by June 30 2027; 42% by end-2027 ([Polymarket](https://polymarket.com/event/cuban-regime-falls-in-2026)). The June 2027 figure was 26% on Dec 11, after the New York Times reported exile offers ([Unusual Whales](https://unusualwhales.com/news/polymarket-cuban-regime-falls-odds-2026-12-11)).
-- Economic deal: 32% by March 2027, ~50% by June 2027, 55–59% by end-2027 ([Polymarket](https://polymarket.com/event/us-x-cuba-economic-deal-by)). ⚠️ That market is thin, with under $10k traded per date.
+- Economic deal: 32% by March 2027, ~50% by June 2027, 55–59% by end-2027 ([Polymarket](https://polymarket.com/event/us-x-cuba-economic-deal-by)). (unverified) That market is thin, with under $10k traded per date.
 - US eases oil sanctions: 5%. Díaz-Canel out as leader: ~10% ([Polymarket](https://polymarket.com/predictions/cuba)).
 - This is the Venezuela template: remove the leader, then deal with what is left of the state.
 
@@ -2076,7 +2140,7 @@ flowchart LR
 
 - Official debt owed to the Paris Club (a group of creditor governments) was $4.795B at end-2025, with payments repeatedly postponed ([Directorio Cubano](https://www.directoriocubano.info/acontecer/deuda-cuba-club-de-paris-4795-millones/), [French Treasury](https://www.tresor.economie.gouv.fr/Articles/2025/01/23/the-group-of-creditors-of-cuba-and-the-government-of-the-republic-of-cuba-agree-to-amend-the-terms-of-the-previous-consolidation-agreements)).
 - That is down from $11B, after $8.5B was forgiven in 2015.
-- CRF, an investment fund holding ~€72M of 1980s loans, won in the English courts in 2023, 2024 and 2025. It was awarded £18.1M (~$24M) against Cuba's central bank ([elTOQUE](https://eltoque.com/en/cuba-loses-appeal-in-the-uk-supreme-court), [7KBW](https://7kbw.co.uk/crf-1-ltd-v-banco-nacional-de-cuba-anor-2024-ewca-civ-1409/)). ⚠️ A further appeal was reportedly dismissed in November 2026.
+- CRF, an investment fund holding ~€72M of 1980s loans, won in the English courts in 2023, 2024 and 2025. It was awarded £18.1M (~$24M) against Cuba's central bank ([elTOQUE](https://eltoque.com/en/cuba-loses-appeal-in-the-uk-supreme-court), [7KBW](https://7kbw.co.uk/crf-1-ltd-v-banco-nacional-de-cuba-anor-2024-ewca-civ-1409/)). (unverified) A further appeal was reportedly dismissed in November 2026.
 - Precedent: Iraq's 2004 Paris Club deal forgave 80%. Any new Cuban government would face the same haircut talks before it could join the International Monetary Fund.
 
 **So what:** Creditors are a cost of opening, not a signal that one is coming.
@@ -2089,7 +2153,7 @@ flowchart LR
 
 **Short answer:** A collapse is the scenario most likely to start one. A managed deal is the scenario most likely to prevent one.
 
-- Past waves: the 1980 Mariel boatlift brought ~125k people in 6 months, and the 1994 rafter crisis ~35k. In 2020–24, ~1.0–1.7M left over land and by air ⚠️.
+- Past waves: the 1980 Mariel boatlift brought ~125k people in 6 months, and the 1994 rafter crisis ~35k. In 2020–24, ~1.0–1.7M left over land and by air (unverified).
 - Today sea crossings are close to zero, with small groups of 6–14 people sent back ([US Coast Guard](https://www.news.uscg.mil/Press-Releases/Article/4595643/coast-guard-repatriates-14-aliens-to-cuba/), [WLRN](https://www.wlrn.org/immigration/2026-10-13/six-cuban-migrants-repatriated-by-us-coast-guard-following-rescue-in-florida-straits)).
 - Scenario math: 1–5% of 9M people leaving = 90k–450k people, or 1–4 Mariels.
 - The trigger mix is a strike, then a total blackout, then a state too weak to stop boats leaving.
@@ -2107,7 +2171,7 @@ flowchart LR
 - No large, easily traded stock is a pure Cuba bet. Cruise lines show no Cuba premium: CCL $30.51, RCL $309.44, NCLH $18.45 ([stockanalysis](https://stockanalysis.com/stocks/rcl/)).
 - Sherritt (C$0.20) is a high-risk, thinly traded bet on the US licensing the mine. Polymarket's "deal by June 2027" (~50%) is the clean "deal" bet.
 - **Sherritt up, "regime falls" flat:** the US is cutting a licensed deal with the people already in charge, and US money goes in first.
-- **Sherritt down, "regime falls" up:** markets expect a messy transition in which Castro-era joint ventures get cancelled. That is the liability scenario.
+- **Sherritt down, "regime falls" up:** markets expect a disorderly transition in which Castro-era joint ventures get cancelled. That is the liability scenario.
 - A new Cuba fund trading at a premium would be the 2014-style "euphoria" tell. Right now there is none.
 
 **So what:** Watching who gets licences tells you whether Washington is aiming for "compliant" or "owned".
@@ -2117,18 +2181,18 @@ flowchart LR
 
 ---
 
-## ❓ Questions still open
+## 16. Open Questions
 
-1. Is this really an **energy chokepoint** campaign, dressed up as a democracy campaign?
-2. Who is behind the **$281M of US-licensed oil** now going to Cuba's private sector? That is the best clue to the end state.
-3. What would GAESA's hotels and ports sell for? That is the price of the leaders' exit.
-4. What do insurers charge to sail through the Florida Straits? That would show whether the drone threat is real.
+1. To what extent is the campaign driven by control of Gulf energy routes rather than by democratization?
+2. Which firms supply and receive the $281 million of US-licensed oil sold to Cuba's private sector? The answer is the clearest indicator of the intended end state.
+3. What would GAESA's hotels, port and retail assets fetch in a sale? That figure sets the price of a leadership exit.
+4. What war-risk premium do insurers charge for Florida Straits transits? It would measure how seriously the market takes the reported drone threat.
 
 ---
 
-## ✅ What we verified and what we didn't
+## 17. Verification Status
 
-| ✅ Confirmed in the news | ⚠️ Not confirmed (anonymous sources) |
+| Confirmed in news reporting | Not confirmed (anonymous sourcing) |
 |---|---|
 | [Maduro captured Jan 3, 2026](https://news.usni.org/2026/01/03/maduro-wife-captured-by-american-forces-u-s-to-oversee-venezuela-ahead-of-new-government-trump-says) | Exile-to-Turkey offer to Cuban leaders |
 | [Supreme Court Helms-Burton rulings, May and June 2026](https://www.clearygottlieb.com/news-and-insights/publication-listing/libertad-act-eliminates-sovereign-immunity-of-cuban-agencies-and-instrumentalities) | 300+ Russian/Iranian drones in Cuba |
@@ -2137,7 +2201,7 @@ flowchart LR
 ---
 
 <details>
-<summary>📚 <b>The full deep-dives (click to expand)</b></summary>
+<summary><b>Appendix: full workstream reports</b></summary>
 
 | # | Topic | File |
 |---|---|---|

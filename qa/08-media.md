@@ -1,4 +1,4 @@
-### 📰 What the media is saying
+### What the media is saying
 
 | Outlet group | Main frame | Example headline |
 |---|---|---|
@@ -19,7 +19,7 @@
 - The WSJ newsroom leads with skeptics: ["Trump Is Weighing Military Strikes in Cuba as Top Advisers Urge Caution"](https://www.tovima.com/wsj/trump-is-weighing-military-strikes-in-cuba-as-top-advisers-urge-caution/).
 - Even right-leaning outlets hedge: ["While Washington plans, Havana yawns"](https://www.washingtonexaminer.com/restoring-america/4839517/while-washington-plans-havana-yawns-revolutionary-system-military-bears-the-cohesion/) (Examiner). Bloomberg's editorial board says ["compromise, not conquest"](https://news.bloomberglaw.com/international-trade/us-should-seek-a-compromise-with-cuba-not-conquest-editorial).
 - Unlike Iraq, there is no public sales pitch, no AUMF push, and no UN speech. Trump himself says there is ["no immediate situation"](https://tass.com/world/2239695).
-- ⚠️ The catch: Venezuela was also unpopular and lightly argued, and the raid happened anyway ([YouGov, Dec 2025](https://yougov.com/en-us/articles/53787-scant-american-support-for-military-action-against-venezuela-december-20-22-2025-economist-yougov-poll)).
+- (unverified) The catch: Venezuela was also unpopular and lightly argued, and the raid happened anyway ([YouGov, Dec 2025](https://yougov.com/en-us/articles/53787-scant-american-support-for-military-action-against-venezuela-december-20-22-2025-economist-yougov-poll)).
 
 **So what:** media skepticism is real but is a weak brake. This president doesn't need a public case.
 **Confidence:** 65%
@@ -33,7 +33,7 @@
 
 - **Scare-Havana leaks:** the exile-in-Turkey offer ([NYT via MercoPress](https://en.mercopress.com/2026/12/12/us-offers-cuba-s-leaders-exile-in-turkey-or-risk-of-invasion-nyt-reports)), Marines and a "raid rehearsal" at Guantánamo, and the May "300 drones" intel ([Axios via WLRN](https://www.wlrn.org/americas/2026-05-18/axios-reports-cuba-acquiring-hundreds-of-drones-weighing-attacks-on-u-s-cuba-says-it-has)).
 - The WSJ says outright that the drills are meant to keep the threat "alive" to force concessions ([wire roundup](https://www.yahoo.com/news/politics/articles/us-military-buildup-raises-prospect-220200431.html)).
-- **Caution leaks:** six sources told the Atlantic that plans sit with a small Rubio-led group and nobody has planned the aftermath ([summary](https://www.jfeed.com/latest-news/u-s-plans-operation-to-change-cuba-s-leadership-awaiting-trump-approval-62130)) ⚠️ original not read.
+- **Caution leaks:** six sources told the Atlantic that plans sit with a small Rubio-led group and nobody has planned the aftermath ([summary](https://www.jfeed.com/latest-news/u-s-plans-operation-to-change-cuba-s-leadership-awaiting-trump-approval-62130)) (unverified) original not read.
 - **Action-leaning nodes**, as the Intercept names them: Stephen Miller, Joint Chiefs Chairman Caine, and Hegseth's chief of staff, in Mar-a-Lago and Pentagon meetings ([Intercept](https://theintercept.com/2026/12/22/mar-a-lago-cuba-trump-regime-change/)).
 - Rubio shows up as both "architect" and brake ("clearly defined objective and exit strategy"), which suggests his camp is protecting his record ([WSJ](https://www.tovima.com/wsj/trump-is-weighing-military-strikes-in-cuba-as-top-advisers-urge-caution/)).
 
@@ -51,7 +51,7 @@
 - Feb, YouGov: "attack Cuba" **13/61**. The oil blockade is also unpopular, **28% approve / 46% disapprove** ([YouGov](https://yougov.com/en-us/articles/54332-more-americans-disapprove-than-approve-of-the-us-blocking-oil-shipments-to-cuba-and-the-us-embargo)).
 - Aug, Economist/YouGov: "take control of Cuba" by force **17/58**. Republicans **33/30**, Democrats **6/79** ([YouGov](https://yougov.com/en-us/articles/55392-republicans-divided-whether-use-military-to-take-over-cuba-and-panama-canal-august-14-17-2026-economist-yougov-poll)).
 - Oct, TIPP: force to change the government **35/46**. Republicans **57/28** ([TIPP](https://tippinsights.com/wary-of-cuba-wary-of-war/)).
-- Dec 18–21, Economist/YouGov: **53% oppose** ⚠️ seen only via [Granma](https://www.granma.cu/mundo/2026-12-26/cuba-no-representa-una-amenaza-para-ee-uu-afirma-congresista-26-12-2026-09-12-14). Verify.
+- Dec 18–21, Economist/YouGov: **53% oppose** (unverified) seen only via [Granma](https://www.granma.cu/mundo/2026-12-26/cuba-no-representa-una-amenaza-para-ee-uu-afirma-congresista-26-12-2026-09-12-14). Verify.
 
 **So what:** the wording swings support by about 20 points, but no wording has ever produced a pro-war majority.
 **Confidence:** 80%
@@ -63,7 +63,7 @@
 
 **Short answer:** They are the one big group that wants force, roughly three in four. They also want food and medicine to flow, and they dislike Trump's deportations.
 
-- FIU Cuba Poll (Sept): **~73%** back military action to oust the regime and **77%** back maximum pressure ([WLRN](https://www.wlrn.org/government-politics/2026-10-29/cuban-elections-immigration-vote-south-florida-miami); [Rio Times](https://www.riotimesonline.com/miami-cuban-poll-backs-force-and-medicine/)) ⚠️ party splits are secondary.
+- FIU Cuba Poll (Sept): **~73%** back military action to oust the regime and **77%** back maximum pressure ([WLRN](https://www.wlrn.org/government-politics/2026-10-29/cuban-elections-immigration-vote-south-florida-miami); [Rio Times](https://www.riotimesonline.com/miami-cuban-poll-backs-force-and-medicine/)) (unverified) party splits are secondary.
 - The same poll: about 75% want *unrestricted* food and medicine sales to Cuba, and over 75% disapprove of Trump's immigration policy.
 - Miami Herald poll (Apr, n=800): **79%** back some military intervention, and 78% reject a deal that keeps the regime in place for reforms ([CBS Miami](https://www.cbsnews.com/miami/news/miami-herald-cuba-south-florida-poll-military-intervention/)).
 - Critics call the Herald poll "manufacturing consent" ([Belly of the Beast](https://www.bellyofthebeastcuba.com/miami-herald-funds-dogdy-war-wongering-poll), a partisan source).
@@ -113,7 +113,7 @@
 - Xinhua: ["Cuban president rejects U.S. threat of aggression, reiterates willingness for dialogue"](https://english.news.cn/20261220/ef43722be62544648082ada4479c4d7f/c.html).
 - Beijing's line: "take all necessary measures", "collective punishment", "sunlight cannot be blocked!" ([Al Jazeera](https://www.aljazeera.com/news/2026/12/22/china-warns-the-us-over-threats-to-cuba-what-can-it-do)).
 - The gap: Russia sent one or two tankers all year, and China approved about $80M for the grid ([Al Jazeera](https://www.aljazeera.com/news/2026/12/22/china-warns-the-us-over-threats-to-cuba-what-can-it-do)).
-- ⚠️ RT and Global Times December originals were not reached this session.
+- (unverified) RT and Global Times December originals were not reached this session.
 
 **So what:** loud words and thin help. Their media is a solidarity signal, not a deterrent.
 **Confidence:** 70%
@@ -128,7 +128,7 @@
 - **No day-after plan:** only one NYT quote and one WSJ line (Rubio fears "running basic services") touch it ([NYT](https://www.inquirer.com/news/nation-world/us-military-plan-strike-cuba-raid-castro-drones-troops-guantanamo-20261222.html); [WSJ](https://www.tovima.com/wsj/trump-is-weighing-military-strikes-in-cuba-as-top-advisers-urge-caution/)).
 - **No excess-death estimate** for a year of blackouts and canceled surgeries ([Al Jazeera](https://www.aljazeera.com/news/2026/7/7/cuba-sees-nationwide-power-blackout-for-third-time-in-six-months)).
 - **The drone claim was never checked:** no outlet has verified it independently since May ([Axios via WLRN](https://www.wlrn.org/americas/2026-05-18/axios-reports-cuba-acquiring-hundreds-of-drones-weighing-attacks-on-u-s-cuba-says-it-has)).
-- **The business ask:** reports that the US wants Cuba's ports, state land and industries ([Rio Times](https://www.riotimesonline.com/us-pressed-cuba-give-up-state-assets-talks/)) ⚠️ barely reach US mainstream coverage.
+- **The business ask:** reports that the US wants Cuba's ports, state land and industries ([Rio Times](https://www.riotimesonline.com/us-pressed-cuba-give-up-state-assets-talks/)) (unverified) barely reach US mainstream coverage.
 - **A boatlift:** Miami is preparing for "mass migration" ([CBS Miami](https://www.cbsnews.com/miami/tag/cuba/)), while a judge has just ruled Guantánamo migrant detention illegal ([CiberCuba](https://en.cibercuba.com/noticias/2026-12-18-u1-e43231-s27061-nid348602-jueza-federal-declara-ilegal-plan-trump-recluir)).
 
 **So what:** the coverage tracks *whether* the US strikes. Almost none of it asks *what happens next*.
@@ -141,7 +141,7 @@
 
 **Short answer:** Yes. Democrats won both chambers, not just the House, so "act before the new Congress" has become a deadline that several outlets now write about.
 
-- Democrats captured the House and about 54 Senate seats on election night ([OPB/NPR](https://www.opb.org/article/2026/11/04/2026-midterms-democrats-win-the-senate/)) ⚠️ final Senate count not confirmed.
+- Democrats captured the House and about 54 Senate seats on election night ([OPB/NPR](https://www.opb.org/article/2026/11/04/2026-midterms-democrats-win-the-senate/)) (unverified) final Senate count not confirmed.
 - The Atlantic's sources said approval could come "this month", before the new Congress sits ([summary](https://www.jfeed.com/latest-news/u-s-plans-operation-to-change-cuba-s-leadership-awaiting-trump-approval-62130)).
 - Republicans blocked a Cuba war powers resolution 51–47 in April ([CBS](https://www.cbsnews.com/news/senate-cuba-war-powers-vote-kaine-4-28/)). A Democratic Senate can force that vote and win it.
 - GOP Sen. Moran says Cuba poses "no imminent threat" and that Congress should authorize any strike ([WSJ](https://www.tovima.com/wsj/trump-is-weighing-military-strikes-in-cuba-as-top-advisers-urge-caution/)).

@@ -1,4 +1,4 @@
-### 💰 What Cuba is worth
+### What Cuba is worth
 
 <details>
 <summary><b>Q: How big is Cuba's economy in dollars right now?</b></summary>
@@ -38,8 +38,8 @@
 **Short answer:** Probably $130–200 billion a year, 6–10 times what it is now.
 
 - In 1957, Cuba's income per person was about **76% of Costa Rica's** on the Maddison historical data ([Nintil summary](https://nintil.com/1-the-paradox-of-cuban-gdp/)).
-- Holding that ratio today: 0.76 × Costa Rica's ~$18.5k ≈ $14k per person. × 9.4–11M people = **$132–155B**. ⚠️ Costa Rica's figure is from memory (IMF).
-- Cuba was roughly 1.5–2 times as rich as the Dominican Republic in the 1950s ⚠️ (from memory). Holding that against the DR's ~$11k gives $16–22k per person, or **$155–207B**.
+- Holding that ratio today: 0.76 × Costa Rica's ~$18.5k ≈ $14k per person. × 9.4–11M people = **$132–155B**. (unverified) Costa Rica's figure is from memory (IMF).
+- Cuba was roughly 1.5–2 times as rich as the Dominican Republic in the 1950s (unverified) (from memory). Holding that against the DR's ~$11k gives $16–22k per person, or **$155–207B**.
 - Puerto Rico (~$40k per person) doesn't make a fair comparison, because US federal transfers inflate its income.
 - Implied lost output: about **$110–180B every year**. This is a ceiling, not a forecast, because 60 years of missing investment can't be rebuilt in ten.
 
@@ -57,7 +57,7 @@
 - **Bear** (the party stays in charge, partial opening): 18 × 1.0 × (1.04 × 1.02)^10 ≈ **$32B**.
 - **Base** (embargo lifted around 2028, International Monetary Fund loans, debts restructured, Cuban-American money flows in): 18 × 1.3 × (1.07 × 1.02)^10 ≈ **$56B**.
 - **Bull** (clean break like the Baltic states after 1991): 18 × 1.5 × (1.09 × 1.03)^10 ≈ **$86B**.
-- Reality check ⚠️ (World Bank figures from memory): dollar income per person grew about 2.4× in Vietnam over 1994–2004, about 2.6× in Poland over 1990–2000 and about 5–6× in Estonia over 1993–2003. The base case's 3.1× sits in the middle.
+- Reality check (unverified) (World Bank figures from memory): dollar income per person grew about 2.4× in Vietnam over 1994–2004, about 2.6× in Poland over 1990–2000 and about 5–6× in Estonia over 1993–2003. The base case's 3.1× sits in the middle.
 
 **So what:** Even the bull case makes Cuba a Wyoming-sized market. Its value to the US is strategic and political more than commercial.
 **Confidence:** 60% (assuming real normalization actually happens)
@@ -85,10 +85,10 @@
 
 **Short answer:** Mostly no. It's a useful niche source, not a game-changer: about 1% of world supply now, and maybe 3–4% with billions of dollars of new investment.
 
-- Cuba holds about **500,000 tonnes** of cobalt reserves, about **4.2% of the world's**, ranked 5th ([USGS via Periódico Cubano](https://www.periodicocubano.com/cuba-posee-la-quinta-mayor-reserva-mundial-de-cobalto-segun-informe-de-eeuu/?amp=1)). ⚠️ I have not checked this against the USGS table itself.
+- Cuba holds about **500,000 tonnes** of cobalt reserves, about **4.2% of the world's**, ranked 5th ([USGS via Periódico Cubano](https://www.periodicocubano.com/cuba-posee-la-quinta-mayor-reserva-mundial-de-cobalto-segun-informe-de-eeuu/?amp=1)). (unverified) I have not checked this against the USGS table itself.
 - In 2025 the mine at Moa (a 50/50 joint venture of Canada's Sherritt and Cuba's state nickel company) produced **2,729 t of cobalt and 25,240 t of nickel**, down from 3,206 t and 30,331 t ([Energynews](https://energynews.pro/cuba-sherritt-fait-etat-de-defis-operationnels-sur-sa-mine-de-nickel)). In 2026 it stopped entirely for lack of fuel ([Al Jazeera](https://www.aljazeera.com/news-analysis/2026/12/18/cubas-gdp-collapses-us-imposes-new-sanctions-what-we-know)).
-- Revenue today ≈ 35kt nickel × $15.5k + 3kt cobalt × $45k ≈ **$0.7B**. Scaled up to 100kt + 10kt ≈ **$2B a year**. ⚠️ The nickel price is my assumption.
-- Odd angle: Congo halted cobalt exports again on 30 November 2026, and the price jumped to about **$49,600 per tonne** ([Kalkine](https://kalkine.co.uk/news/general-news/how-congos-second-cobalt-export-halt-lifted-prices-48-to-49585)). Moa's cobalt is refined in Canada, not China. ⚠️ Cuba doesn't appear to be on the US clean-energy law's (IRA's) list of "countries of concern," but I have not confirmed this.
+- Revenue today ≈ 35kt nickel × $15.5k + 3kt cobalt × $45k ≈ **$0.7B**. Scaled up to 100kt + 10kt ≈ **$2B a year**. (unverified) The nickel price is my assumption.
+- Odd angle: Congo halted cobalt exports again on 30 November 2026, and the price jumped to about **$49,600 per tonne** ([Kalkine](https://kalkine.co.uk/news/general-news/how-congos-second-cobalt-export-halt-lifted-prices-48-to-49585)). Moa's cobalt is refined in Canada, not China. (unverified) Cuba doesn't appear to be on the US clean-energy law's (IRA's) list of "countries of concern," but I have not confirmed this.
 - Cuban cobalt is a by-product of nickel, so its economics depend on nickel prices, which Indonesian oversupply has pushed down.
 
 **So what:** Cobalt makes a nice talking point for a deal and doesn't really explain US motives.
@@ -103,8 +103,8 @@
 
 - The US Geological Survey's 2025 estimate: a mean of **4.1 billion barrels of oil and 13.3 trillion cubic feet of gas** undiscovered in the North Cuba area, down from 4.6 billion barrels (range 1–9) in 2010 ([USGS 2025](https://pubs.usgs.gov/publication/fs20253029); [USGS 2010](https://pubs.usgs.gov/of/2010/1029/)).
 - In 2012, the Scarabeo 9 rig drilled three deepwater wells, for Spain's Repsol in May, Malaysia's Petronas in August and Venezuela's PDVSA in the autumn. All three were dry or uncommercial. One found oil in rock too dense to flow ([OGJ](https://www.ogj.com/articles/2012/05/repsol-declares-cuba-deepwater-wildcat-dry.html); [Capital FM/AP](https://www.capitalfm.co.ke/business/2012/08/cuba-offshore-oil-exploration-suffers-another-setback/)).
-- Repsol noted that about 4 in 5 offshore exploratory wells fail anyway. The embargo made it worse: rigs with more than 10% US parts couldn't be used, so there was only one rig. ⚠️ The 10% rule is from memory.
-- On land, Australia's Melbana (30%) and Angola's Sonangol (70%) had produced **more than 36,000 barrels** from the Alameda-2 well by September 2025 ([Melbana/OGJ](https://www.ogj.com/drilling-production/production-operations/article/55263393/melbana-energy-to-increase-production-onshore-cuba)). At Cuba's consumption ⚠️ (about 100k+ barrels a day), that covers a few hours of the country's demand.
+- Repsol noted that about 4 in 5 offshore exploratory wells fail anyway. The embargo made it worse: rigs with more than 10% US parts couldn't be used, so there was only one rig. (unverified) The 10% rule is from memory.
+- On land, Australia's Melbana (30%) and Angola's Sonangol (70%) had produced **more than 36,000 barrels** from the Alameda-2 well by September 2025 ([Melbana/OGJ](https://www.ogj.com/drilling-production/production-operations/article/55263393/melbana-energy-to-increase-production-onshore-cuba)). At Cuba's consumption (unverified) (about 100k+ barrels a day), that covers a few hours of the country's demand.
 - Expected value: 4.1B barrels × 25% chance it's commercial × 40% recoverable × $4–8 per barrel in the ground ≈ **$1.6–3.3B**, once. For scale, Guyana has about 11B barrels already *discovered*.
 
 **So what:** Oil is a lottery ticket. The real energy gain from normalization is cheap imported fuel, not exports.
@@ -133,11 +133,11 @@
 
 **Short answer:** Ordinary homes went for roughly $25–40k in 2022. Mansions in Miramar and Vedado are now advertised at $600k to $1.2M, and prices are rising on bets that the regime falls.
 
-- A 2022 analysis of listings on Revolico (Cuba's Craigslist) put the average Havana house at **$40,560** ([elTOQUE](https://eltoque.com/en/houseapartment-prices-in-cuba-where-is-it-cheaper-to-buy)). ⚠️ That figure is old.
+- A 2022 analysis of listings on Revolico (Cuba's Craigslist) put the average Havana house at **$40,560** ([elTOQUE](https://eltoque.com/en/houseapartment-prices-in-cuba-where-is-it-cheaper-to-buy)). (unverified) That figure is old.
 - Revolico in 2026 has many listings at **$600–900k** in Siboney, Miramar and Vedado, and pre-1959 mansions at about **$1–1.2M**. These are asking prices, not sales ([CiberCuba](https://en.cibercuba.com/noticias/2026-04-24-u1-e199894-s27061-nid327048-suben-precios-casas-habana-mercado-mueve-posible)).
 - Agents say prices in Miramar and Vedado rose in April 2026 "in light of a possible political change," but are still **40–50% below** their peak during the 2015–16 thaw (same source).
 - Top-end rents are **$1,800–3,000 a month** in a country where state wages are a few dollars a month at the street rate ([CiberCuba](https://en.cibercuba.com/noticias/2026-06-14-u1-e135253-s27061-nid332268-nubes-apartamentos-casas-ofertan-habana-1800-dolares)).
-- Island-wide guess: about 4M homes ⚠️ × $10–15k ≈ $40–60B today. If prices rose 3–4×, the way Prague's and Tallinn's did in the 1990s, that becomes **$160–240B**. That single revaluation is bigger than ten years of foreign investment.
+- Island-wide guess: about 4M homes (unverified) × $10–15k ≈ $40–60B today. If prices rose 3–4×, the way Prague's and Tallinn's did in the 1990s, that becomes **$160–240B**. That single revaluation is bigger than ten years of foreign investment.
 
 **So what:** The biggest pot of money in an opening is Cubans' own houses, and the diaspora is the buyer best placed to get there first.
 **Confidence:** 50%
@@ -152,7 +152,7 @@
 - Mariel's container terminal, built with Brazilian money, has capacity for **800,000 TEU a year** (a TEU is one standard 20-foot container). It handled **322,000** in 2019 and about 300,000 in 2023 ([OnCuba](https://oncubanews.com/en/cuba/economy/cuban-economy/the-most-modern-container-terminal-in-latin-america-is-in-cuba/)).
 - Kingston handled **2.66M TEU** in 2025 ([Lloyd's List](https://www.lloydslist.com/LL1158175/83-Kingston-Jamaica)). More than 84% of the traffic at both Kingston and Freeport is transshipment, meaning containers moved between ships ([PortEconomics](https://www.porteconomics.eu/2023-ranking-top-caribbean-ports-container-terminals-gateway-and-transhipment-insights/)).
 - The surrounding special economic zone had **64 approved projects and $3.2B** of committed investment by 2023 ([Horizonte Cubano](https://horizontecubano.law.columbia.edu/news/mariel-special-development-zone-its-eleventh-anniversary-results-and-lessons)). Committed money is not money actually spent.
-- Even at 1.5M TEU, the port earns only 1.5M × ~$125 ≈ **$0.2B a year**. ⚠️ The per-container fee is my estimate.
+- Even at 1.5M TEU, the port earns only 1.5M × ~$125 ≈ **$0.2B a year**. (unverified) The per-container fee is my estimate.
 - Its real value would be as Cuba's own gateway and as a site for factories serving the US market, 90 miles from Florida.
 
 **So what:** Mariel is a modest commercial asset. As a deepwater port next to the Florida Straits, its strategic value (workstream 01) probably outweighs its commercial value.
@@ -166,8 +166,8 @@
 **Short answer:** In order: Cuban-American families buying houses and businesses, cruise lines and Miami airlines, buyers of defaulted Cuban debt, and Spanish hotel chains that are already there. US-linked capital might capture about $30–60B in total over a decade.
 
 - **Diaspora:** 2.9M people of Cuban origin in the US, 61% of them in Florida ([Pew](https://www.pewresearch.org/short-reads/2026/05/07/10-facts-about-cubans-in-the-u-s/)). They have relatives on the island and already move money through informal channels, which now carry more than 95% of remittances ([CubaNet](https://www.cubanet.org/gaesa-has-lost-control-over-95-of-remittances-according-to-cuba-siglo-xxi/)).
-- **Cruise lines:** Cuba was about 1% of Carnival's capacity when the US banned cruises there on 5 June 2019, and nearly 800,000 bookings were affected ([Fortune](https://fortune.com/2019/06/06/cuba-cruise-ban)). With 2–3M passengers a year, that is roughly $0.4–0.8B a year in new revenue across Carnival, Royal Caribbean and Norwegian. ⚠️ My estimate.
-- **Debt buyers:** old defaulted Cuban bank loans trade for cents on the dollar. Restructuring them, as happened in Eastern Europe, could multiply their value 2–3×. ⚠️ Prices and the roughly $7–10B face value are unverified.
+- **Cruise lines:** Cuba was about 1% of Carnival's capacity when the US banned cruises there on 5 June 2019, and nearly 800,000 bookings were affected ([Fortune](https://fortune.com/2019/06/06/cuba-cruise-ban)). With 2–3M passengers a year, that is roughly $0.4–0.8B a year in new revenue across Carnival, Royal Caribbean and Norwegian. (unverified) My estimate.
+- **Debt buyers:** old defaulted Cuban bank loans trade for cents on the dollar. Restructuring them, as happened in Eastern Europe, could multiply their value 2–3×. (unverified) Prices and the roughly $7–10B face value are unverified.
 - **Hotels:** Spain's Meliá and Iberostar already run Cuban hotels. US chains would come later and face lawsuits over confiscated property.
 - **Rough option value:** $30–60B payoff × 25–35% chance of an opening within 5 years ≈ **$10–20B** today. That is about 0.1% of US GDP.
 
@@ -183,7 +183,7 @@
 
 - The US Foreign Claims Settlement Commission certified **nearly 6,000 claims worth $1.9B** in principal. With 6% simple interest, the total now exceeds **$9B** ([The Real Deal](https://therealdeal.com/international/2026/03/19/decades-old-cuba-property-claims-loom)). Estimates run from $7B to $10B ([Bloomberg Law](https://news.bloomberglaw.com/international-trade/us-not-updating-asset-claims-against-cuba-even-as-trade-beckons); [CBS Miami](https://www.cbsnews.com/miami/news/trumps-cuba-threats-revive-exile-hopes-fears-over-property-claims/)).
 - The 1996 Helms-Burton law makes settling these claims a condition for Congress lifting the embargo.
-- In 2026 the Supreme Court decided *Havana Docks*, which lets claimants sue private companies that profit from confiscated property, and *Exxon*, which lets them sue Cuban state companies, though ⚠️ collecting on a judgment may still be limited ([Cleary Gottlieb](https://www.clearygottlieb.com/news-and-insights/publication-listing/libertad-act-eliminates-sovereign-immunity-of-cuban-agencies-and-instrumentalities)).
+- In 2026 the Supreme Court decided *Havana Docks*, which lets claimants sue private companies that profit from confiscated property, and *Exxon*, which lets them sue Cuban state companies, though (unverified) collecting on a judgment may still be limited ([Cleary Gottlieb](https://www.clearygottlieb.com/news-and-insights/publication-listing/libertad-act-eliminates-sovereign-immunity-of-cuban-agencies-and-instrumentalities)).
 - Scale check: $9B is about **45% of Cuba's entire annual output** (9 ÷ 20). Full cash payment is impossible, so any deal would pay in land, equity or bonds.
 - Cuban-Americans who were Cuban citizens when their property was taken hold much larger claims that were never certified.
 

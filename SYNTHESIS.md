@@ -73,7 +73,7 @@ Full invasion: ~5%. With 5 days left, Polymarket's 18% for the 2026 window looks
 |---|---|---|---|
 | Insider deal: leaders exit, apparatus stays | 35% | Denial of rivals, US-licensed flows, claims leverage | Looking soft, a GAESA kleptocracy with a US stamp |
 | Muddle through under siege | 40% | Continued denial, cheap | Slow collapse, humanitarian optics, China filling gaps |
-| Disorderly collapse and migration surge | 15% | Regime gone | 1980/1994 rerun into Florida; owning the mess |
+| Disorderly collapse and migration surge | 15% | Regime gone | 1980/1994 rerun into Florida; responsibility for a failed state |
 | US kinetic action as the trigger (overlaps the rows above) | ~30% | Speeds things up | Hostages at Guantánamo within drone range |
 | Regime-led Vietnam-style reform | 5–10% | Stability, market access | Regime survives and gets legitimacy |
 

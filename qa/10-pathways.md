@@ -1,4 +1,4 @@
-### 🧩 How else they could get there, and what stands in the way
+### How else they could get there, and what stands in the way
 
 | Path | Cost | Odds (alone, by end-2028) | Main barrier |
 |---|---|---|---|
@@ -22,7 +22,7 @@
 - The oil gate has held since January: Venezuela was cut off, Mexico halted shipments on 27 Jan, and the Coast Guard turns back tankers ([NPR](https://www.npr.org/2026/01/28/nx-s1-5691086/mexico-oil-shipments-cuba), [Maritime Executive](https://maritime-executive.com/article/us-coast-guard-has-stopped-vessels-carrying-oil-to-cuba)).
 - The 1 May order lets the US sanction *foreign* banks and firms that deal with Cuba, the Iran toolkit ([Squire Patton Boggs](https://www.squirepattonboggs.com/insights/publications/the-1-may-2026-executive-order-on-cuba-a-new-era-for-us-sanctions-on-cuba/)).
 - The exit offer is on the table: Turkey for 3–6 leaders, per the NYT on 11 Dec. Cuba's embassy briefly acknowledged "proposals that involve third countries" ([CiberCuba](https://en.cibercuba.com/noticias/2026-12-15-u1-e207888-s27061-nid348233-regimen-cubano-admite-propuestas-exilio-sus)).
-- Bundled with GAESA licences and aid, I put it at ~45–55% for an insider deal by end-2028, against 15–30% for any single lever ⚠️ (judgment).
+- Bundled with GAESA licences and aid, I put it at ~45–55% for an insider deal by end-2028, against 15–30% for any single lever (unverified) (judgment).
 
 **So what:** Watch for the first foreign-bank designations under the 1 May order. They show whether the squeeze is tightening.
 **Confidence:** 60%
@@ -34,7 +34,7 @@
 
 **Short answer:** Not a quick one. They can pass a War Powers resolution, but Trump vetoes it and they are far short of the two-thirds needed to override.
 
-- From 3 Jan the Senate is about 56 D–44 R and the House about 260–175 D ⚠️ (running counts) ([Wikipedia](https://en.wikipedia.org/wiki/2026_United_States_Senate_elections), [Congress Countdown](https://www.congresscountdown.com/info/party-breakdown)).
+- From 3 Jan the Senate is about 56 D–44 R and the House about 260–175 D (unverified) (running counts) ([Wikipedia](https://en.wikipedia.org/wiki/2026_United_States_Senate_elections), [Congress Countdown](https://www.congresscountdown.com/info/party-breakdown)).
 - Overriding a veto takes 67 senators and 290 House members. Democrats would need ~11 Republicans. On Cuba in April only Collins and Paul crossed over, and Fetterman voted with the GOP ([PBS](https://www.pbs.org/newshour/politics/senate-republicans-reject-attempt-to-end-trumps-blockade-of-cuba), [Truthout](https://truthout.org/articles/fetterman-joins-gop-in-defeating-senate-democrats-attempt-to-block-war-on-cuba/)).
 - The 60-day clock doesn't matter for a raid. The Maduro snatch was over in hours.
 - The real lever is money: a no-funds rider, the Meeks/Jayapal model, in FY2028 spending, due 1 Oct 2027 ([House Foreign Affairs Democrats](https://democrats-foreignaffairs.house.gov/2026/3/meeks-jayapal-introduce-legislation-to-block-trump-from-attacking-cuba)).
@@ -47,11 +47,11 @@
 <details>
 <summary><b>Q: Why would Republicans care about the 2028 Senate map when deciding on Cuba?</b></summary>
 
-**Short answer:** Because they just lost 9 seats, and a Cuba mess in 2028 could hand Democrats 60. The safe play is to act in 2027 or not at all.
+**Short answer:** Because they just lost 9 seats, and a failed Cuba operation in 2028 could hand Democrats 60. The safe play is to act in 2027 or not at all.
 
 - Democrats flipped AK, IA, KS, ME, MS, NC, OH, SC and TX in 2026 ([Wikipedia](https://en.wikipedia.org/wiki/2026_United_States_Senate_elections)).
 - 2028 is called Democrats' friendliest map since 1966. Republicans defend about 19–20 of 35 seats ([Wikipedia 2028](https://en.wikipedia.org/wiki/2028_United_States_Senate_elections)).
-- To reach 60, Democrats need a net +4, for example 4 of NC, WI, IA, AK, KS and FL. I put the odds at 20–25% ⚠️ (judgment).
+- To reach 60, Democrats need a net +4, for example 4 of NC, WI, IA, AK, KS and FL. I put the odds at 20–25% (unverified) (judgment).
 - A 2029 Democratic trifecta with 60 could even repeal Helms-Burton, the law that locks in the embargo. That is a reason to have Cuba "settled" first.
 
 **So what:** Expect any kinetic move in Jan–Sep 2027 and quiet in 2028.
@@ -80,7 +80,7 @@
 **Short answer:** Partly. The offer is in effect licensed business for GAESA in exchange for US control of the flows, but talks reportedly broke down when the US demanded the big state assets.
 
 - Discussions reportedly covered ports, energy, tourism and an exit for Díaz-Canel, with the Castro family staying on the island ([Yahoo exclusive](https://www.yahoo.com/news/articles/exclusive-trump-eyes-surprise-economic-190506612.html)).
-- Earlier talks reportedly collapsed over demands to give up control of state assets ⚠️ (USA Today via [Fox 13](https://www.fox13news.com/news/what-could-happen-trump-orders-u-s-military-intervention-cuba)).
+- Earlier talks reportedly collapsed over demands to give up control of state assets (unverified) (USA Today via [Fox 13](https://www.fox13news.com/news/what-could-happen-trump-orders-u-s-military-intervention-cuba)).
 - The template already exists: the Venezuela oil sell-off and the sale of Sherritt's Cuban assets to Gillon Capital (see [workstream 06](../workstreams/06-red-team-markets.md)).
 - The catch: Helms-Burton lawsuit wins belong to private claimants, so a deal needs a claims fund.
 
@@ -111,7 +111,7 @@
 
 - Nationally, 57–23 oppose intervention (Emerson, May) and 58% oppose taking Cuba by force (YouGov, Aug) ([Emerson](https://emersoncollegepolling.com/may-2026-national-poll/), [YouGov](https://yougov.com/en-us/articles/55392-republicans-divided-whether-use-military-to-take-over-cuba-and-panama-canal-august-14-17-2026-economist-yougov-poll)).
 - Republicans are 71% in favor (Marist, Jan) ([Marist](https://maristpoll.marist.edu/polls/u-s-foreign-policy-january-2026/)).
-- In Miami-Dade, 73% of Cuban Americans back military action (87% R, 38% D) ⚠️ (FIU poll via [Rio Times](https://www.riotimesonline.com/miami-cuban-poll-backs-force-and-medicine/)), and they reject an economic deal ([Military.com](https://365.military.com/daily-news/2026/04/16/cuban-americans-support-us-military-attack-cuba-reject-economic-deal-poll-shows.html)).
+- In Miami-Dade, 73% of Cuban Americans back military action (87% R, 38% D) (unverified) (FIU poll via [Rio Times](https://www.riotimesonline.com/miami-cuban-poll-backs-force-and-medicine/)), and they reject an economic deal ([Military.com](https://365.military.com/daily-news/2026/04/16/cuban-americans-support-us-military-attack-cuba-reject-economic-deal-poll-shows.html)).
 - Latino voters overall swung about 20 points to Democrats in 2026 on cost of living and immigration, not Cuba ([AS/COA](https://www.as-coa.org/articles/how-latinos-voted-2026-us-midterm-elections)).
 
 **So what:** Cuba policy is a Florida instrument, not a national Latino one.
@@ -154,7 +154,7 @@
 
 **Short answer:** Run out the clock to 2029, or make a controlled sacrifice (ease out Díaz-Canel, keep GAESA) before Washington imposes worse terms.
 
-- A Democratic White House in 2029 would ease pressure, so surviving two more years is the regime's dominant play. I put its odds at about 50% ⚠️ (judgment).
+- A Democratic White House in 2029 would ease pressure, so surviving two more years is the regime's dominant play. I put its odds at about 50% (unverified) (judgment).
 - Its institutions are already decapitation-proofing. The defense ministry said on 20 Dec that the system outlasts its leaders ([Voz](https://voz.us/en/world/261212/1001316/the-u-s-reportedly-has-a-military-plan-ready-to-remove-the-castro-leadership-from-power-al.html)).
 - Prisoner releases via the Vatican (51 in March, 2,000+ in April) buy goodwill cheaply ([Aleteia](https://aleteia.org/2026/03/14/vatican-mediation-leads-to-cuba-prisoner-release/)).
 - The last card is a boatlift timed for 2028. It is weaker now (Coast Guard plus Mexico) but aimed at Florida's Senate seat.

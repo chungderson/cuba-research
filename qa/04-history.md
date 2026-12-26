@@ -1,4 +1,4 @@
-### 🕰️ History & when the US intervenes
+### History & when the US intervenes
 
 <details>
 <summary><b>Q: Did the US ever just try to buy Cuba, and for how much?</b></summary>
@@ -23,7 +23,7 @@
 - **The Teller Amendment (April 1898)** promised the US would not take "sovereignty, jurisdiction, or control" of Cuba. It passed before a single shot was fired.
 - **Cuba's army:** Cuban rebels had fought Spain in 1868–78 and again from 1895. The 1899 war against Filipino rebels showed what annexing a hostile population would cost.
 - **Race politics:** many senators did not want to make a large Afro-Cuban population into US citizens. For Puerto Rico, the Supreme Court's Insular Cases (1901) invented a status: owned by the US, but not fully covered by the Constitution.
-- ⚠️ **The sugar theory:** Senator Henry Teller came from Colorado, a beet-sugar state. A common claim is that sugar growers there did not want Cuban sugar coming in tax-free. It is plausible but contested.
+- (unverified) **The sugar theory:** Senator Henry Teller came from Colorado, a beet-sugar state. A common claim is that sugar growers there did not want Cuban sugar coming in tax-free. It is plausible but contested.
 - **The workaround:** three years later, the **Platt Amendment (1901)** gave the US the right to intervene in Cuba, a veto over its treaties and debts, and the base at Guantánamo.
 
 **So what:** this is the template the US has used ever since, control without ownership. Today's sanctions pressure is the same model without the Marines.
@@ -38,8 +38,8 @@
 
 - US companies dominated Cuban **utilities, sugar, banking and railways**. Estimates range from **$750M** ([Time](https://time.com/archive/6612062/cuba-prosperity-rebellion)) to about **$1B** ([UF/IFAS](https://edis.ifas.ufl.edu/publication/FE479)).
 - Farming's share of that US money fell from **67% (1929)** to **about 26% (1958)**. The money had moved into utilities, which tied Washington closely to Batista's dictatorship in Cuban eyes.
-- ⚠️ The often-quoted "US firms owned ~40% of Cuba's raw sugar output" is a common figure that I could not verify.
-- When Cuba nationalized property (1959–60), the US Foreign Claims Settlement Commission certified **5,913 claims worth about $1.9B** ([DOJ, FCSC](https://www.justice.gov/fcsc/claims-against-cuba)). ⚠️ With interest, that is often estimated at $8–9B.
+- (unverified) The often-quoted "US firms owned ~40% of Cuba's raw sugar output" is a common figure that I could not verify.
+- When Cuba nationalized property (1959–60), the US Foreign Claims Settlement Commission certified **5,913 claims worth about $1.9B** ([DOJ, FCSC](https://www.justice.gov/fcsc/claims-against-cuba)). (unverified) With interest, that is often estimated at $8–9B.
 
 **So what:** the claims are a bargaining chip. Any deal with a post-Castro government will likely swap them for assets such as ports, nickel mines and hotels.
 **Confidence:** 70%
@@ -98,23 +98,23 @@
 
 | Case | Year | US used force? | Target weak? | Patron would fight? | Migration? | Legal hook? |
 |---|---|---|---|---|---|---|
-| Cuba | 1898 | ✅ war | yes | no | no | yes (*Maine*) |
-| Haiti | 1915 | ✅ 19-yr occupation | yes | no | no | debts |
-| Guatemala | 1954 | ✅ CIA coup | partly | no | no | company property |
-| Cuba (Bay of Pigs) | 1961 | ✅ failed | **no** | partly | partly | property |
-| Cuba (missiles) | 1962 | ❌ | no | **yes** | no | yes |
-| Dominican Rep. | 1965 | ✅ 22,000 troops | yes | no | no | US citizens |
-| Cuba (Mariel) | 1980 | ❌ | no | yes | **yes** | no |
-| Grenada | 1983 | ✅ | yes | no | no | US students |
-| Panama | 1989 | ✅ | yes | no | no | Noriega indicted |
-| Haiti | 1994 | ✅ | yes | no | **yes** | no |
-| Cuba (rafters) | 1994 | ❌ | partly | no | **yes** | no |
-| Haiti | 2021 | ❌ | yes | no | yes | no |
-| Venezuela | 2026 | ✅ raid | yes | no | yes | Maduro indicted |
+| Cuba | 1898 | war | yes | no | no | yes (*Maine*) |
+| Haiti | 1915 | 19-yr occupation | yes | no | no | debts |
+| Guatemala | 1954 | CIA coup | partly | no | no | company property |
+| Cuba (Bay of Pigs) | 1961 | failed | **no** | partly | partly | property |
+| Cuba (missiles) | 1962 | | no | **yes** | no | yes |
+| Dominican Rep. | 1965 | 22,000 troops | yes | no | no | US citizens |
+| Cuba (Mariel) | 1980 | | no | yes | **yes** | no |
+| Grenada | 1983 | | yes | no | no | US students |
+| Panama | 1989 | | yes | no | no | Noriega indicted |
+| Haiti | 1994 | | yes | no | **yes** | no |
+| Cuba (rafters) | 1994 | | partly | no | **yes** | no |
+| Haiti | 2021 | | yes | no | yes | no |
+| Venezuela | 2026 | raid | yes | no | yes | Maduro indicted |
 | **Cuba** | **2026** | **?** | **mostly** | **no** | **suppressed** | **Raúl indicted** |
 
 - A rival's presence (Spain, Germany, USSR, Russia) does **not** predict force on its own. A rival that would fight deters the US (1962). A rival that won't fight invites action (Grenada, Venezuela).
-- ⚠️ The coding is my own judgment on a small sample. Treat the 74% as roughly plus or minus 20 points.
+- (unverified) The coding is my own judgment on a small sample. Treat the 74% as roughly plus or minus 20 points.
 - Full 25-case set: [workstream 04](../workstreams/04-history-base-rates.md).
 
 **So what:** Cuba in 2026 fits the profile that preceded most interventions. Three of the five times the US held back anyway were Cuba itself.
@@ -178,7 +178,7 @@
 - **Maduro:** indicted in **Mar 2020**, captured on **3 Jan 2026**, about **70 months** later.
 - **Raúl Castro:** indicted on **20 May 2026** on seven counts, including murder, over the 1996 shootdown of two Brothers to the Rescue planes, which killed four men ([US Justice Department](https://www.justice.gov/opa/pr/united-states-unseals-superseding-indictment-charging-raul-castro-and-five-castro-regime-co)).
 - **December 2026:** the US reportedly demanded exile to Turkey. Hundreds of Marines and special forces went to Guantánamo for a month-long raid rehearsal. Officials call a raid on Raúl "less likely, for now" ([Inquirer/NYT](https://www.inquirer.com/news/nation-world/us-military-plan-strike-cuba-raid-castro-drones-troops-guantanamo-20261222.html)).
-- ⚠️ Raúl is **95**. Old age may resolve the indictment before any US raid does.
+- (unverified) Raúl is **95**. Old age may resolve the indictment before any US raid does.
 
 **So what:** treating the operation as law enforcement is how this White House avoids asking Congress first. The indictment is the legal groundwork, and the clock is already running.
 **Confidence:** 60%
@@ -192,7 +192,7 @@
 
 - **The collapse:** the government forecasts GDP down **12% in 2026**. The national grid has failed repeatedly, **73% of hotels** are closed, and infant mortality has risen from 4 to **9.9 per 1,000** ([Al Jazeera](https://www.aljazeera.com/news-analysis/2026/12/18/cubas-gdp-collapses-us-imposes-new-sanctions-what-we-know); [Wikipedia](https://en.wikipedia.org/wiki/2026_Cuban_crisis)).
 - **Closed routes:** Nicaragua ended visa-free entry for Cubans in **Feb 2026**. That had been the main land route of the 2021–23 exodus. US parole programs have ended, and Coast Guard patrols return the boats they catch.
-- ⚠️ Maritime departures look close to zero. That is reporting by outlets such as [CiberCuba](https://en.cibercuba.com/tags/balseros), not an official count.
+- (unverified) Maritime departures look close to zero. That is reporting by outlets such as [CiberCuba](https://en.cibercuba.com/tags/balseros), not an official count.
 - **Historical contrast:** Mariel (1980) and 1994 both ended in deals *because* Havana could flood Florida.
 
 **So what:** if Havana tries a "Mariel 2.0" now, Washington may treat it as an act of hostility rather than something to negotiate. That would put Cuba on the path Haiti took in 1994.

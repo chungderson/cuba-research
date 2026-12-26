@@ -1,15 +1,15 @@
-### 🏭 How Cuba's economy actually works
+### How Cuba's economy actually works
 
 | Hard-currency source (USD B/yr) | 2019 | 2024 | 2026 est. |
 |---|---|---|---|
-| Medical and professional services | 6.3 ⚠️ | 5.3 | ~2.0 ⚠️ |
+| Medical and professional services | 6.3 (unverified) | 5.3 | ~2.0 (unverified) |
 | Remittances | 3.7 | 1.1 | 0.75 |
-| Tourism (gross) | ~2.6 ⚠️ | ~1.1 ⚠️ | ~0.35 |
-| Venezuelan oil (in kind) | ~1.4 ⚠️ | ~0.8 | ~0.05 |
-| Tobacco (Habanos sales) | 0.53 ⚠️ | 0.83 | ~0.5 ⚠️ |
-| Nickel and cobalt | ~0.7 ⚠️ | ~0.6 | ~0.1 |
-| Rum, sugar and other goods | ~0.8 ⚠️ | ~0.6 ⚠️ | ~0.3 ⚠️ |
-| FDI/Mariel and Russia/China aid | ~0.4 ⚠️ | ~0.2 ⚠️ | ~0.4 ⚠️ |
+| Tourism (gross) | ~2.6 (unverified) | ~1.1 (unverified) | ~0.35 |
+| Venezuelan oil (in kind) | ~1.4 (unverified) | ~0.8 | ~0.05 |
+| Tobacco (Habanos sales) | 0.53 (unverified) | 0.83 | ~0.5 (unverified) |
+| Nickel and cobalt | ~0.7 (unverified) | ~0.6 | ~0.1 |
+| Rum, sugar and other goods | ~0.8 (unverified) | ~0.6 (unverified) | ~0.3 (unverified) |
+| FDI/Mariel and Russia/China aid | ~0.4 (unverified) | ~0.2 (unverified) | ~0.4 (unverified) |
 | **Total** | **~16.4** | **~10.6** | **~4.4 (−73%)** |
 
 <details>
@@ -32,7 +32,7 @@
 
 **Short answer:** Mostly doctors, remittances, tourists and Venezuelan oil. In order of size: doctors about −$4B, remittances −$3B, tourism −$2.2B, Venezuelan oil −$1.4B.
 
-- Medical services earned $6.4B in 2018 ([CEPR](https://cepr.net/publications/us-sanctions-and-the-sharp-rise-in-infant-mortality-in-cuba/)) and $5.3B in 2024 ([WSJ/To Vima](https://www.tovima.com/wsj/u-s-targets-one-of-cubas-last-lifelines-its-army-of-overseas-doctors/)). For 2026 I estimate about $2B ⚠️: Venezuela is gone and 8+ countries have cancelled.
+- Medical services earned $6.4B in 2018 ([CEPR](https://cepr.net/publications/us-sanctions-and-the-sharp-rise-in-infant-mortality-in-cuba/)) and $5.3B in 2024 ([WSJ/To Vima](https://www.tovima.com/wsj/u-s-targets-one-of-cubas-last-lifelines-its-army-of-overseas-doctors/)). For 2026 I estimate about $2B (unverified): Venezuela is gone and 8+ countries have cancelled.
 - Remittances: $3.72B (2019) → $1.11B (2024) → $0.75B (2026 projection) ([Havana Consulting Group](https://www.periodicocubano.com/cuba-cerraria-2026-con-la-peor-cifra-de-remesas-en-mas-de-dos-decadas/)).
 - Tourism earned $917M in 2025 ([Prensa Latina](https://www.prensa-latina.cu/2025/12/18/cuba-impulsa-exportaciones-para-reactivar-su-economia/)). Arrivals fell 66% in Jan–Oct 2026 ([CEPAL via Rio Times](https://www.riotimesonline.com/cuba-economy-shrinks-over-11-percent-2026/)).
 - Food alone costs about $2.4B a year ([WFP USA](https://wfpusa.org/?p=71531)), which is more than half of 2026 income.
@@ -66,7 +66,7 @@
 - elTOQUE's street rate: 304 at end-2024, 435 at end-2025, 730 in Sep 2026, 985 on 1 Dec 2026 and 970 on 16–23 Dec ([CiberCuba](https://en.cibercuba.com/noticias/2025-12-31-u1-e199370-s27061-nid317601-desploma-divisa-mercado-negro-cubano-este-fin-ano), [Directorio Cubano](https://www.directoriocubano.info/cuba/dolar-cuba-hoy-tasas-usd-euro-monedas-17-diciembre-2026/)).
 - There are three official rates, 24, 120 and a "floating" one (410 at launch on 18 Dec 2025, ~678 by Sep 2026), and all of them sit below the street rate ([Prensa Latina](https://www.prensa-latina.cu/2025/12/17/cuba-anuncia-transformacion-gradual-de-su-mercado-cambiario/)).
 - The 2026 budget deficit is 132.9B CUP, 96% above 2025 and ~11–12% of GDP. State banks buy government bonds to fund it, which amounts to printing money ([Latin Times](https://www.latintimes.com/cuba-raises-2026-fiscal-deficit-ceiling-601900)).
-- Inflation was 32.7% in October and is heading toward ~40% (CEPAL). Vidal and Monreal put it near 70% ⚠️.
+- Inflation was 32.7% in October and is heading toward ~40% (CEPAL). Vidal and Monreal put it near 70% (unverified).
 
 **So what:** The dollar went up about three times faster than prices, so anyone paid in pesos got poorer fastest.
 **Confidence:** 80%
@@ -109,7 +109,7 @@
 **Short answer:** Output fell from about 8 million tons in 1990 to under 150k in 2025. The island needs about 700k tons, so it buys the rest abroad, including from the US.
 
 - Mills went from 156 to 56, and only 16 planned to grind in 2025–26 ([Wikipedia](https://en.wikipedia.org/wiki/Cuban_sugar_economy), [DLA](https://www.diariolasamericas.com/america-latina/cuba-azucar-no-hay-pais-n5396486)).
-- Output by season: 480k t (2021–22), about 350k (2022–23), under 150k (2024–25, worst in more than a century) ([Infobae/EFE](https://www.infobae.com/america/agencias/2025/08/08/la-zafra-azucarera-cubana-no-alcanza-las-150000-toneladas-la-peor-en-mas-de-un-siglo/)). The 2026 forecast is under 40k ⚠️.
+- Output by season: 480k t (2021–22), about 350k (2022–23), under 150k (2024–25, worst in more than a century) ([Infobae/EFE](https://www.infobae.com/america/agencias/2025/08/08/la-zafra-azucarera-cubana-no-alcanza-las-150000-toneladas-la-peor-en-mas-de-un-siglo/)). The 2026 forecast is under 40k (unverified).
 - Herbicide was used on 1.5M ha six years earlier and on only 100k ha in 2022–23 ([Al Jazeera](https://www.aljazeera.com/news/2023/5/12/how-cubas-sugar-industry-has-been-ground-into-dust)).
 - The reasons are no fuel for harvesters, no spare parts, and state buyers paying below cost.
 
@@ -141,7 +141,7 @@
 - There are 15,600–17,500 mipymes producing ~15% of GDP and ~55% of retail sales. The non-state sector employs about a third of the workforce ([UNDP/Torres via Directorio Cubano](https://www.directoriocubano.info/cuba/mipymes-cuba-ventas-minoristas-pnud/)).
 - Private firms imported $1.195B in H1 2025, about 70% of it through mipymes ([OnCuba](https://oncubanews.com/en/?p=328987)). The US share of Cuba's imports rose from 3.9% to ~13.1% between 2021 and 2025 ([Columbia](https://horizontecubano.law.columbia.edu/sites/horizontecubano.law.columbia.edu/files/content/docs/Beyond%20polarization%20the%20invisible%20economic%20bridge%20between%20Cuba%20and%20the%20United%20States.pdf)).
 - The US opened a fuel channel for them in February, removed their bank accounts in September, and sanctioned the first mipyme on 18 Dec ([Norton Rose](https://www.nortonrosefulbright.com/en/insights/publications/2026/06/the-us-is-changing-cuba-sanctions-architecture), [H&K](https://www.hklaw.com/en/insights/publications/2026/10/ofac-issues-new-cuba-sanctions-program-and-amends-the-cacr), [Voz](https://voz.us/en/politics/261219/1001475/washington-imposed-new-sanctions-against-the-cuban-regime-and-its-financial-networks-in-lo.html)).
-- Some of these firms are fronts for officials' families ⚠️ (widely alleged, unmeasured).
+- Some of these firms are fronts for officials' families (unverified) (widely alleged, unmeasured).
 
 **So what:** Washington has not decided whether mipymes are its allies or its targets, and its policy has swung both ways within one year.
 **Confidence:** 65%
@@ -151,12 +151,12 @@
 <details>
 <summary><b>Q: How much does Cuba owe, and does anyone expect to be paid?</b></summary>
 
-**Short answer:** Probably $25–35B ⚠️, which is more than its whole dollar GDP. It has been in partial default since 2019, and creditors mostly just wait.
+**Short answer:** Probably $25–35B (unverified), which is more than its whole dollar GDP. It has been in partial default since 2019, and creditors mostly just wait.
 
 - Paris Club claims totaled $4.795B at end-2025 and are rising because of arrears, despite the 2015 deal and the January 2025 amendment ([Paris Club](https://clubdeparis.org/files/live/sites/clubdeparis/files/contributed/Encours%20du%20Club%20de%20Paris/ParisClub%20claims%2031%2012%2025%20EN.pdf), [Trésor](https://www.tresor.economie.gouv.fr/Articles/2025/01/23/the-group-of-creditors-of-cuba-and-the-government-of-the-republic-of-cuba-agree-to-amend-the-terms-of-the-previous-consolidation-agreements)).
-- China: about $4.6B (2021) ⚠️, with the government debt "restructured" in September 2025 ([CiberCuba](https://en.cibercuba.com/node/310540)). Russia: about $2.3B of loans postponed to 2027 ([Cubanet](https://www.cubanet.org/regimen-reconoce-deudas-con-rusia-y-promete-pagarlas-cuando-se-creen-las-condiciones/)).
+- China: about $4.6B (2021) (unverified), with the government debt "restructured" in September 2025 ([CiberCuba](https://en.cibercuba.com/node/310540)). Russia: about $2.3B of loans postponed to 2027 ([Cubanet](https://www.cubanet.org/regimen-reconoce-deudas-con-rusia-y-promete-pagarlas-cuando-se-creen-las-condiciones/)).
 - The hedge fund CRF beat Cuba's central bank in London over $72M. The appeal was dismissed in 2024 and the UK Supreme Court refused to hear it in 2025 ([EWCA](https://caselaw.nationalarchives.gov.uk/ewca/civ/2024/1409), [elTOQUE](https://eltoque.com/en/cuba-loses-appeal-in-the-uk-supreme-court)).
-- The last official total was $19.6B, for 2019 ⚠️. Cuba is not an IMF member.
+- The last official total was $19.6B, for 2019 (unverified). Cuba is not an IMF member.
 
 **So what:** Any restructuring needs IMF entry, and the US can veto that, so debt relief is a US bargaining chip.
 **Confidence:** 55%
@@ -169,7 +169,7 @@
 **Short answer:** Cutting off fuel hurts most. The private-sector carve-out costs least and buys the most goodwill, and the US is currently reversing it.
 
 - Fuel cutoff and supplier tariffs: about $0.8B of lost oil subsidy, plus a 12% GDP fall worth about $2.5–3B ([Al Jazeera](https://www.aljazeera.com/news-analysis/2026/12/18/cubas-gdp-collapses-us-imposes-new-sanctions-what-we-know)).
-- Medical-mission pressure: about −$3B a year ⚠️, the biggest single dollar hit, aimed at the civilian state.
+- Medical-mission pressure: about −$3B a year (unverified), the biggest single dollar hit, aimed at the civilian state.
 - EO 14404 sanctions on GAESA (May), CUPET (June), nickel (August) and Havin Bank (December) push foreign banks to de-risk. Nickel alone is about −$0.5B.
 - Licensing US food and fuel sales to private firms costs about $0 and earns US exporters $1B+ a year ([Cubanet](https://www.cubanet.org/for-the-first-time-u-s-exports-to-cuba-exceed-1-billion-in-a-single-year/)).
 
@@ -185,7 +185,7 @@
 
 - 1989–93: GDP fell 35% and Soviet oil fell from 13Mt to 1.8Mt, a drop of 86% ([Wikipedia: Special Period](https://en.wikipedia.org/wiki/Special_Period)). 2026: GDP −12% in one year and oil imports down 70–90%.
 - In 1993–94 Havana legalized the dollar and opened an exodus. In 2026 the US has shut the exit.
-- Venezuela-style: money printing, a street dollar and dollarization by default. Inflation is about 40–70%, not the hyperinflation Venezuela had ⚠️.
+- Venezuela-style: money printing, a street dollar and dollarization by default. Inflation is about 40–70%, not the hyperinflation Venezuela had (unverified).
 - Vietnam in 1986 freed farming first. Cuba's 176-measure June package looks like Đổi Mới on paper but leaves state buyers and state firms in place ([ABC/AP](https://abcnews.com/Business/wireStory/cubas-economic-measures-aimed-opening-islands-economy-134012193)).
 - North Korea had famine and a sealed border. Cuba has hunger but no famine, and it has no patron paying for food.
 
