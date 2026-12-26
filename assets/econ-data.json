@@ -1,0 +1,34 @@
+{
+  "fx": [
+    ["2021-01-01", 24],
+    ["2023-08-02", 230],
+    ["2024-12-31", 304],
+    ["2025-08-11", 400],
+    ["2025-12-18", 440],
+    ["2025-12-31", 435],
+    ["2026-09-30", 730],
+    ["2026-12-01", 985],
+    ["2026-12-08", 975],
+    ["2026-12-16", 970]
+  ],
+  "fx_notes": "CUP per USD. 2021-01-01 = official unification rate (Tarea Ordenamiento); all others elTOQUE informal TRMI via CiberCuba, La Republica, Rio Times (Sep 2026 date approximate), Directorio Cubano. 2025-12-18 = BCC floating launch 410 + 30 gap reported that day.",
+  "hard_currency": {
+    "remittances": [3.72, 1.11, 0.75],
+    "medical_services": [6.4, 5.3, null],
+    "tobacco_habanos_sales": [null, 0.827, null]
+  },
+  "hard_currency_notes": "USD billions for [2019, 2024, 2026]. Remittances: Havana Consulting Group (2026 = projection). Medical: 2019 slot uses CEPR's 2018 figure; 2024 WSJ; 2026 not sourced (analyst est ~2.0 in 09 workstream). Habanos: El Financiero (gross global sales). Other lines in the workstream table are estimates and are excluded here.",
+  "sugar": [
+    [1990, 8000000],
+    [2017, 1500000],
+    [2022, 480000],
+    [2023, 350000],
+    [2025, 150000]
+  ],
+  "sugar_notes": "Metric tons raw sugar; harvest year = ending year. 2017 = 'more than 1.5M' (Al Jazeera); 2023 '~350k'; 2025 '<150k' (EFE). 2026 forecast <40k excluded (single-analyst forecast).",
+  "fuel_bpd": {
+    "need": 100000,
+    "arriving": 9400
+  },
+  "fuel_notes": "need = MINEM 'just over 100k b/d' total petroleum demand. arriving = 2026 imports lower bound from sourced cargoes: Jan 84.9k bbl + Russian 730k (Mar) + Venezuelan ~1.0M (late Mar) + US private 1.6M (Feb-Aug) = ~3.41M bbl / 365 = ~9.4k b/d (undercounts unreported Russian Feb cargoes). Domestic crude ~27-40k b/d is additional. 2025 imports were ~37k b/d (Kpler)."
+}
