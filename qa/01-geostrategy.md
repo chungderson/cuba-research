@@ -52,7 +52,7 @@
 
 **Short answer:** With the Strait of Hormuz mostly shut, the US Gulf became the world's backup energy tap, and that tap drains past Cuba.
 
-- Hormuz transits were **~92% below a year earlier** in the week to Dec 20, 2026 ⚠️ (PortWatch data via a third party; ships with transponders off are missed) ([davemanuel.com](https://www.davemanuel.com/shipping-chokepoints.php)).
+- Hormuz traffic is **about 80% below pre-war levels** (UKMTO, Dec 2026; [Tehran Times](https://www.tehrantimes.com/news/533048)). PortWatch data via a third party shows ~92% below a year earlier in the week to Dec 20 ⚠️ (PortWatch data via a third party; ships with transponders off are missed) ([davemanuel.com](https://www.davemanuel.com/shipping-chokepoints.php)).
 - Normally about **20% of world LNG** goes through Hormuz, and Qatar has no other exit ([Kpler](https://www.kpler.com/es/blog/middle-east-conflict---gas-market-implications-a-continuing-assessment)).
 - US LNG plants were already running near full capacity while prices abroad hit up to **6x US prices** ([Gulf News](https://gulfnews.com/amp/story/business%2Fus-at-full-capacity-as-hormuz-crisis-squeezes-global-lng-prices-surge-1.500521857)).
 - The Panama Canal is also restricted (32 bookings a day), so three of the world's big chokepoints are under stress at once.
