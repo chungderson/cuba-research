@@ -1,5 +1,7 @@
 # United States Objectives in Cuba: Strategic and Economic Assessment
 
+> **Live tracker:** sourced timeline of developments with embedded official posts, at http://box8:8741 (tailnet only). Source: `tracker/`.
+
 **Summary.** Washington seeks a Cuba that is closed to rival powers and compliant with US preferences. It does not seek to own or absorb the island, because absorption would cost roughly 30 times as much as steering it from outside.
 
 *As of 26 December 2026. Figures are estimates unless sourced. Confidence levels are stated as probabilities.*
