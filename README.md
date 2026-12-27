@@ -748,65 +748,204 @@ The United States followed the low-cost option in Venezuela in January 2026. It 
 
 ### Derivation of the cost figures
 
-**The $1.2 trillion figure is German reunification, scaled per person to Cuba.** It is an analogy, not a budget. The full workstream gives absorption as $0.5–1.2 trillion over 25 years and steering as $20–60 billion over a decade ([workstream 06, section 1](workstreams/06-red-team-markets.md#1-the-liability-ledger)).
+**Method, used for every comparison country:**
 
-**Method.** Raw cost ÷ population of the comparison case = cost per person. Cost per person × 9.0 million Cubans = Cuba equivalent. Published estimates of Cuba's population run from 8.0 to 9.7 million ([CiberCuba](https://en.cibercuba.com/noticias/2026-03-14-u1-e208487-s27061-nid323072-cuba-podria-contraer-economia-72-2026-segun)), which moves every result by about −11% to +8%.
+1. Raw cost ÷ population = cost per person.
+2. Cost per person × 9.0 million Cubans = Cuba equivalent.
 
-#### The top end: $1.2 trillion
-
-1. West-to-east transfers after 1990: about €2 trillion ([American-German Institute, 2015](https://www.aicgs.org/2015/09/twenty-five-years-of-german-unity/)). The source does not state whether the total is gross or net.
-2. €2 trillion ÷ 16.4 million East Germans (unverified) ≈ €122,000 per person.
-3. €122,000 × 9.0 million Cubans ≈ €1.1 trillion.
-4. At about $1.14 per euro, the rate implied by the workstream (unverified), €1.1 trillion ≈ **$1.25 trillion**, or about $50 billion a year for 25 years. The workstream headline shortens this to $1.2 trillion.
-
-#### All comparison cases
-
-| Comparison | Raw cost | Population | Per person | × 9.0M Cubans | Source and status |
-|---|---|---|---|---|---|
-| German reunification | ~€2T over ~25 years | 16.4M | ~€122,000 | **~$1.25T** | [American-German Institute](https://www.aicgs.org/2015/09/twenty-five-years-of-german-unity/); population and exchange rate unverified |
-| Puerto Rico, annual federal flows | ~$28B a year (from a $25–30B range) | 3.2M | ~$8,750 a year | **~$79B a year** | Unverified; no source located. The 3.2M population used in all three Puerto Rico rows is also unsourced |
-| Puerto Rico, debt and pensions | ~$72B + ~$50B = $122B | 3.2M | ~$38,000 | **~$340B** | [GAO](https://www.gao.gov/products/GAO-18-387) gives roughly $70B and $50B; exact $72B unverified |
-| Hurricane Maria rebuild | $34.7B + $9.4B + $20B ≈ $64B | 3.2M | ~$20,000 | **~$180B, one-off** | [FEMA](https://www.fema.gov/fact-sheet/hurricane-maria-numbers); possible double count, see below |
-| Iraq, US reconstruction only | ~$60B | ~27M | ~$2,200 | **~$20B** | [Al Jazeera on the US inspector general's final report](https://www.aljazeera.com/features/2013/3/27/us-shock-and-audit-over-iraq-expenses); population unverified; excludes the war |
-| Haiti, 2010 earthquake | ~$13.5B donated or pledged | ~10M | ~$1,350 | **~$12B** | [NPR](https://www.npr.org/sections/goatsandsoda/2015/01/12/376138864/5-years-after-haiti-s-earthquake-why-aren-t-things-better); population unverified; not all pledges were paid |
-
-**Hurricane Maria.** This case supplies the "Reconstruction after collapse" row above: a one-off cost of about $180 billion. FEMA lists the $9.4 billion grid award under its own heading and does not say whether the $34.7 billion Public Assistance total already includes it. If it does, the raw cost is $54.7 billion and the Cuba equivalent is about $154 billion.
-
-#### The low end: $0.5 trillion
-
-**The workstream does not show how the $0.5 trillion was reached.** The figure should be read as a judgment. Three reconstructions from the workstream's own tables test it:
-
-| Reconstruction | Arithmetic | Result |
-|---|---|---|
-| Rebuild plus Puerto Rico-scale debts | $180B + $340B | ~$520B |
-| Rebuild plus Cuba's own liabilities | $180B rebuild + $135B pensions ($5.4B × 25 years) + ~$30B external debt + ~$10B US property claims | ~$355B |
-| Annual cost models over 25 years | $50–79B a year × 25 | ~$1.25–2.0T |
-
-- The first matches $0.5 trillion, but it assumes debts on Puerto Rico's scale. The workstream itself describes Cuba's actual debt as far smaller.
-- The second uses Cuban items and falls below the range. Its pension, external debt and claims inputs are unverified. Power is left out because the rebuild figure already covers the grid.
-- The third shows that the range is also not a ceiling. Puerto Rico-style support for 25 years would cost about $2.0 trillion, more than the German case.
-
-The $1.25 trillion figure is therefore the better documented end of the range.
-
-#### Steering: $20–60 billion over a decade
-
-The workstream describes this tier as a Haiti- or Iraq-style program plus the power grid, with property claims mostly settled in Cuban assets. It does not show the sum. The table below is a reconstruction that reproduces the range.
-
-| Item | Low | High | Source and status |
+| # | Figure | Result | Standing |
 |---|---|---|---|
-| Aid program | $12B (Haiti scale) | $20B (Iraq scale) | Comparison table above |
-| Power system | $6.6B (generation only) | $25B (with transmission and storage) | [Cuba Study Group](https://cubastudygroup.org/wp-content/uploads/2026/03/CSG-Report_Without-Power-There-is-No-Country_2026_EN.pdf) for $6.6B; the high figure applies the workstream's own multiplier (unverified) |
-| US property claims | $0 (settled in Cuban assets) | $10B (paid in cash) | $1.9B principal plus 6% simple interest; total unverified |
-| Paris Club debt | $0 (deferred) | $4.8B | [Directorio Cubano](https://www.directoriocubano.info/acontecer/deuda-cuba-club-de-paris-4795-millones/) |
-| **Total** | **~$19B** | **~$60B** | |
+| 1 | [German model](#figure-1-german-model) | ~$1.25 trillion over 25 years | Best documented |
+| 2 | [Low end of absorption](#figure-2-low-end-of-absorption) | ~$0.5 trillion over 25 years | Not derived in the research |
+| 3 | [Puerto Rico, annual support](#figure-3-puerto-rico-annual-support) | ~$79 billion a year | No source located |
+| 4 | [Puerto Rico, debt and pensions](#figure-4-puerto-rico-debt-and-pensions) | ~$340 billion | Approximate |
+| 5 | [Hurricane Maria rebuild](#figure-5-hurricane-maria-rebuild) | ~$180 billion, one-off | Possible double count |
+| 6 | [Iraq reconstruction](#figure-6-iraq-reconstruction) | ~$20 billion | Approximate |
+| 7 | [Haiti earthquake](#figure-7-haiti-earthquake) | ~$12 billion | Approximate |
+| 8 | [Steering](#figure-8-steering) | $20–60 billion over 10 years | Sum reconstructed |
 
-If claims and debt are not paid by the United States, the high case falls to about $45 billion.
+The figures come from [workstream 06, section 1](workstreams/06-red-team-markets.md#1-the-liability-ledger). All are order-of-magnitude estimates. The workstream puts 70% confidence on the absorption and steering ranges.
 
-**The "about 30 times" ratio.** $1.25 trillion ÷ $40 billion, the midpoint of the steering range, ≈ 31. Across the full range the ratio runs from about 21 to 63. The two totals cover different periods. Per year, $50 billion against $2–6 billion is a ratio of about 8 to 25.
+**Population of Cuba.** Estimates run from 8.0 to 9.7 million ([CiberCuba](https://en.cibercuba.com/noticias/2026-03-14-u1-e208487-s27061-nid323072-cuba-podria-contraer-economia-72-2026-segun)). That range moves each per-person result by about −11% to +8%.
 
-**The $120 million figure is not a rebuilding cost.** It is the price that three US diplomats proposed offering Spain for Cuba in the Ostend Manifesto of 1854 ([Section 8](#8-historical-record)). It is in 1854 dollars and enters none of the calculations above.
+---
 
-**Confidence:** 70%, as stated in workstream 06 for the two ranges and the conclusion drawn from them. The individual figures are order-of-magnitude estimates.
+#### Figure 1. German model
+
+**Result: ~$1.25 trillion over 25 years, or ~$50 billion a year.** This is the $1.2 trillion top end in the workstream.
+
+**Inputs**
+- West-to-east transfers after 1990: ~€2 trillion
+- East German population: 16.4 million (unverified)
+- Exchange rate: ~$1.14 per euro (implied by the workstream; unverified)
+
+**Arithmetic**
+1. €2 trillion ÷ 16.4 million ≈ €122,000 per person
+2. €122,000 × 9.0 million ≈ €1.1 trillion
+3. €1.1 trillion × 1.14 ≈ **$1.25 trillion**
+4. $1.25 trillion ÷ 25 years = $50 billion a year
+
+**Source:** [American-German Institute, 2015](https://www.aicgs.org/2015/09/twenty-five-years-of-german-unity/), for the €2 trillion.
+
+**Caveat:** the source does not say whether €2 trillion is gross or net.
+
+---
+
+#### Figure 2. Low end of absorption
+
+**Result: ~$0.5 trillion over 25 years.** The workstream does not show how it was reached, so it should be read as a judgment.
+
+Two tests, using the workstream's own numbers:
+
+**Test A: rebuild plus debts on Puerto Rico's scale**
+- Rebuild (Figure 5): $180 billion
+- Debt and pensions (Figure 4): $340 billion
+- Total: **~$520 billion**
+
+**Test B: rebuild plus Cuba's own liabilities**
+- Rebuild (Figure 5): $180 billion
+- Pensions: $5.4 billion × 25 years = $135 billion (unverified)
+- External debt: ~$30 billion (unverified)
+- US property claims: ~$10 billion (unverified)
+- Total: **~$355 billion**
+
+**Caveats**
+- Test A matches $0.5 trillion, but the workstream describes Cuba's actual debt as far smaller than Puerto Rico's.
+- Test B uses Cuban items and falls below $0.5 trillion.
+- Test B omits power, because the rebuild figure already covers the grid.
+
+---
+
+#### Figure 3. Puerto Rico, annual support
+
+**Result: ~$79 billion a year.**
+
+**Inputs**
+- Federal flows to Puerto Rico: ~$28 billion a year, from a $25–30 billion range (unverified)
+- Population: 3.2 million (unverified)
+
+**Arithmetic**
+1. $28 billion ÷ 3.2 million ≈ $8,750 per person a year
+2. $8,750 × 9.0 million ≈ **$79 billion a year**
+
+**Source:** none located.
+
+**Caveat:** over 25 years this is ~$2.0 trillion, which exceeds the German model. The $1.2 trillion top end is therefore not a ceiling.
+
+---
+
+#### Figure 4. Puerto Rico, debt and pensions
+
+**Result: ~$340 billion.** It applies only if the United States assumed liabilities on this scale.
+
+**Inputs**
+- Bonds: ~$72 billion
+- Unfunded pensions: ~$50 billion
+- Population: 3.2 million (unverified)
+
+**Arithmetic**
+1. $72 billion + $50 billion = $122 billion
+2. $122 billion ÷ 3.2 million ≈ $38,000 per person
+3. $38,000 × 9.0 million ≈ **$340 billion**
+
+**Source:** [GAO](https://www.gao.gov/products/GAO-18-387), which gives roughly $70 billion and $50 billion.
+
+**Caveat:** the exact $72 billion is unverified.
+
+---
+
+#### Figure 5. Hurricane Maria rebuild
+
+**Result: ~$180 billion, one-off.** This is the "Reconstruction after collapse" row in the table above.
+
+**Inputs**
+- FEMA Public Assistance: $34.7 billion
+- Power grid: $9.4 billion
+- HUD disaster recovery grants: $20 billion
+- Population: 3.2 million (unverified)
+
+**Arithmetic**
+1. $34.7 billion + $9.4 billion + $20 billion ≈ $64 billion
+2. $64 billion ÷ 3.2 million ≈ $20,000 per person
+3. $20,000 × 9.0 million ≈ **$180 billion**
+
+**Source:** [FEMA](https://www.fema.gov/fact-sheet/hurricane-maria-numbers).
+
+**Caveat:** FEMA does not say whether the $34.7 billion already includes the $9.4 billion for the grid. If it does, the result falls to ~$154 billion.
+
+---
+
+#### Figure 6. Iraq reconstruction
+
+**Result: ~$20 billion.**
+
+**Inputs**
+- US reconstruction spending: ~$60 billion
+- Population: ~27 million (unverified)
+
+**Arithmetic**
+1. $60 billion ÷ 27 million ≈ $2,200 per person
+2. $2,200 × 9.0 million ≈ **$20 billion**
+
+**Source:** [Al Jazeera, on the US inspector general's final report](https://www.aljazeera.com/features/2013/3/27/us-shock-and-audit-over-iraq-expenses).
+
+**Caveat:** the cost of the war itself is excluded.
+
+---
+
+#### Figure 7. Haiti earthquake
+
+**Result: ~$12 billion.**
+
+**Inputs**
+- Donations and pledges after the 2010 earthquake: ~$13.5 billion
+- Population: ~10 million (unverified)
+
+**Arithmetic**
+1. $13.5 billion ÷ 10 million ≈ $1,350 per person
+2. $1,350 × 9.0 million ≈ **$12 billion**
+
+**Source:** [NPR](https://www.npr.org/sections/goatsandsoda/2015/01/12/376138864/5-years-after-haiti-s-earthquake-why-aren-t-things-better).
+
+**Caveat:** not all pledges were paid.
+
+---
+
+#### Figure 8. Steering
+
+**Result: $20–60 billion over 10 years, or $2–6 billion a year.** The workstream names the components but does not show the sum. The sum below is a reconstruction.
+
+**Inputs and arithmetic**
+
+| Item | Low | High |
+|---|---|---|
+| Aid program | $12B (Figure 7) | $20B (Figure 6) |
+| Power system | $6.6B (generation only) | $25B (with transmission and storage) |
+| US property claims | $0 (settled in Cuban assets) | $10B (paid in cash) |
+| Paris Club debt | $0 (deferred) | $4.8B |
+| **Total** | **~$19B** | **~$60B** |
+
+**Sources**
+- Power, low: [Cuba Study Group](https://cubastudygroup.org/wp-content/uploads/2026/03/CSG-Report_Without-Power-There-is-No-Country_2026_EN.pdf)
+- Power, high: the workstream's own multiplier (unverified)
+- Property claims: $1.9 billion principal plus 6% simple interest; total unverified
+- Paris Club debt: [Directorio Cubano](https://www.directoriocubano.info/acontecer/deuda-cuba-club-de-paris-4795-millones/)
+
+**Caveat:** if the United States pays neither claims nor debt, the high case falls to ~$45 billion.
+
+---
+
+#### How the "about 30 times" ratio is reached
+
+1. Midpoint of steering: $40 billion
+2. $1.25 trillion ÷ $40 billion ≈ **31**
+3. Across the full $20–60 billion range: about 21 to 63
+
+**Caveat:** the totals cover different periods. Per year, $50 billion against $2–6 billion is about 8 to 25 times.
+
+#### What the $120 million figure is
+
+It is not a rebuilding cost. It is the price that three US diplomats proposed offering Spain for Cuba in the Ostend Manifesto of 1854 ([Section 8](#8-historical-record)). None of the calculations above use it.
 
 ---
 
