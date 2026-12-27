@@ -49,14 +49,14 @@ The key change since 1994 is that **Cuba has lost its oldest weapon, the threate
 | Embargo cost to the US | ~$0.7–1.2B a year in lost exports (USITC, 2001; stale) | 03 |
 | Certified property claims | 5,913 claims, $1.9B principal, ~$8–9B with interest (lead's arithmetic, unverified) | 03 |
 | Cost to own vs. steer | ~$1.25T (German model) vs. $20–60B | 06 |
-| Polymarket, end-2027 | deal 55–59% (thin); regime falls 42% | 06 |
+| Polymarket, end-2027 (26 December 2026) | deal 55–59% (thin); regime falls 42% | 06 |
 
 ## Reconciling the strike odds
 
 | Source | Question | Odds |
 |---|---|---|
 | Anderson's metaculus-watch (12-13) | US kinetic strike on Cuba by 2026-12-31 | ~5% |
-| Polymarket (12-24) | Same window | 18% ($7.3M volume) |
+| Polymarket (12-26) | Same window | 18% ($7.3M volume) |
 | Workstream 04 base rate | Kinetic or acknowledged covert strike by end-2027 | ~40% |
 | **Lead view** | **Same, by end-2027** | **~30%** |
 
@@ -65,7 +65,7 @@ Why the lead marks 04 down:
 2. The cheaper levers (fuel, finance, courts, the family channel) are working.
 3. Cuba is the standing exception to 04's own base rate: no US action on Cuban soil outside Guantánamo since 1922.
 
-Full invasion: ~5%. With 5 days left, Polymarket's 18% for the 2026 window looks rich. Anderson's 5% is the better number.
+Full invasion: ~5%. Polymarket's 18% (26 December) for the 2026 window looked rich; it had fallen to 9% by 27 December. Anderson's 5% is the better number.
 
 ## Scenarios to end-2027
 

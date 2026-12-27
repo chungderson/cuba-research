@@ -1,0 +1,9 @@
+[Unit]
+Description=Daily Cuba market odds in the README
+
+[Timer]
+OnCalendar=*-*-* 07:20:00
+Persistent=true
+
+[Install]
+WantedBy=timers.target

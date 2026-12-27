@@ -40,6 +40,20 @@ form{display:grid;gap:6px;background:var(--panel);border:1px solid var(--rule);p
 form label{font-size:12px;color:var(--muted)}
 form textarea{min-height:54px}
 .err{color:var(--crimson);font-size:12px}
+.odds{margin-bottom:22px;position:relative}
+.odds table{width:100%;border-collapse:collapse;font-size:13px}
+.odds th{font-weight:700;text-align:left;padding:9px 0 3px}
+.odds td{border-top:1px solid var(--rule);padding:4px 0;vertical-align:top;line-height:1.35}
+.odds td:last-child{text-align:right;white-space:nowrap;padding-left:10px;font-variant-numeric:tabular-nums}
+.odds a{color:var(--ink);text-decoration:none}.odds a:hover{text-decoration:underline}
+.odds b{font-size:14px}.odds .old td,.odds .old a{color:var(--muted)}
+.warn{border-left:3px solid var(--crimson);padding-left:8px;font-size:13px;margin:0 0 10px}
+.keys{display:grid;gap:2px;font-size:12px;margin:0 0 4px}
+.keys i,.tip i{display:inline-block;width:14px;height:2px;vertical-align:middle;margin-right:6px}
+.odds svg{display:block;width:100%;height:auto;touch-action:pan-y}
+.odds svg text{font:11px Helvetica,Arial,sans-serif;fill:var(--muted)}
+.axis{font-size:12px;color:var(--muted);margin:8px 0 2px}
+.tip{position:absolute;pointer-events:none;background:#fff;border:1px solid var(--ink);padding:5px 8px;font-size:12px;white-space:nowrap}
 .count{color:var(--muted);font-size:13px}
 </style>
 </head>
@@ -62,6 +76,17 @@ form textarea{min-height:54px}
   <div id="events"></div>
 </main>
 <aside>
+  <section class="odds">
+    <h2>Market odds</h2>
+    <p class="note" id="ometa">Loading</p>
+    <div id="owarn"></div>
+    <div class="keys" id="okeys"></div>
+    <div class="axis">Implied probability (%)</div>
+    <div id="ochart"></div>
+    <div class="tip" id="otip" hidden></div>
+    <table id="otable"></table>
+    <p class="note" id="onote" style="margin-top:8px"></p>
+  </section>
   <h2>Add an entry</h2>
   <form id="add">
     <label>Date<input type="date" name="date" required></label>
@@ -113,6 +138,54 @@ async function loadWire(){
       <div class="wm">${esc(i.source)} · ${i.ts?new Date(i.ts*1000).toLocaleString("en-US",{month:"short",day:"numeric",hour:"numeric",minute:"2-digit"}):""}</div></li>`).join("")||'<li class="wm">No items returned.</li>';
   }catch(e){$("#wire").innerHTML='<li class="wm">Wire unavailable.</li>'}
 }
+const OC={strike:"#D4145A",regime:"#0F62FE",deal:"#E85D00"};
+const pc=p=>{const v=+(p*100).toFixed(6);return v<1?"<1%":v>99?">99%":Math.round(v)+"%"};
+const tm=(t,o)=>new Date(t*1000).toLocaleString("en-US",{timeZone:"America/New_York",...o});
+const stamp=t=>tm(t,{month:"short",day:"numeric",hour:"numeric",minute:"2-digit"})+" ET";
+async function loadOdds(){
+  let d;
+  try{const r=await fetch("/api/odds");if(!r.ok)throw 0;d=await r.json()}
+  catch(e){$("#ometa").textContent="";$("#owarn").innerHTML='<p class="warn">Odds could not be loaded. Anything shown below is from the last successful load.</p>';return}
+  const live=d.contracts.filter(c=>c.state==="live"),last=Math.max(0,...live.map(c=>c.t));
+  $("#ometa").textContent=live.length?"Read "+stamp(last)+". Refreshed every hour.":"";
+  const w=[];
+  if(!live.length)w.push("No current prices. Every figure below is an old reading.");
+  for(const [n,s] of Object.entries(d.sources))if(s.errors.length)w.push(`${n}: ${s.errors.length} request(s) failed at ${stamp(s.tried)}. Last good read: ${s.ok?stamp(s.ok):"none"}.`);
+  $("#owarn").innerHTML=w.map(x=>`<p class="warn">${esc(x)}</p>`).join("");
+  let h="",tp="";
+  for(const c of d.contracts){
+    if(c.topic!==tp){tp=c.topic;h+=`<tr><th colspan="2">${esc(d.topics[tp])}</th></tr>`}
+    const v=c.state==="live"?`<b>${pc(c.p)}</b>`:c.state==="stale"?`stale<br>${pc(c.p)} on ${esc(tm(c.t,{month:"short",day:"numeric"}))}`:c.state==="closed"?"closed"+(c.result===1?": Yes":c.result===0?": No":""):"past deadline";
+    h+=`<tr class="${c.state==="live"?"":"old"}"><td><a href="${esc(c.url)}" target="_blank" rel="noopener">${esc(c.title)}</a> <span class="wm">${esc(c.src)}${c.thin&&c.state==="live"?", thin":""}</span></td><td>${v}</td></tr>`;
+  }
+  $("#otable").innerHTML=h;
+  $("#onote").innerHTML="Thin: under 10,000 traded, or a bid–ask gap of 10 points or more."+(d.metaculus.length?" Metaculus shows its forecasts only to signed-in users. Open questions: "+d.metaculus.map(q=>`<a href="${esc(q.url)}" target="_blank" rel="noopener" style="text-decoration:underline">${esc(q.title)}</a>`).join(" "):"");
+  chart(d);
+}
+function chart(d){
+  const S=d.chart.filter(s=>s.points.length>1),W=360,H=170,L=26,R=6,T=8,B=20;
+  $("#okeys").innerHTML=S.map(s=>`<div><i style="background:${OC[s.topic]}"></i>${esc(s.title)}${s.state==="live"?"":" (not current)"}</div>`).join("");
+  if(!S.length){$("#ochart").innerHTML='<p class="wm">No history yet.</p>';return}
+  const all=S.flatMap(s=>s.points),t0=Math.min(...all.map(p=>p[0])),t1=d.now,top=Math.min(100,Math.max(20,Math.ceil(Math.max(...all.map(p=>p[1]))*5)*20));
+  const x=t=>L+(t-t0)/(t1-t0)*(W-L-R),y=p=>T+(1-p*100/top)*(H-T-B);
+  let g="";
+  for(let v=0;v<=top;v+=20)g+=`<line x1="${L}" x2="${W-R}" y1="${y(v/100)}" y2="${y(v/100)}" stroke="${v?"#e4e4e4":"#000"}"/><text x="${L-5}" y="${y(v/100)+4}" text-anchor="end">${v}</text>`;
+  const m=new Date(t0*1000);m.setDate(1);m.setHours(0,0,0,0);
+  for(m.setMonth(m.getMonth()+1);m/1000<t1;m.setMonth(m.getMonth()+1))g+=`<line x1="${x(m/1000)}" x2="${x(m/1000)}" y1="${H-B}" y2="${H-B+4}" stroke="#000"/><text x="${x(m/1000)}" y="${H-5}" text-anchor="middle">${m.toLocaleDateString("en-US",{month:"short"})}</text>`;
+  // A gap of over a day in the readings is drawn as a gap, not bridged.
+  for(const s of S)g+=`<path fill="none" stroke="${OC[s.topic]}" stroke-width="2" stroke-linejoin="round" d="${s.points.map((p,i)=>(i&&p[0]-s.points[i-1][0]<90000?"L":"M")+x(p[0]).toFixed(1)+" "+y(p[1]).toFixed(1)).join("")}"/>`;
+  $("#ochart").innerHTML=`<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Implied probability over the last 120 days; current values are in the table below">${g}<line id="ocross" y1="${T}" y2="${H-B}" stroke="#000" visibility="hidden"/></svg>`;
+  const svg=$("#ochart svg"),tip=$("#otip"),cr=$("#ocross"),ts=[...new Set(all.map(p=>p[0]))].sort((a,b)=>a-b);
+  const near=(a,t)=>a.reduce((b,p)=>Math.abs(p[0]-t)<Math.abs(b[0]-t)?p:b);
+  svg.onpointermove=e=>{
+    const r=svg.getBoundingClientRect(),t=t0+((e.clientX-r.left)/r.width*W-L)/(W-L-R)*(t1-t0),q=near(ts.map(v=>[v]),t)[0];
+    cr.setAttribute("x1",x(q));cr.setAttribute("x2",x(q));cr.setAttribute("visibility","visible");
+    tip.innerHTML=esc(stamp(q))+S.map(s=>{const p=near(s.points,q);return Math.abs(p[0]-q)<90000?`<div><i style="background:${OC[s.topic]}"></i><b>${pc(p[1])}</b> ${esc(d.topics[s.topic])}</div>`:""}).join("");
+    tip.hidden=false;const o=$(".odds").getBoundingClientRect(),px=e.clientX-o.left;
+    tip.style.left=(px>o.width/2?Math.max(0,px-tip.offsetWidth-12):px+12)+"px";tip.style.top=(r.top-o.top+4)+"px";
+  };
+  svg.onpointerleave=()=>{tip.hidden=true;cr.setAttribute("visibility","hidden")};
+}
 ["#fcat","#fst","#fposts"].forEach(s=>$(s).addEventListener("change",render));
 $("#fq").addEventListener("input",render);
 $("#events").addEventListener("click",async ev=>{
@@ -126,7 +199,7 @@ $("#add").addEventListener("submit",async ev=>{
   if(!r.ok){$("#err").textContent=(await r.json()).error;return}
   $("#err").textContent="";ev.target.reset();loadEvents();
 });
-loadEvents();loadWire();setInterval(loadWire,600000);setInterval(loadEvents,120000);
+loadEvents();loadWire();loadOdds();setInterval(loadOdds,300000);setInterval(loadWire,600000);setInterval(loadEvents,120000);
 </script>
 </body>
 </html>

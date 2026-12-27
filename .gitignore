@@ -1,2 +1,6 @@
 tracker/data/added.json
 __pycache__/
+tracker/data/odds.jsonl
+tracker/data/odds-latest.json
+tracker/data/odds-latest.tmp
+tracker/data/odds.lock

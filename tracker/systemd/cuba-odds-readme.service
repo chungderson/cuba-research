@@ -1,0 +1,11 @@
+[Unit]
+Description=Cuba market odds: daily README refresh, commit and push to main
+
+[Service]
+Type=oneshot
+ExecStart=/usr/bin/python3 %h/cuba-research/tracker/odds.py readme
+Environment=GIT_TERMINAL_PROMPT=0
+CPUQuota=25%
+MemoryMax=300M
+Nice=10
+TimeoutStartSec=900

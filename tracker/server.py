@@ -9,6 +9,8 @@ from email.utils import parsedate_to_datetime
 from http.server import ThreadingHTTPServer, SimpleHTTPRequestHandler
 from pathlib import Path
 
+import odds
+
 ROOT = Path(__file__).resolve().parent
 SEED = ROOT / "data" / "events.json"      # curated, sourced entries
 ADDED = ROOT / "data" / "added.json"      # entries added from the page
@@ -85,6 +87,8 @@ class H(SimpleHTTPRequestHandler):
             return self.send_json(ev)
         if self.path.startswith("/api/wire"):
             return self.send_json({"fetched": _wire["t"], "items": fetch_wire()})
+        if self.path.startswith("/api/odds"):
+            return self.send_json(odds.api())
         return super().do_GET()
 
     def do_POST(self):

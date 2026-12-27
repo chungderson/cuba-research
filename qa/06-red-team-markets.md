@@ -40,7 +40,7 @@
 - Hurricane Maria in 2017 led to $64B+ of federal rebuilding money for 3.2M people ([FEMA](https://fema.gov/fact-sheet/hurricane-maria-numbers)).
 - The grid alone needed $9.4B. Cuba's grid is in worse shape today than Puerto Rico's was after Maria.
 - Puerto Rico still went bankrupt, with about $72B in bonds and ~$50B in unfunded pensions (unverified). Washington ended up running a federal oversight board.
-- The US has no stomach for a second territory. Kalshi prices Cuba becoming part of the US before 2029 at about 4% ([Kalshi](https://kalshi.com/markets/kxstate51/51st-state-/kxstate51-29), snapshot date unclear (unverified)).
+- The US has no stomach for a second territory. Kalshi priced any part of Cuba becoming the 51st state before 20 January 2029 at 8% on 27 December 2026 ([Kalshi](https://kalshi.com/markets/kxstate51/51st-state-/kxstate51-29)).
 
 **So what:** Puerto Rico is the warning label on the "annex it" option.
 **Confidence:** 70%
@@ -114,11 +114,11 @@
 <details>
 <summary><b>Q: What do prediction markets say, and is a deal really likelier than collapse?</b></summary>
 
-**Short answer:** Polymarket (a betting market on real-world events) prices a US–Cuba economic deal by end-2027 at ~55%, above the regime falling (42%).
+**Short answer:** Polymarket (a betting market on real-world events) priced a US–Cuba economic deal by end-2027 at ~55% on 26 December 2026, above the regime falling (42%).
 
-- Regime falls: 2.9% by Dec 31 2026; 34% by June 30 2027; 42% by end-2027 ([Polymarket](https://polymarket.com/event/cuban-regime-falls-in-2026)). The June 2027 figure was 26% on Dec 11, after the New York Times reported exile offers ([Unusual Whales](https://unusualwhales.com/news/polymarket-cuban-regime-falls-odds-2026-12-11)).
-- Economic deal: 32% by March 2027, ~50% by June 2027, 55–59% by end-2027 ([Polymarket](https://polymarket.com/event/us-x-cuba-economic-deal-by)). (unverified) That market is thin, with under $10k traded per date.
-- US eases oil sanctions: 5%. Díaz-Canel out as leader: ~10% ([Polymarket](https://polymarket.com/predictions/cuba)).
+- Regime falls, 26 December snapshot: 2.9% by Dec 31 2026; 34% by June 30 2027; 42% by end-2027 ([Polymarket](https://polymarket.com/event/cuban-regime-falls-in-2026)). The June 2027 figure was 26% on Dec 11, after the New York Times reported exile offers ([Unusual Whales](https://unusualwhales.com/news/polymarket-cuban-regime-falls-odds-2026-12-11)).
+- Economic deal, same snapshot: 32% by March 2027, ~50% by June 2027, 55–59% by end-2027 ([Polymarket](https://polymarket.com/event/us-x-cuba-economic-deal-by)). (unverified) That market is thin, with under $10k traded per date.
+- Same snapshot: US eases oil sanctions 5%; Díaz-Canel out as leader ~10% ([Polymarket](https://polymarket.com/predictions/cuba)).
 - This is the Venezuela template: remove the leader, then deal with what is left of the state.
 
 **So what:** The crowd is betting on the US doing a deal with the remaining government, not on a liberation that comes with a reconstruction bill.
@@ -127,14 +127,14 @@
 </details>
 
 <details>
-<summary><b>Q: Is Polymarket's 18% "US strike by Dec 31" price wrong?</b></summary>
+<summary><b>Q: Was Polymarket's 18% "US strike by Dec 31" price on 26 December wrong?</b></summary>
 
-**Short answer:** Probably too high. With 5 days left, 18% implies roughly a 1-in-5 chance of a strike this week.
+**Short answer:** Probably too high. With 5 days left, 18% implied roughly a 1-in-5 chance of a strike before the new year. The price had fallen to 9% by 27 December.
 
-- $7.3M has been traded on it. It peaked at 38–49% in May after the aircraft carrier Nimitz deployed ([Sahm Capital](https://www.sahmcapital.com/news/content/will-trump-strike-cuba-crypto-prediction-market-raises-odds-to-almost-50-as-uss-nimitz-deployed-in-the-caribbean-2026-05-21), [Polymarket](https://polymarket.com/event/us-strike-on-cuba-by)).
+- $7.3M had been traded on it by 26 December. It peaked at 38–49% in May after the aircraft carrier Nimitz deployed ([Sahm Capital](https://www.sahmcapital.com/news/content/will-trump-strike-cuba-crypto-prediction-market-raises-odds-to-almost-50-as-uss-nimitz-deployed-in-the-caribbean-2026-05-21), [Polymarket](https://polymarket.com/event/us-strike-on-cuba-by)).
 - The case for a strike: a US warship is off Cuba's coast, 19 refueling tankers are reported heading to Florida, and the Pentagon has reviewed its Cuba plans ([ABC](https://abcnews.com/International/us-warship-spotted-headed-cuba/story?id=139182986)).
 - The case against: Trump said he would decide "in the next couple of weeks", which points past Dec 31. Officials also say the plan review is "not a sign of imminent action".
-- Bettors tend to overpay for unlikely, dramatic outcomes (the "long-shot bias"). The "US invades in 2026" contract at 8% looks rich for the same reason.
+- Bettors tend to overpay for unlikely, dramatic outcomes (the "long-shot bias"). The "US invades in 2026" contract, at 8% in the same snapshot, looked rich for the same reason.
 - My estimate is about 5–8%.
 
 **So what:** A strike before the new year is unlikely. The live window is January to March 2027.
@@ -178,7 +178,7 @@
 **Short answer:** Watch OFAC's second licence for Sherritt's Moa mine, and compare Sherritt's share price with Polymarket's "regime falls" odds.
 
 - No large, easily traded stock is a pure Cuba bet. Cruise lines show no Cuba premium: CCL $30.51, RCL $309.44, NCLH $18.45 ([stockanalysis](https://stockanalysis.com/stocks/rcl/)).
-- Sherritt (C$0.20) is a high-risk, thinly traded bet on the US licensing the mine. Polymarket's "deal by June 2027" (~50%) is the clean "deal" bet.
+- Sherritt (C$0.20) is a high-risk, thinly traded bet on the US licensing the mine. Polymarket's "deal by June 2027" (~50% on 26 December 2026) is the clean "deal" bet.
 - **Sherritt up, "regime falls" flat:** the US is cutting a licensed deal with the people already in charge, and US money goes in first.
 - **Sherritt down, "regime falls" up:** markets expect a disorderly transition in which Castro-era joint ventures get cancelled. That is the liability scenario.
 - A new Cuba fund trading at a premium would be the 2014-style "euphoria" tell. Right now there is none.

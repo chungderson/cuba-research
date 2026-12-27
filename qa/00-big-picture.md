@@ -69,7 +69,7 @@
 
 - The $281M of US oil sales to Cuba's private sector was licensed.
 - Sherritt's sale to Gillon Capital, a US firm, needs an OFAC license. A second license for the Moa nickel and cobalt mine would be a strong signal.
-- Polymarket's "US–Cuba deal by end-2027" contract (55–59%) would likely move on the same news.
+- Polymarket's "US–Cuba deal by end-2027" contract (55–59% on 26 December 2026) would likely move on the same news.
 
 **So what:** licenses come before treaties. Follow the paperwork.
 **Confidence:** 65%

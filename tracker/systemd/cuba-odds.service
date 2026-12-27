@@ -1,0 +1,10 @@
+[Unit]
+Description=Cuba market odds: hourly read into the tracker
+
+[Service]
+Type=oneshot
+ExecStart=/usr/bin/python3 %h/cuba-research/tracker/odds.py fetch
+CPUQuota=25%
+MemoryMax=300M
+Nice=10
+TimeoutStartSec=600

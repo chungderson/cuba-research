@@ -229,8 +229,8 @@ def main(out):
     # Strike odds
     fig, ax = frame(H_STD, "Probability of a US strike on Cuba by source, percent",
                     horizontal=True, left=3.0,
-                    source="Source: Metaculus-watch forecasts (13 Dec); Polymarket (24 Dec); this research.")
-    hbars(ax, ["Metaculus, by 31 Dec 2026", "Polymarket, by 31 Dec 2026", "Research view, by end-2027",
+                    source="Source: Metaculus-watch forecasts (13 Dec); Polymarket (26 Dec); this research.")
+    hbars(ax, ["Metaculus, by 31 Dec 2026 (13 Dec)", "Polymarket, by 31 Dec 2026 (26 Dec)", "Research view, by end-2027",
                "History base rate, by end-2027"], [5, 18, 30, 40], [TEAL, ORANGE, BLUE, MUTED], [1, 1, EST_ALPHA, EST_ALPHA])
     ax.set_xlabel("Percent")
     save(fig, out, "strike-odds")
