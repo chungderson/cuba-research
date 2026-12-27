@@ -55,7 +55,7 @@
 - **1898:** it had Cuba militarily and passed the Teller Amendment promising *not* to annex it.
 - **1901–1934:** it chose a veto (the Platt Amendment) over ownership.
 - **2026:** even with Cuba at its weakest, US officials talk about exile deals and licensing, not annexation.
-- **Cost:** absorbing about 10M people at German-reunification rates is about $1.25T. Puerto Rico already costs about $79B a year in federal flows (unverified).
+- **Cost:** absorbing about 9M people at German-reunification rates is about $1.25T. Puerto Rico already costs about $79B a year in federal flows (unverified).
 
 **So what:** treat any "51st state" talk as noise. Watch licensing and asset deals instead.
 **Confidence:** 90%

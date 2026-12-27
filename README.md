@@ -65,7 +65,7 @@ Each section opens with the principal findings and supporting exhibits. Detailed
 - **1898:** it had Cuba militarily and passed the Teller Amendment promising *not* to annex it.
 - **1901–1934:** it chose a veto (the Platt Amendment) over ownership.
 - **2026:** even with Cuba at its weakest, US officials talk about exile deals and licensing, not annexation.
-- **Cost:** absorbing about 10M people at German-reunification rates is about $1.25T. Puerto Rico already costs about $79B a year in federal flows (unverified).
+- **Cost:** absorbing about 9M people at German-reunification rates is about $1.25T. Puerto Rico already costs about $79B a year in federal flows (unverified).
 
 **So what:** treat any "51st state" talk as noise. Watch licensing and asset deals instead.
 **Confidence:** 90%
@@ -746,6 +746,68 @@ The cost comparison explains the strategy.
 
 The United States followed the low-cost option in Venezuela in January 2026. It removed the head of government, retained the state apparatus on condition of cooperation, and took control of oil revenue.
 
+### Derivation of the cost figures
+
+**The $1.2 trillion figure is German reunification, scaled per person to Cuba.** It is an analogy, not a budget. The full workstream gives absorption as $0.5–1.2 trillion over 25 years and steering as $20–60 billion over a decade ([workstream 06, section 1](workstreams/06-red-team-markets.md#1-the-liability-ledger)).
+
+**Method.** Raw cost ÷ population of the comparison case = cost per person. Cost per person × 9.0 million Cubans = Cuba equivalent. Published estimates of Cuba's population run from 8.0 to 9.7 million ([CiberCuba](https://en.cibercuba.com/noticias/2026-03-14-u1-e208487-s27061-nid323072-cuba-podria-contraer-economia-72-2026-segun)), which moves every result by about −11% to +8%.
+
+#### The top end: $1.2 trillion
+
+1. West-to-east transfers after 1990: about €2 trillion ([American-German Institute, 2015](https://www.aicgs.org/2015/09/twenty-five-years-of-german-unity/)). The source does not state whether the total is gross or net.
+2. €2 trillion ÷ 16.4 million East Germans (unverified) ≈ €122,000 per person.
+3. €122,000 × 9.0 million Cubans ≈ €1.1 trillion.
+4. At about $1.14 per euro, the rate implied by the workstream (unverified), €1.1 trillion ≈ **$1.25 trillion**, or about $50 billion a year for 25 years. The workstream headline shortens this to $1.2 trillion.
+
+#### All comparison cases
+
+| Comparison | Raw cost | Population | Per person | × 9.0M Cubans | Source and status |
+|---|---|---|---|---|---|
+| German reunification | ~€2T over ~25 years | 16.4M | ~€122,000 | **~$1.25T** | [American-German Institute](https://www.aicgs.org/2015/09/twenty-five-years-of-german-unity/); population and exchange rate unverified |
+| Puerto Rico, annual federal flows | ~$28B a year (from a $25–30B range) | 3.2M | ~$8,750 a year | **~$79B a year** | Unverified; no source located. The 3.2M population used in all three Puerto Rico rows is also unsourced |
+| Puerto Rico, debt and pensions | ~$72B + ~$50B = $122B | 3.2M | ~$38,000 | **~$340B** | [GAO](https://www.gao.gov/products/GAO-18-387) gives roughly $70B and $50B; exact $72B unverified |
+| Hurricane Maria rebuild | $34.7B + $9.4B + $20B ≈ $64B | 3.2M | ~$20,000 | **~$180B, one-off** | [FEMA](https://www.fema.gov/fact-sheet/hurricane-maria-numbers); possible double count, see below |
+| Iraq, US reconstruction only | ~$60B | ~27M | ~$2,200 | **~$20B** | [Al Jazeera on the US inspector general's final report](https://www.aljazeera.com/features/2013/3/27/us-shock-and-audit-over-iraq-expenses); population unverified; excludes the war |
+| Haiti, 2010 earthquake | ~$13.5B donated or pledged | ~10M | ~$1,350 | **~$12B** | [NPR](https://www.npr.org/sections/goatsandsoda/2015/01/12/376138864/5-years-after-haiti-s-earthquake-why-aren-t-things-better); population unverified; not all pledges were paid |
+
+**Hurricane Maria.** This case supplies the "Reconstruction after collapse" row above: a one-off cost of about $180 billion. FEMA lists the $9.4 billion grid award under its own heading and does not say whether the $34.7 billion Public Assistance total already includes it. If it does, the raw cost is $54.7 billion and the Cuba equivalent is about $154 billion.
+
+#### The low end: $0.5 trillion
+
+**The workstream does not show how the $0.5 trillion was reached.** The figure should be read as a judgment. Three reconstructions from the workstream's own tables test it:
+
+| Reconstruction | Arithmetic | Result |
+|---|---|---|
+| Rebuild plus Puerto Rico-scale debts | $180B + $340B | ~$520B |
+| Rebuild plus Cuba's own liabilities | $180B rebuild + $135B pensions ($5.4B × 25 years) + ~$30B external debt + ~$10B US property claims | ~$355B |
+| Annual cost models over 25 years | $50–79B a year × 25 | ~$1.25–2.0T |
+
+- The first matches $0.5 trillion, but it assumes debts on Puerto Rico's scale. The workstream itself describes Cuba's actual debt as far smaller.
+- The second uses Cuban items and falls below the range. Its pension, external debt and claims inputs are unverified. Power is left out because the rebuild figure already covers the grid.
+- The third shows that the range is also not a ceiling. Puerto Rico-style support for 25 years would cost about $2.0 trillion, more than the German case.
+
+The $1.25 trillion figure is therefore the better documented end of the range.
+
+#### Steering: $20–60 billion over a decade
+
+The workstream describes this tier as a Haiti- or Iraq-style program plus the power grid, with property claims mostly settled in Cuban assets. It does not show the sum. The table below is a reconstruction that reproduces the range.
+
+| Item | Low | High | Source and status |
+|---|---|---|---|
+| Aid program | $12B (Haiti scale) | $20B (Iraq scale) | Comparison table above |
+| Power system | $6.6B (generation only) | $25B (with transmission and storage) | [Cuba Study Group](https://cubastudygroup.org/wp-content/uploads/2026/03/CSG-Report_Without-Power-There-is-No-Country_2026_EN.pdf) for $6.6B; the high figure applies the workstream's own multiplier (unverified) |
+| US property claims | $0 (settled in Cuban assets) | $10B (paid in cash) | $1.9B principal plus 6% simple interest; total unverified |
+| Paris Club debt | $0 (deferred) | $4.8B | [Directorio Cubano](https://www.directoriocubano.info/acontecer/deuda-cuba-club-de-paris-4795-millones/) |
+| **Total** | **~$19B** | **~$60B** | |
+
+If claims and debt are not paid by the United States, the high case falls to about $45 billion.
+
+**The "about 30 times" ratio.** $1.25 trillion ÷ $40 billion, the midpoint of the steering range, ≈ 31. Across the full range the ratio runs from about 21 to 63. The two totals cover different periods. Per year, $50 billion against $2–6 billion is a ratio of about 8 to 25.
+
+**The $120 million figure is not a rebuilding cost.** It is the price that three US diplomats proposed offering Spain for Cuba in the Ostend Manifesto of 1854 ([Section 8](#8-historical-record)). It is in 1854 dollars and enters none of the calculations above.
+
+**Confidence:** 70%, as stated in workstream 06 for the two ranges and the conclusion drawn from them. The individual figures are order-of-magnitude estimates.
+
 ---
 
 ## 6. Mechanics of the Pressure Campaign
@@ -975,7 +1037,7 @@ timeline
         1808 : Jefferson tells his cabinet he wants Cuba
         1823 : J.Q. Adams "ripe fruit" theory - Cuba will fall to the US by gravity
         1848 : Polk offers Spain $100M for Cuba - refused
-        1854 : Ostend Manifesto - US diplomats urge buying Cuba for up to $130M, or seizing it
+        1854 : Ostend Manifesto - US diplomats urge buying Cuba for up to $120M, or seizing it
     section Taking it, then not keeping it
         1898 : USS Maine explodes in Havana, US wins the war against Spain
              : Teller Amendment - Congress promises NOT to annex Cuba
