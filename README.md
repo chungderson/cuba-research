@@ -2197,28 +2197,32 @@ flowchart LR
 ### Current market odds
 
 <!-- odds:start (written daily by tracker/odds.py; edits here are overwritten) -->
-**As of 27 December 2026, 15:09 ET.** Refreshed once a day; the tracker page refreshes hourly.
+**As of 28 December 2026, 07:20 ET.** Refreshed once a day; the tracker page refreshes hourly.
 
 | Topic | Contract | Implied probability | Bid–ask | Volume | Market |
 |---|---|---|---|---|---|
-| US military action | US strike on Cuba by December 31? (2026) | **9%** | 9–9% | $8.1M | [Polymarket](https://polymarket.com/event/us-strike-on-cuba-by) |
-| US military action | US x Cuba military clash in 2026? | **13%** | 12–14% | $424k | [Polymarket](https://polymarket.com/event/us-x-cuba-military-clash-in-2026) |
-| US military action | Will the U.S. invade Cuba in 2026? | **6%** | 6–6% | $6.4M | [Polymarket](https://polymarket.com/event/will-the-us-invade-cuba-in-2026) |
-| Regime falls | Cuban regime falls by December 31, 2026? | **2%** | 1–2% | $2.6M | [Polymarket](https://polymarket.com/event/cuban-regime-falls-in-2026) |
-| Regime falls | Cuban regime falls by June 30, 2027? | **30%** | 29–30% | $460k | [Polymarket](https://polymarket.com/event/cuban-regime-falls-in-2026) |
-| Regime falls | Cuban regime falls by December 31, 2027? | **39%** | 38–40% | $259k | [Polymarket](https://polymarket.com/event/cuban-regime-falls-in-2026) |
-| US–Cuba deal | US x Cuba economic deal by December 31, 2026? | **3%** | 1–5% | $52k | [Polymarket](https://polymarket.com/event/us-x-cuba-economic-deal-by) |
-| US–Cuba deal | US x Cuba economic deal by March 31, 2027? | **30%** (thin) | 29–30% | $10k | [Polymarket](https://polymarket.com/event/us-x-cuba-economic-deal-by) |
-| US–Cuba deal | US x Cuba economic deal by June 30, 2027? | **42%** (thin) | 41–43% | $5k | [Polymarket](https://polymarket.com/event/us-x-cuba-economic-deal-by) |
-| US–Cuba deal | US x Cuba economic deal by December 31, 2027? | **55%** (thin) | 50–60% | $2k | [Polymarket](https://polymarket.com/event/us-x-cuba-economic-deal-by) |
-| US–Cuba deal | Will Trump announce a trade deal with Cuba before Jan 1, 2027? | **4%** | 4–4% | 231k contracts | [Kalshi](https://kalshi.com/markets/kxtradedealcuba) |
-| Díaz-Canel out | Miguel Díaz-Canel out as leader of Cuba by December 31? (2026) | **5%** | 5–5% | $1.5M | [Polymarket](https://polymarket.com/event/miguel-daz-canel-out-as-leader-of-cuba-by-june-30) |
-| Díaz-Canel out | Miguel Díaz-Canel out as President of Cuba by December 31? (2026) | **5%** | 4–5% | $145k | [Polymarket](https://polymarket.com/event/miguel-daz-canel-out-as-president-of-cuba-by-june-30) |
-| Oil and sanctions | US announces Cuba oil sanction relief by December 31? (2026) | **4%** (thin) | 2–7% | $1k | [Polymarket](https://polymarket.com/event/us-announces-cuba-oil-sanction-relief-by-june-30) |
-| Oil and sanctions | Will Pemex resume oil exports to Cuba before Feb 1, 2027? | **7%** | 6–7% | 46k contracts | [Kalshi](https://kalshi.com/markets/kxmexcuboil) |
-| Oil and sanctions | Will Pemex resume oil exports to Cuba before Apr 1, 2027? | **21%** | 19–22% | 19k contracts | [Kalshi](https://kalshi.com/markets/kxmexcuboil) |
-| Oil and sanctions | Will Pemex resume oil exports to Cuba before Jul 1, 2027? | **30%** (thin) | 27–33% | 6k contracts | [Kalshi](https://kalshi.com/markets/kxmexcuboil) |
-| Cuba joins the US | Will any part of Cuba be the 51st U.S. state before Jan 20, 2029? | **9%** | 8–9% | 633k contracts | [Kalshi](https://kalshi.com/markets/kxstate51) |
+| US military action | US strike on Cuba by December 31? (2026) | closed, resolved Yes |  | $9.4M | [Polymarket](https://polymarket.com/event/us-strike-on-cuba-by) |
+| US military action | US x Cuba military clash in 2026? | closed, resolved Yes |  | $547k | [Polymarket](https://polymarket.com/event/us-x-cuba-military-clash-in-2026) |
+| US military action | Will the U.S. invade Cuba in 2026? | **7%** | 7–7% | $7.9M | [Polymarket](https://polymarket.com/event/will-the-us-invade-cuba-in-2026) |
+| Regime falls | Cuban regime falls by December 31, 2026? | **2%** | 2–2% | $3.1M | [Polymarket](https://polymarket.com/event/cuban-regime-falls-in-2026) |
+| Regime falls | Cuban regime falls by January 31, 2027? | **8%** | 7–8% | $29k | [Polymarket](https://polymarket.com/event/cuban-regime-falls-in-2026) |
+| Regime falls | Cuban regime falls by March 31, 2027? | **17%** (thin) | 16–17% | $5k | [Polymarket](https://polymarket.com/event/cuban-regime-falls-in-2026) |
+| Regime falls | Cuban regime falls by June 30, 2027? | **27%** | 26–27% | $566k | [Polymarket](https://polymarket.com/event/cuban-regime-falls-in-2026) |
+| Regime falls | Cuban regime falls by December 31, 2027? | **34%** | 33–34% | $332k | [Polymarket](https://polymarket.com/event/cuban-regime-falls-in-2026) |
+| US–Cuba deal | US x Cuba economic deal by December 31, 2026? | **2%** | 2–2% | $53k | [Polymarket](https://polymarket.com/event/us-x-cuba-economic-deal-by) |
+| US–Cuba deal | US x Cuba economic deal by March 31, 2027? | **35%** | 34–35% | $11k | [Polymarket](https://polymarket.com/event/us-x-cuba-economic-deal-by) |
+| US–Cuba deal | US x Cuba economic deal by June 30, 2027? | **45%** (thin) | 43–47% | $6k | [Polymarket](https://polymarket.com/event/us-x-cuba-economic-deal-by) |
+| US–Cuba deal | US x Cuba economic deal by December 31, 2027? | **56%** (thin) | 45–67% | $2k | [Polymarket](https://polymarket.com/event/us-x-cuba-economic-deal-by) |
+| US–Cuba deal | Will Trump announce a trade deal with Cuba before Jan 1, 2027? | **3%** | 2–3% | 313k contracts | [Kalshi](https://kalshi.com/markets/kxtradedealcuba) |
+| Díaz-Canel out | Miguel Díaz-Canel out as leader of Cuba by December 31? (2026) | **6%** | 6–6% | $1.7M | [Polymarket](https://polymarket.com/event/miguel-daz-canel-out-as-leader-of-cuba-by-june-30) |
+| Díaz-Canel out | Miguel Díaz-Canel out as leader of Cuba by January 31, 2027? | **21%** | 20–22% | $12k | [Polymarket](https://polymarket.com/event/miguel-daz-canel-out-as-leader-of-cuba-by-june-30) |
+| Díaz-Canel out | Miguel Díaz-Canel out as leader of Cuba by March 31, 2027? | **40%** (thin) | 38–41% | $150 | [Polymarket](https://polymarket.com/event/miguel-daz-canel-out-as-leader-of-cuba-by-june-30) |
+| Díaz-Canel out | Miguel Díaz-Canel out as President of Cuba by December 31? (2026) | **4%** | 4–4% | $188k | [Polymarket](https://polymarket.com/event/miguel-daz-canel-out-as-president-of-cuba-by-june-30) |
+| Oil and sanctions | US announces Cuba oil sanction relief by December 31? (2026) | **5%** (thin) | 3–7% | $1k | [Polymarket](https://polymarket.com/event/us-announces-cuba-oil-sanction-relief-by-june-30) |
+| Oil and sanctions | Will Pemex resume oil exports to Cuba before Feb 1, 2027? | **8%** | 6–10% | 54k contracts | [Kalshi](https://kalshi.com/markets/kxmexcuboil) |
+| Oil and sanctions | Will Pemex resume oil exports to Cuba before Apr 1, 2027? | **32%** | 27–36% | 22k contracts | [Kalshi](https://kalshi.com/markets/kxmexcuboil) |
+| Oil and sanctions | Will Pemex resume oil exports to Cuba before Jul 1, 2027? | **26%** (thin) | 22–29% | 7k contracts | [Kalshi](https://kalshi.com/markets/kxmexcuboil) |
+| Cuba joins the US | Will any part of Cuba be the 51st U.S. state before Jan 20, 2029? | **7%** | 6–8% | 758k contracts | [Kalshi](https://kalshi.com/markets/kxstate51) |
 
 Thin: under 10,000 traded, or a bid–ask gap of 10 points or more. Prices are market-implied probabilities, not forecasts made by this research.
 
