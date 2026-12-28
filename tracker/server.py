@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Cuba developments tracker: static page, event store and a news wire feed.
 
-Stdlib only. Run: python3 server.py --host 100.107.5.27 --port 8741
+Stdlib only. Run: python3 server.py --host 127.0.0.1 --port 8741
 """
 import argparse, json, re, threading, time, urllib.parse, urllib.request, uuid
 import xml.etree.ElementTree as ET

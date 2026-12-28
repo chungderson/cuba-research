@@ -1,6 +1,6 @@
 """Charts for cuba-research, drawn in the house Bridgewater look.
 
-Look follows macro STYLE.md (box2 ~/macro/STYLE.md): saturated Bloomberg-idiom palette,
+Look: saturated Bloomberg-idiom palette,
 Helvetica bold black title, Calibri internals, type at TS = 1.7, horizontal hairline grid,
 black baseline, key row under the title, no in-panel labels, estimates as washed fills,
 source line on the image, 8.0in wide on the height ladder, 200 dpi.
