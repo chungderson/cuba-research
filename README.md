@@ -1,5 +1,7 @@
 # United States Objectives in Cuba: Strategic and Economic Assessment
 
+## As of December 27, 2026, the US has launched precision strikes on Cuban Territory. This repo was supposed to be private but given the developing story, I think it might be helpful to leave this public. Most of this was Claude research slop based on a few questions I had.
+
 > **Live tracker:** sourced timeline of developments with embedded official posts, at http://box8:8741 (tailnet only). Source: `tracker/`.
 
 **Summary.** Washington seeks a Cuba that is closed to rival powers and compliant with US preferences. It does not seek to own or absorb the island, because absorption would cost roughly 30 times as much as steering it from outside.
